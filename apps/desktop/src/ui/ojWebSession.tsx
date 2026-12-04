@@ -22,7 +22,7 @@ import { cachedPluginsOverview, preview } from "./store";
 import { CONTROL, FONT_SIZE, FONT_WEIGHT, LINE_HEIGHT, SPACE } from "./tokens";
 import { parseJsonOpt, type OjMetaSpec, type OjWebLoginSpec } from "./training/difficulty";
 import { zhEn } from "./training/locale";
-import { platformDisplayName } from "./training/types";
+import { isManualOnlyOj, platformDisplayName } from "./training/types";
 
 export interface OpenOjWebLoginOptions {
   pluginId: string;
@@ -146,6 +146,34 @@ const proxyWebViewRefs = new Map<string, WebViewRef>();
 const proxyLoadedOrigins = new Set<string>();
 const proxyLoadWaiters = new Map<string, Array<() => void>>();
 const proxyEvalBridge = createWebViewEvalBridge();
+const manualProxyRequests = new Map<string, number>();
+let manualSyncs = 0;
+
+function removeIdleManualProxies(): void {
+  if (manualSyncs > 0) return;
+  for (const [origin, pending] of manualProxyRequests) {
+    if (pending > 0) continue;
+    manualProxyRequests.delete(origin);
+    proxyWebViewRefs.delete(origin);
+    proxyLoadedOrigins.delete(origin);
+    proxyLoadWaiters.delete(origin);
+    extraProxyOrigins.set(extraProxyOrigins().filter((mounted) => mounted !== origin));
+  }
+}
+
+/** Keep Luogu's proxy alive across the requests of a single user-requested sync. */
+export async function syncOjWithWebSession(platform: string | null, full: boolean) {
+  const includesManual = platform === null || isManualOnlyOj(platform);
+  if (includesManual) manualSyncs++;
+  try {
+    return await preview.syncOj(platform, full);
+  } finally {
+    if (includesManual) {
+      manualSyncs--;
+      removeIdleManualProxies();
+    }
+  }
+}
 
 function notifyOriginLoaded(origin: string): void {
   proxyLoadedOrigins.add(origin);
@@ -175,7 +203,13 @@ function waitForOriginWebView(origin: string, timeoutMs: number): Promise<WebVie
       if (settled) return;
       settled = true;
       clearTimeout(timer);
-      resolve(proxyWebViewRefs.get(origin) ?? null);
+      const waiters = proxyLoadWaiters.get(origin);
+      if (waiters) {
+        const remaining = waiters.filter((waiter) => waiter !== finish);
+        if (remaining.length > 0) proxyLoadWaiters.set(origin, remaining);
+        else proxyLoadWaiters.delete(origin);
+      }
+      resolve(proxyLoadedOrigins.has(origin) ? proxyWebViewRefs.get(origin) ?? null : null);
     };
     const timer = setTimeout(finish, timeoutMs);
     const list = proxyLoadWaiters.get(origin) ?? [];
@@ -269,20 +303,11 @@ async function handleWebFetchRequest(req: WebFetchRequestJs): Promise<void> {
     preview.resolveWebFetchRequest(req.id, false, 0, "{}", "", null, `invalid url: ${req.url}`);
     return;
   }
-  const ref = await waitForOriginWebView(origin, Math.min(12_000, Math.max(4_000, req.timeoutMs)));
-  if (!ref) {
-    preview.resolveWebFetchRequest(
-      req.id,
-      false,
-      0,
-      "{}",
-      "",
-      null,
-      `WebView session not ready for ${origin}`,
-    );
-    return;
-  }
+  const manualOnly = isManualOnlyOj(req.pluginId);
+  if (manualOnly) manualProxyRequests.set(origin, (manualProxyRequests.get(origin) ?? 0) + 1);
   try {
+    const ref = await waitForOriginWebView(origin, Math.min(12_000, Math.max(4_000, req.timeoutMs)));
+    if (!ref) throw new Error(`WebView session not ready for ${origin}`);
     const evalVal = await proxyEvalBridge.evaluate(
       ref,
       buildInPageFetchScript(req),
@@ -327,13 +352,18 @@ async function handleWebFetchRequest(req: WebFetchRequestJs): Promise<void> {
       null,
       err instanceof Error ? err.message : String(err),
     );
+  } finally {
+    if (manualOnly) {
+      manualProxyRequests.set(origin, (manualProxyRequests.get(origin) ?? 1) - 1);
+      removeIdleManualProxies();
+    }
   }
 }
 
 /**
  * Invisible host component mounted once in `App.tsx`.
- * Keeps one lightweight 0×0 `<WebView>` per web-logged-in OJ origin so WebKitGTK/WebView2
- * preserves session cookies and handles queued `host.http.fetch` proxy requests from Rust.
+ * Handles queued `host.http.fetch` requests using same-origin WebViews. Luogu's WebView
+ * is mounted only when a request needs it, then closed when the operation finishes.
  */
 export function OjWebFetchProxyHost() {
   if (!desktopAvailable || typeof preview.nextWebFetchRequest !== "function") {
@@ -345,7 +375,7 @@ export function OjWebFetchProxyHost() {
     const ov = cachedPluginsOverview();
     if (ov) {
       for (const p of ov.plugins) {
-        if (!p.enabled || !p.webLoggedIn) continue;
+        if (!p.enabled || !p.webLoggedIn || isManualOnlyOj(p.id)) continue;
         const oj = parseJsonOpt<OjMetaSpec>(p.ojJson);
         const wl = oj?.web_login;
         if (!wl) continue;
@@ -502,14 +532,14 @@ export function openOjWebLoginWindow(opts: OpenOjWebLoginOptions): boolean {
       }
       // Warm up the hidden proxy origin so WebKitGTK keeps the NetworkSession alive
       // even after this login window closes.
-      ensureOriginMounted(origin);
+      if (!isManualOnlyOj(opts.pluginId)) ensureOriginMounted(origin);
       preview.setPluginWebLoggedIn(opts.pluginId, true);
       opts.onComplete({ extractedHandle });
       closeSelf();
     };
 
     const checkLoggedIn = async () => {
-      if (finishing() || !opts.webLogin.check_js || !wvRef || loadCount() === 0) return;
+      if (isManualOnlyOj(opts.pluginId) || finishing() || !opts.webLogin.check_js || !wvRef || loadCount() === 0) return;
       try {
         const val = await evalBridge.evaluate(
           wvRef,
@@ -529,7 +559,7 @@ export function openOjWebLoginWindow(opts: OpenOjWebLoginOptions): boolean {
     });
 
     effect(() => {
-      if (!opts.webLogin.check_js) return;
+      if (isManualOnlyOj(opts.pluginId) || !opts.webLogin.check_js) return;
       const timer = setInterval(() => {
         void checkLoggedIn();
       }, 2000);

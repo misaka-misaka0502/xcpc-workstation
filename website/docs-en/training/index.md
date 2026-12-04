@@ -17,6 +17,12 @@ Training data synchronization is powered by built-in and third-party `oj_source`
 
 To connect additional platforms (such as Luogu, NowCoder, or QOJ), click **Add OJ…** at the bottom of either the **Training** onboarding empty state or **Settings → Accounts** to open the Get More dialog listing only OJ plugins and install official/community `oj_source` plugins directly—it prompts for trust confirmation when needed, and the account row appears in the list once installed—or build your own (see [Plugin Ecosystem & Development](../plugins/index.md)).
 
+### Luogu Syncs on Demand
+
+Luogu shows cached training records and contest schedules. Launching the app, browsing Training, saving a UID, and previewing problem links work offline, even with a saved web session and startup sync enabled. To refresh Luogu data, click the refresh button in Training, choose **Sync Now** in account settings, or run `xcpc sync --platform luogu`.
+
+After opening Web Sign-in and signing in, click **I'm signed in** to save the session. Training records update on the next manual sync. Luogu problem imports use links and cached metadata, so they do not download statements or samples.
+
 ### Web Sign-in & Manual Cookie Auth
 
 Some external OJ platforms (such as Luogu, NowCoder, and QOJ) require a signed-in browser session (including `HttpOnly` or security-check cookies) to sync full submission histories. Desktop and CLI support two complementary flows:
@@ -26,7 +32,7 @@ Some external OJ platforms (such as Luogu, NowCoder, and QOJ) require a signed-i
 
 ### Managing Account Handles
 
-Each platform maintains one primary account handle, stored in the global configuration file `<dataDir>/sync_config.json`. You can configure handles from the **Training** onboarding view (paired with a quick **No OJ? Log a problem manually** link below it), under **Settings → Accounts**, or via the CLI. In the desktop app, once an account passes verification, the resolved identity (e.g. `handle (UID …)`) is shown beside the input and **the platform syncs automatically**, reporting progress and results via the bottom-right single-slot toast:
+Each platform maintains one primary account handle, stored in the global configuration file `<dataDir>/sync_config.json`. You can configure handles from the **Training** onboarding view, under **Settings → Accounts**, or via the CLI. For platforms with automatic sync, the desktop app shows the resolved identity and syncs after verification. Luogu saves the UID locally.
 
 ```bash
 # View the currently configured handle

@@ -777,6 +777,24 @@ impl Fetcher for MockFetcher {
 }
 
 #[test]
+fn luogu_icons_do_not_trigger_background_requests() {
+    let tmp = tempfile::tempdir().unwrap();
+    let fetcher = Arc::new(MockFetcher::new(vec![Err(InfoError::Http(
+        "unexpected icon request".to_string(),
+    ))]));
+    let store = crate::FaviconStore::new(tmp.path(), fetcher.clone());
+
+    for req in [
+        crate::IconRequest::Page("https://www.luogu.com.cn/problem/P1001".into()),
+        crate::IconRequest::Image("https://cdn.luogu.com.cn/favicon.ico".into()),
+    ] {
+        assert!(!store.needs_resolve(&req));
+        assert!(store.resolve(&req).is_none());
+    }
+    assert_eq!(fetcher.outcomes.lock().unwrap().len(), 1);
+}
+
+#[test]
 fn sync_304_hash_skip_backoff_and_force_bypass() {
     let rss_body = br#"<?xml version="1.0"?>
 <rss version="2.0"><channel><title>T</title><link>https://example.com</link>

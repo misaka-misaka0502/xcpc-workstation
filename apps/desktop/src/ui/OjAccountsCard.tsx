@@ -15,7 +15,7 @@ import { t, type MessageKey } from "./i18n";
 import { Icon } from "./Icon";
 import { Btn, DelayedSpinner, FOCUS_RING, tip, TruncText } from "./kit";
 import { AppMenu, MoreTrigger, type MenuEntry } from "./Menu";
-import { openOjWebLoginWindow } from "./ojWebSession";
+import { openOjWebLoginWindow, syncOjWithWebSession } from "./ojWebSession";
 import { PluginTrustModal } from "./PluginTrustModal";
 import {
   cachedPluginsOverview,
@@ -36,7 +36,7 @@ import {
 } from "./training/difficulty";
 import { ojPlatformsMetadataMap } from "./training/difficultyState";
 import { isEn, zhEn } from "./training/locale";
-import { platformDisplayName } from "./training/types";
+import { isManualOnlyOj, platformDisplayName } from "./training/types";
 import {
   colorTransition,
   CONTROL,
@@ -291,7 +291,7 @@ export function launchOjWebLogin(
       } else {
         showToast({ tone: "success", text: zhEn("网页登录已就绪", "Web sign-in ready") });
         const effectiveHandle = (extractedHandle || opts.currentHandle || plugin.handle || "").trim();
-        if (effectiveHandle.length > 0) {
+        if (effectiveHandle.length > 0 && !isManualOnlyOj(plugin.id)) {
           void syncSinglePlatformWithToast(plugin, { onReload: opts.onReload });
         }
       }
@@ -387,7 +387,7 @@ export async function syncSinglePlatformWithToast(
     durationMs: 60_000,
   });
   try {
-    const report = await preview.syncOj(plugin.id, false);
+    const report = await syncOjWithWebSession(plugin.id, false);
     const nextOverview = refreshPluginsOverview(false);
     setGlobalLastSyncedAt(nextOverview.lastSyncedAt ?? null);
     opts.onReload?.();
@@ -432,7 +432,7 @@ function OjAccountRow(props: {
     error?: string | null;
   }>;
   customSetHandle?: (pluginId: string, handle: string) => { ok: boolean; error?: string | null };
-  onCustomConfigured?: () => void;
+  onCustomConfigured?: (platform: string) => void;
 }) {
   const p = () => props.plugin;
   const isSettings = () => props.mode === "settings";
@@ -492,18 +492,24 @@ function OjAccountRow(props: {
     const trimmed = handleDraft().trim();
     if (!force && (trimmed === lastCommitted || trimmed === lastFailedDraft)) return;
 
-    if (trimmed.length === 0) {
+    const manualOnly = isManualOnlyOj(p().id);
+    if (trimmed.length === 0 || manualOnly) {
+      if (trimmed === lastCommitted) return;
       const saveRes = props.customSetHandle
-        ? props.customSetHandle(p().id, "")
-        : preview.setSyncHandle(p().id, "");
+        ? props.customSetHandle(p().id, trimmed)
+        : preview.setSyncHandle(p().id, trimmed);
       if (!saveRes.ok) {
         if (saveRes.error) showToast({ tone: "issues", text: saveRes.error });
         return;
       }
-      lastCommitted = "";
+      lastCommitted = trimmed;
       lastFailedDraft = undefined;
-      verifyStatus.set(undefined);
+      verifyStatus.set(trimmed ? { ok: true, text: t("settings.plugins.handleSaved") } : undefined);
       props.onReload();
+      if (manualOnly && trimmed) {
+        notifyPluginsChanged([p().id]);
+        props.onCustomConfigured?.(p().id);
+      }
       return;
     }
 
@@ -533,7 +539,7 @@ function OjAccountRow(props: {
         props.onReload();
         if (props.customVerify || props.customSetHandle) {
           notifyPluginsChanged([p().id]);
-          props.onCustomConfigured?.();
+          props.onCustomConfigured?.(p().id);
         } else {
           // C-3: Automatically sync this platform immediately upon verification.
           void syncSinglePlatformWithToast(p(), { onReload: props.onReload });
@@ -565,7 +571,11 @@ function OjAccountRow(props: {
 
   const moreEntries = (): MenuEntry[] => {
     const items: MenuEntry[] = [];
-    if (handleDraft().trim().length > 0) {
+    if (isManualOnlyOj(p().id)) {
+      if (p().enabled && !isPendingTrust(p()) && p().handle?.trim()) {
+        items.push({ id: "sync", label: t("settings.plugins.syncNow"), icon: "refreshCw" });
+      }
+    } else if (handleDraft().trim().length > 0) {
       items.push({
         id: "verify",
         label: t("settings.plugins.reverify"),
@@ -639,7 +649,7 @@ function OjAccountRow(props: {
         props.onReload();
         showToast({ tone: "success", text: zhEn("网页登录已就绪", "Web sign-in ready") });
         const effective = handleDraft().trim() || nextHandle;
-        if (effective.length > 0) {
+        if (effective.length > 0 && !isManualOnlyOj(p().id)) {
           if (handleDraft().trim() !== effective) handleDraft.set(effective);
           void commitAndVerify(true);
         }
@@ -842,6 +852,7 @@ function OjAccountRow(props: {
                 entries={moreEntries()}
                 onSelect={(id) => {
                   if (id === "verify") void commitAndVerify(true);
+                  else if (id === "sync") void syncSinglePlatformWithToast(p(), { onReload: props.onReload });
                   else if (id === "manualCookie") manualCredsOpen.set(!manualCredsOpen());
                   else if (id === "export") exportBuiltin();
                   else if (id === "unlink" || id === "revert") props.onUnlinkOrRevert?.(p());
@@ -1005,7 +1016,7 @@ export interface OjAccountsCardProps {
     error?: string | null;
   }>;
   setSyncHandle?: (pluginId: string, handle: string) => { ok: boolean; error?: string | null };
-  onAccountConfigured?: () => void;
+  onAccountConfigured?: (platform: string) => void;
   /** Optional trailing rows inside the same container (e.g. Sync & Auto-sync rows in Settings). */
   children?: JSX.Element;
 }

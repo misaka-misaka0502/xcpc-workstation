@@ -158,7 +158,7 @@ export function OverviewTab(props: {
   tagName?: (tag: string) => string | undefined;
   onOpenSkillTree?: (opts?: { domainId?: string; nodeId?: string }) => void;
   onOpenAchievements?: () => void;
-  onAccountConfigured?: () => void;
+  onAccountConfigured?: (platform: string) => void;
   onOpenManualLog?: () => void;
 }) {
   const d = () => props.data;

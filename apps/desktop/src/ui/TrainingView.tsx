@@ -8,6 +8,7 @@ import { resolveLocalized, t } from "./i18n";
 import { Btn, Chevron, FOCUS_RING, IconBtn, tip, TruncText } from "./kit";
 import { SpaceTabs, SubTabs } from "./layout";
 import { AppMenu, type MenuEntry } from "./Menu";
+import { syncOjWithWebSession } from "./ojWebSession";
 import {
   globalLastSyncedAt,
   goInfoWiki,
@@ -72,6 +73,7 @@ import {
   drilldownFromTag,
   formatSyncTimestamp,
   formatTagLabel,
+  isManualOnlyOj,
   type ContestCalendarItem,
   type DifficultyBucket,
   type EditorialFilter,
@@ -733,7 +735,7 @@ export function TrainingView(props: TrainingViewProps) {
     return [...set].sort();
   });
 
-  const runSync = async () => {
+  const runSync = async (platform: string | null = null) => {
     if (syncing() || !hasConfiguredAccounts()) return;
     syncing.set(true);
     showToast({
@@ -742,7 +744,7 @@ export function TrainingView(props: TrainingViewProps) {
       durationMs: 60_000,
     });
     try {
-      const report = await preview.syncOj(null, false);
+      const report = await syncOjWithWebSession(platform, false);
       if (report.error) {
         showToast({ tone: "issues", text: report.error });
         return;
@@ -971,10 +973,10 @@ export function TrainingView(props: TrainingViewProps) {
             onOpenSkillTree={openSkillTree}
             onOpenAchievements={openAchievements}
             onOpenManualLog={() => manualLogOpen.set(true)}
-            onAccountConfigured={() => {
+            onAccountConfigured={(platform) => {
               loadOjSources();
               reloadTick.set(reloadTick() + 1);
-              void runSync();
+              if (!isManualOnlyOj(platform)) void runSync(platform);
             }}
           />
         </If>

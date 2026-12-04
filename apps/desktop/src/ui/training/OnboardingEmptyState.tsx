@@ -21,7 +21,7 @@ export interface OnboardingOjSource {
 
 export function OnboardingEmptyState(props: {
   sources: readonly OnboardingOjSource[];
-  onAccountConfigured: () => void;
+  onAccountConfigured: (platform: string) => void;
   onOpenManualLog?: () => void;
   verifyPlugin?: (
     pluginId: string,
@@ -60,8 +60,8 @@ export function OnboardingEmptyState(props: {
           </Text>
           <Text style={{ fontSize: FONT_SIZE.caption, lineHeight: LINE_HEIGHT.body }} class="text-muted-foreground">
             {zhEn(
-              "输入账号后回车即可验证并自动同步提交记录。",
-              "Enter your handle and press Enter to verify and sync submissions automatically.",
+              "输入账号后按回车。洛谷账号保存后，请手动刷新提交记录。",
+              "Enter your handle and press Enter. For Luogu, refresh manually after saving.",
             )}
           </Text>
         </View>

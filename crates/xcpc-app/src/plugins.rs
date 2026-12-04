@@ -22,11 +22,12 @@ use xcpc_plugin::{
     render_math_snippet, render_typst_snippet, svg_to_png_base64, write_export_output,
 };
 use xcpc_storage::{CreateProblemOptions, Workspace};
+use xcpc_sync::scheduler::is_manual_only_oj;
 use xcpc_sync::{
     ContestsQuery, DB_FILENAME, DifficultyResolver, EditorialQuery, IngestProblemRequest,
     ManualLogRequest, PlatformDifficultyPriority, PluginProblemSheet, PluginProgressionOverlay,
     PluginSkillTreePreset, ProgressionOptions, SubmissionsQuery, SyncConfig, SyncDb, SyncEngine,
-    SyncOptions, TimeWindow, ToggleSheetItemAcRequest, TrainingDashboardQuery,
+    SyncOptions, SyncReport, TimeWindow, ToggleSheetItemAcRequest, TrainingDashboardQuery,
     add_workspace_sheet_item, compute_progression, compute_training_dashboard_with_resolver,
     create_workspace_sheet, ingest_problem, log_training_record, now_rfc3339_utc, query_contests,
     query_submissions_with_resolver, query_training_editorials, read_progression_config,
@@ -947,6 +948,16 @@ impl State {
         plugin_id: &str,
         handle_override: Option<&str>,
     ) -> VerifyPluginResultJs {
+        if is_manual_only_oj(plugin_id) {
+            return VerifyPluginResultJs {
+                ok: false,
+                message: None,
+                handle: None,
+                display_name: None,
+                uid: None,
+                error: Some("Luogu accounts are verified during manual sync".to_owned()),
+            };
+        }
         let dir = match self.effective_data_dir() {
             Ok(d) => d,
             Err(err) => {
@@ -1061,6 +1072,19 @@ impl State {
     }
 
     pub fn sync_oj(&self, platform: Option<String>, full: bool) -> SyncReportJs {
+        let options = SyncOptions {
+            platform: platform
+                .map(|s| s.trim().to_owned())
+                .filter(|s| !s.is_empty()),
+            full,
+        };
+        self.run_oj_sync(|engine| engine.sync(&options))
+    }
+
+    fn run_oj_sync(
+        &self,
+        sync: impl FnOnce(&SyncEngine) -> xcpc_sync::Result<SyncReport>,
+    ) -> SyncReportJs {
         let engine = match self.sync_engine() {
             Ok(e) => e,
             Err(err) => {
@@ -1071,13 +1095,7 @@ impl State {
                 };
             }
         };
-        let options = SyncOptions {
-            platform: platform
-                .map(|s| s.trim().to_owned())
-                .filter(|s| !s.is_empty()),
-            full,
-        };
-        match engine.sync(&options) {
+        match sync(&engine) {
             Ok(report) => {
                 self.revision.fetch_add(1, Ordering::AcqRel);
                 let all_ok = report.platforms.iter().all(|p| p.ok);
@@ -1136,6 +1154,8 @@ impl State {
         };
         let has_configured = plugins.iter().any(|p| {
             p.enabled
+                && !p.pending_trust
+                && !is_manual_only_oj(&p.manifest.id)
                 && p.manifest
                     .capabilities
                     .contains(&PluginCapability::OjSource)
@@ -1144,7 +1164,7 @@ impl State {
         if !has_configured {
             return false;
         }
-        let report = self.sync_oj(None, false);
+        let report = self.run_oj_sync(SyncEngine::sync_on_startup);
         !report.platforms.is_empty()
     }
 

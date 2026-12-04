@@ -1382,6 +1382,97 @@ fn atcoder_verify_rejects_nonexistent_user_and_accepts_unrated_existing_user() {
 }
 
 #[test]
+fn luogu_requests_require_explicit_sync() {
+    let data_dir = TempDir::new().unwrap();
+    let plugin_src = TempDir::new().unwrap();
+    std::fs::write(
+        plugin_src.path().join("manifest.toml"),
+        r#"id = "luogu"
+name = "Luogu"
+version = "0.1.0"
+description = "Luogu sync fixture"
+entry = "index.js"
+capabilities = ["oj_source"]
+
+[permissions]
+domains = ["www.luogu.com.cn"]
+"#,
+    )
+    .unwrap();
+    std::fs::write(
+        plugin_src.path().join("index.js"),
+        r#"
+const base = "https://www.luogu.com.cn";
+function fetchContests() {
+  host.http.fetch({ url: base + "/contests" });
+  return [];
+}
+function syncSummary(ctx) {
+  host.http.fetch({ url: base + "/user/" + ctx.handle });
+  return { handle: ctx.handle, solved_count: 1 };
+}
+function parseProblemUrl(url) {
+  if (!url.startsWith(base + "/problem/")) return null;
+  return { platform: "luogu", problem_id: "P1001", url };
+}
+function fetchProblem(_ctx, id) {
+  host.http.fetch({ url: base + "/problem/" + id });
+  return { problem_id: id, title: "A+B Problem", statement_md: "Add two integers." };
+}
+module.exports = { fetchContests, syncSummary, parseProblemUrl, fetchProblem };
+"#,
+    )
+    .unwrap();
+    let pm = PluginManager::new(data_dir.path());
+    pm.install_from_dir(plugin_src.path()).unwrap();
+    pm.trust_plugin("luogu").unwrap();
+
+    let requests = Arc::new(std::sync::Mutex::new(Vec::new()));
+    let captured = Arc::clone(&requests);
+    let http = Arc::new(MockHttpClient::new(move |req: &HttpRequest| {
+        captured.lock().unwrap().push(req.url.clone());
+        Ok(ok_json("[]"))
+    }));
+    let engine = SyncEngine::new(
+        data_dir.path(),
+        http,
+        Arc::new(MemoryCredentialStore::new()),
+    );
+    pm.set_enabled("atcoder", false).unwrap();
+    pm.set_enabled("codeforces", false).unwrap();
+
+    // No configured account would ordinarily use the calendar-only path on startup.
+    assert!(engine.sync_on_startup().unwrap().platforms.is_empty());
+    engine.set_handle("luogu", "1234").unwrap();
+    assert!(engine.sync_on_startup().unwrap().platforms.is_empty());
+    let url = "https://www.luogu.com.cn/problem/P1001";
+    let preview = engine.resolve_problem_url(url).unwrap().unwrap();
+    assert_eq!(preview.problem_key, "P1001");
+    assert!(preview.title.is_none());
+    let import = engine
+        .resolve_problem_url_with_statement(url)
+        .unwrap()
+        .unwrap();
+    assert_eq!(import.problem_key, "P1001");
+    assert!(import.statement_md.is_none());
+    assert!(requests.lock().unwrap().is_empty());
+
+    let report = engine.sync(&SyncOptions::default()).unwrap();
+    assert!(report.platforms[0].summary_synced);
+    let requests_after_sync = requests.lock().unwrap().clone();
+    assert!(
+        requests_after_sync
+            .iter()
+            .any(|url| url.ends_with("/user/1234"))
+    );
+    assert!(
+        requests_after_sync
+            .iter()
+            .any(|url| url.ends_with("/contests"))
+    );
+}
+
+#[test]
 fn contest_sync_aggregates_without_handle_and_does_not_fake_last_synced_at() {
     let data_dir = TempDir::new().unwrap();
     let http = Arc::new(MockHttpClient::new(|req: &HttpRequest| {
@@ -1443,7 +1534,7 @@ fn contest_sync_aggregates_without_handle_and_does_not_fake_last_synced_at() {
     cfg.set_handle("codeforces", "tourist");
     engine.save_config(&cfg).unwrap();
 
-    let cf_only_report = engine.sync(&SyncOptions::default()).unwrap();
+    let cf_only_report = engine.sync_on_startup().unwrap();
     assert_eq!(cf_only_report.platforms.len(), 1);
     assert_eq!(cf_only_report.platforms[0].platform, "codeforces");
     assert!(cf_only_report.platforms[0].ok);

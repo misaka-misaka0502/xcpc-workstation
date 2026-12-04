@@ -45,6 +45,18 @@ pub enum IconRequest {
 }
 
 impl IconRequest {
+    fn is_luogu(&self) -> bool {
+        let url = match self {
+            Self::Page(url) | Self::Image(url) => url,
+        };
+        Url::parse(url).ok().is_some_and(|url| {
+            url.host_str().is_some_and(|host| {
+                let host = host.trim_end_matches('.');
+                host == "luogu.com.cn" || host.ends_with(".luogu.com.cn")
+            })
+        })
+    }
+
     fn cache_stem(&self) -> Option<String> {
         match self {
             // Icons belong to the origin: every page of a site shares one.
@@ -175,6 +187,9 @@ impl FaviconStore {
     /// Whether `req` needs a network lookup: nothing cached, the hit is stale, or a remembered
     /// miss has expired.
     pub fn needs_resolve(&self, req: &IconRequest) -> bool {
+        if req.is_luogu() {
+            return false;
+        }
         let Some(stem) = req.cache_stem() else {
             return false;
         };
@@ -193,6 +208,10 @@ impl FaviconStore {
     /// has no usable icon (remembered for [`MISS_SECS`]). A stale cached icon is kept when the
     /// refresh fails.
     pub fn resolve(&self, req: &IconRequest) -> Option<String> {
+        // Rendering a directory entry must not visit Luogu in the background.
+        if req.is_luogu() {
+            return self.cached(req);
+        }
         let stem = req.cache_stem()?;
         let found = match req {
             IconRequest::Page(page) => self.fetch_page_icon(page),

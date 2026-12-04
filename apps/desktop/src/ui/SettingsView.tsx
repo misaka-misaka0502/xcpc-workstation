@@ -30,6 +30,7 @@ import {
   presentSyncReportToast,
   type ExtendedPluginSummary,
 } from "./OjAccountsCard";
+import { syncOjWithWebSession } from "./ojWebSession";
 import { PluginTrustModal } from "./PluginTrustModal";
 import { chevronTransition, colorTransition, indicatorTransition } from "./tokens";
 import { ShortcutsList } from "./ShortcutsModal";
@@ -1211,7 +1212,7 @@ function AccountsPane() {
       durationMs: 60000,
     });
     try {
-      const report = await preview.syncOj(null, full);
+      const report = await syncOjWithWebSession(null, full);
       syncOverviewFromStore(false);
       refresh();
       if (!report.ok && report.error) {

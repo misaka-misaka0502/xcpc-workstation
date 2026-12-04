@@ -15,6 +15,11 @@ use crate::now_rfc3339_utc;
 
 const CURSOR_KV_KEY: &str = "sync_cursor";
 
+/// Platforms whose synchronization must be started explicitly by the user.
+pub fn is_manual_only_oj(platform: &str) -> bool {
+    platform.trim().eq_ignore_ascii_case("luogu")
+}
+
 /// Options controlling a sync run.
 #[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SyncOptions {
@@ -180,6 +185,19 @@ impl SyncEngine {
     /// completes a sync, so syncing with no configured accounts never writes a misleading
     /// timestamp.
     pub fn sync(&self, options: &SyncOptions) -> Result<SyncReport> {
+        self.sync_with_filter(options, |_| true)
+    }
+
+    /// Runs an incremental startup sync, skipping platforms that require a manual refresh.
+    pub fn sync_on_startup(&self) -> Result<SyncReport> {
+        self.sync_with_filter(&SyncOptions::default(), |id| !is_manual_only_oj(id))
+    }
+
+    fn sync_with_filter(
+        &self,
+        options: &SyncOptions,
+        include_platform: impl Fn(&str) -> bool,
+    ) -> Result<SyncReport> {
         let pm = self.plugin_manager();
         let mut config = SyncConfig::load(&self.data_dir)?;
         let mut db = SyncDb::open(&self.data_dir)?;
@@ -190,6 +208,7 @@ impl SyncEngine {
 
         for plugin in plugins {
             if !plugin.enabled
+                || !include_platform(&plugin.manifest.id)
                 || !plugin
                     .manifest
                     .capabilities
@@ -545,7 +564,7 @@ impl SyncEngine {
     }
 
     /// Parses an external OJ problem URL using enabled `oj_source` plugins, enriches it with
-    /// cached metadata from `oj_sync.db` (and optionally `fetchProblem` if title is missing),
+    /// cached metadata from `oj_sync.db` (optionally via `fetchProblem` for platforms that allow remote lookups),
     /// and suggests a clean valid problem slug.
     pub fn resolve_problem_url(&self, url: &str) -> Result<Option<ResolvedProblemUrl>> {
         let pm = self.plugin_manager();
@@ -559,8 +578,8 @@ impl SyncEngine {
         )
     }
 
-    /// Resolves `url` and always calls `fetchProblem` (even when title is already cached)
-    /// so full `statement_md` and `samples` are available for workspace persistence.
+    /// Resolves `url` and requests the statement and samples, even when the title is cached.
+    /// Platforms that require manual sync use cached metadata only.
     pub fn resolve_problem_url_with_statement(
         &self,
         url: &str,
@@ -650,8 +669,14 @@ fn resolve_problem_url_inner(
         let platform_id = plugin.manifest.id.clone();
         let loaded = pm.load_plugin(&platform_id)?;
         let kv = Arc::new(pm.kv_store(&platform_id)?);
+        let fetch_remote = fetch_remote && !is_manual_only_oj(&platform_id);
+        let mut manifest = loaded.info.manifest.clone();
+        if !fetch_remote {
+            // Block network access before evaluating even the URL parser, including the WebView proxy.
+            manifest.permissions.domains.clear();
+        }
         let host_ctx = HostContext {
-            manifest: loaded.info.manifest.clone(),
+            manifest,
             http_client: Arc::clone(http_client),
             credentials: Arc::clone(credentials),
             kv,

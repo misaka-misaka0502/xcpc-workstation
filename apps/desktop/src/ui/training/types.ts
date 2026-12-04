@@ -323,6 +323,11 @@ export function registerPlatformDisplayNames(
   }
 }
 
+// Matches the Rust sync policy for the official Luogu plugin.
+export function isManualOnlyOj(platform: string): boolean {
+  return platform.trim().toLowerCase() === "luogu";
+}
+
 export function platformDisplayName(platform: string, isEn = false): string {
   const key = platform.trim().toLowerCase();
   switch (key) {
