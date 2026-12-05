@@ -10,13 +10,13 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use serde::{Deserialize, Serialize};
 use xcpc_domain::{
     AchievementDef, AchievementKind, AchievementMetric, AchievementRule, BUILTIN_DEFAULT_PRESET_ID,
-    DEFAULT_FAMILIAR_PROFICIENCY, DEFAULT_PROFICIENT_PROFICIENCY, LocalizedText, MasteryLevel,
-    NodeMasteryThresholds, PROGRESSION_CONFIG_REL_PATH, ProblemMeta, ProficiencySource,
-    ProgressionConfig, SKILL_STATES_REL_PATH, SheetSourceKind, SkillDomainDef, SkillManualStatus,
-    SkillNodeDef, SkillStatesFile, SkillTreeDef, SnippetVerifyReport, SnippetVerifyStatus,
-    TrainingLogEntry, TrainingLogStatus, builtin_default_achievements, builtin_default_skill_tree,
-    normalize_progression_tag, validate_achievements, validate_progression_config,
-    validate_skill_tree,
+    BUILTIN_SFOI_SHEET_ID, DEFAULT_FAMILIAR_PROFICIENCY, DEFAULT_PROFICIENT_PROFICIENCY,
+    LocalizedText, MasteryLevel, NodeMasteryThresholds, PROGRESSION_CONFIG_REL_PATH, ProblemMeta,
+    ProficiencySource, ProgressionConfig, SKILL_STATES_REL_PATH, SheetSourceKind, SkillDomainDef,
+    SkillManualStatus, SkillNodeDef, SkillStatesFile, SkillTreeDef, SnippetVerifyReport,
+    SnippetVerifyStatus, TrainingLogEntry, TrainingLogStatus, builtin_default_achievements,
+    builtin_default_skill_tree, builtin_skill_practice_sheet, normalize_progression_tag,
+    validate_achievements, validate_progression_config, validate_skill_tree,
 };
 use xcpc_storage::Workspace;
 
@@ -296,6 +296,12 @@ pub struct TrainingProgression {
     pub recommended_next_ids: Vec<String>,
     #[serde(default)]
     pub recommended_problems: Vec<RecommendedProblem>,
+    /// Supplemental practice for the built-in tree, with the same AC and library state as sheets.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub skill_practice: Option<ProblemSheetState>,
+    /// Domain recommendations filtered to each skill-tree practice platform.
+    #[serde(default)]
+    pub skill_recommendations: BTreeMap<String, Vec<RecommendedProblem>>,
     #[serde(default)]
     pub sheets: Vec<ProblemSheetState>,
     pub achievement_summary: AchievementSummary,
@@ -765,6 +771,31 @@ pub fn compute_progression(
         difficulty_resolver,
     );
 
+    // Supplementary exercises share AC and library state with sheets while keeping
+    // existing sheet-based mastery scores tied to their original requirements.
+    let skill_practice = if resolved.active_preset_id == BUILTIN_DEFAULT_PRESET_ID {
+        let practice = LoadedProblemSheet {
+            source: SheetSourceKind::Builtin,
+            plugin_id: None,
+            def: builtin_skill_practice_sheet(),
+        };
+        evaluate_problem_sheets(
+            std::slice::from_ref(&practice),
+            &resolved.tree,
+            &history.solved_problems,
+            &problems_by_id,
+            &source_map,
+            &editorial_problem_ids,
+            db,
+            difficulty_resolver,
+        )
+        .sheets
+        .into_iter()
+        .next()
+    } else {
+        None
+    };
+
     // 4. Skill tree attribution & unified 0–100 proficiency derivation.
     let tree_eval = evaluate_skill_tree(
         &resolved.tree,
@@ -777,8 +808,28 @@ pub fn compute_progression(
     );
 
     // 4b. Concrete problem-level next-step recommendations (Phase 8C §5.1).
-    let recommended_problems =
-        compute_recommended_problems(&tree_eval.nodes, &tree_eval.domains, &sheets_eval.sheets);
+    let recommended_problems = compute_recommended_problems(
+        &tree_eval.nodes,
+        &tree_eval.domains,
+        &sheets_eval.sheets,
+        None,
+        None,
+    );
+    let skill_recommendations = ["luogu", "codeforces"]
+        .into_iter()
+        .map(|platform| {
+            (
+                platform.to_owned(),
+                compute_recommended_problems(
+                    &tree_eval.nodes,
+                    &tree_eval.domains,
+                    &sheets_eval.sheets,
+                    Some(platform),
+                    skill_practice.as_ref(),
+                ),
+            )
+        })
+        .collect();
 
     // 5. Declarative achievement evaluation with ascending-timestamp backtracking.
     let mut achievement_states = Vec::with_capacity(resolved.achievements.len());
@@ -863,6 +914,8 @@ pub fn compute_progression(
         nodes: tree_eval.nodes,
         recommended_next_ids: tree_eval.recommended_next_ids,
         recommended_problems,
+        skill_practice,
+        skill_recommendations,
         sheets: sheets_eval.sheets,
         achievement_summary,
         achievements: achievement_states,
@@ -1574,6 +1627,31 @@ fn section_completed_at(sec: &ProblemSheetSectionState, include_optional: bool) 
     }
 }
 
+fn sheet_problem_url(platform: &str, key: &str) -> Option<String> {
+    match platform {
+        "luogu" if !key.is_empty() && key.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_') => {
+            Some(format!("https://www.luogu.com.cn/problem/{key}"))
+        }
+        "codeforces" => {
+            let (contest, index) = key.split_at(key.bytes().take_while(u8::is_ascii_digit).count());
+            let contest_id: u32 = contest.parse().ok()?;
+            if !index.as_bytes().first().is_some_and(u8::is_ascii_alphabetic)
+                || !index.bytes().all(|b| b.is_ascii_alphanumeric())
+            {
+                return None;
+            }
+            let index = index.to_ascii_uppercase();
+            let path = if contest_id >= 100_000 {
+                format!("gym/{contest_id}/problem/{index}")
+            } else {
+                format!("problemset/problem/{contest_id}/{index}")
+            };
+            Some(format!("https://codeforces.com/{path}"))
+        }
+        _ => None,
+    }
+}
+
 #[allow(clippy::too_many_arguments)]
 fn evaluate_problem_sheets(
     loaded: &[LoadedProblemSheet],
@@ -1763,16 +1841,24 @@ fn evaluate_problem_sheets(
                     solved_items += 1;
                 }
 
+                let cached = norm_platform
+                    .as_deref()
+                    .zip(clean_key.as_deref())
+                    .and_then(|(platform, key)| db.lookup_problem_meta(platform, key).ok().flatten());
+                let url = item_def
+                    .url
+                    .clone()
+                    .or_else(|| matched.and_then(|m| m.url.clone()))
+                    .or_else(|| cached.as_ref().and_then(|m| m.url.clone()))
+                    .or_else(|| {
+                        norm_platform
+                            .as_deref()
+                            .zip(clean_key.as_deref())
+                            .and_then(|(platform, key)| sheet_problem_url(platform, key))
+                    });
                 let item_rating = matched
                     .and_then(|m| m.rating)
-                    .or_else(|| match (&norm_platform, &clean_key) {
-                        (Some(p), Some(k)) => db
-                            .lookup_problem_meta(p, k)
-                            .ok()
-                            .flatten()
-                            .and_then(|m| m.raw_rating),
-                        _ => None,
-                    })
+                    .or_else(|| cached.as_ref().and_then(|m| m.raw_rating))
                     .or(item_def.rating);
                 let display = norm_platform
                     .as_deref()
@@ -1783,7 +1869,7 @@ fn evaluate_problem_sheets(
                     problem_key: clean_key,
                     problem_id: clean_pid,
                     title,
-                    url: item_def.url.clone(),
+                    url,
                     rating: item_rating,
                     difficulty_label: display.as_ref().map(|d| d.label.clone()),
                     difficulty_label_en: display.as_ref().and_then(|d| d.label_en.clone()),
@@ -2015,7 +2101,10 @@ fn evaluate_skill_tree(
                 platform: prob.platform.clone(),
                 problem_key: prob.problem_key.clone(),
                 title: prob.title.clone(),
-                url: prob.url.clone(),
+                url: prob
+                    .url
+                    .clone()
+                    .or_else(|| sheet_problem_url(&prob.platform, &prob.problem_key)),
                 rating: prob.rating,
                 effective_priority: eff_prio,
                 difficulty_label: display.as_ref().map(|d| d.label.clone()),
@@ -2653,6 +2742,8 @@ fn compute_recommended_problems(
     nodes: &[SkillNodeState],
     domains: &[SkillDomainState],
     sheets: &[ProblemSheetState],
+    platform: Option<&str>,
+    practice: Option<&ProblemSheetState>,
 ) -> Vec<RecommendedProblem> {
     let domain_order: HashMap<&str, u32> =
         domains.iter().map(|d| (d.id.as_str(), d.order)).collect();
@@ -2680,7 +2771,7 @@ fn compute_recommended_problems(
             matches!(
                 n.level,
                 MasteryLevel::Learning | MasteryLevel::Novice | MasteryLevel::Familiar
-            ) && !n.bound_sections.is_empty()
+            )
         })
         .collect();
     in_progress.sort_by(|a, b| {
@@ -2692,7 +2783,7 @@ fn compute_recommended_problems(
     // Priority 2: the per-domain next-step node (untouched, prerequisites known).
     let mut next_nodes: Vec<&SkillNodeState> = nodes
         .iter()
-        .filter(|n| n.recommended_next && !n.bound_sections.is_empty())
+        .filter(|n| n.recommended_next)
         .collect();
     next_nodes.sort_by(|a, b| in_domain_order(a, b));
 
@@ -2712,14 +2803,36 @@ fn compute_recommended_problems(
             &ProblemSheetSectionState,
             &ProblemSheetItemState,
         )> = Vec::new();
+        let matches_platform = |item: &ProblemSheetItemState| {
+            platform.is_none_or(|p| item.platform.as_deref() == Some(p))
+        };
+        let mut has_practice = false;
+        if let Some(sheet) = practice
+            && let Some(sec) = sheet.sections.iter().find(|sec| sec.id == node.id)
+        {
+            for item in sec.items.iter().filter(|item| matches_platform(item)) {
+                has_practice = true;
+                if !item.solved {
+                    candidates.push((sheet, sec, item));
+                }
+            }
+        }
         for bref in &node.bound_sections {
             if let Some(&(sheet, sec)) =
                 section_lookup.get(&(bref.sheet_id.as_str(), bref.section_id.as_str()))
             {
-                for item in &sec.items {
-                    if !item.solved {
-                        candidates.push((sheet, sec, item));
-                    }
+                if has_practice
+                    && sheet.id == BUILTIN_SFOI_SHEET_ID
+                    && sheet.source == SheetSourceKind::Builtin
+                {
+                    continue;
+                }
+                for item in sec
+                    .items
+                    .iter()
+                    .filter(|item| matches_platform(item) && !item.solved)
+                {
+                    candidates.push((sheet, sec, item));
                 }
             }
         }

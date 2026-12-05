@@ -19,6 +19,12 @@ pub fn builtin_sfoi_luogu_sheet() -> ProblemSheetDef {
         .expect("embedded sfoi-luogu-sheet.toml must be valid TOML matching ProblemSheetDef")
 }
 
+/// Topic-focused practice for the built-in skill tree.
+pub fn builtin_skill_practice_sheet() -> ProblemSheetDef {
+    toml::from_str(include_str!("../data/skill-practice.toml"))
+        .expect("embedded skill-practice.toml must match ProblemSheetDef")
+}
+
 fn domain(id: &str, zh: &str, en: &str, order: u32) -> SkillDomainDef {
     SkillDomainDef {
         id: id.to_owned(),

@@ -248,6 +248,8 @@ export interface AchievementSummary {
   latest_unlocked_id?: string | null;
 }
 
+export type SkillPracticePlatform = "luogu" | "codeforces";
+
 export interface TrainingProgression {
   active_preset_id: string;
   active_preset_name: LocalizedText;
@@ -258,6 +260,8 @@ export interface TrainingProgression {
   nodes: SkillNodeState[];
   recommended_next_ids: string[];
   recommended_problems: RecommendedProblem[];
+  skill_recommendations?: Partial<Record<SkillPracticePlatform, RecommendedProblem[]>>;
+  skill_practice?: ProblemSheetState | null;
   sheets: ProblemSheetState[];
   achievement_summary: AchievementSummary;
   achievements: AchievementState[];

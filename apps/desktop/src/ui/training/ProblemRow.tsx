@@ -1,7 +1,4 @@
-// Shared problem row (Phase 8E §5 / B-7):
-//   [✓ or blank]  P1000  Title  [+]  note   [NativeDiff]  Optional
-// Whole row clickable: opens in library if ingested, else ingests (or opens external URL).
-// No hollow circle: solved shows a check, unsolved shows nothing.
+// The title opens the problem. The adjacent plus is the only import action.
 
 import { signal, Text, View } from "nsh";
 import { Icon } from "../Icon";
@@ -48,28 +45,22 @@ export function ProblemRow(props: {
   const synced = () => item().solved && item().solved_by_oj === true;
   const canToggle = () => !props.readOnly && !synced() && !!props.onToggleAc;
   const noteText = () => (props.dense ? "" : resolveLocalized(item().note));
-  const canIngest = () => !item().library_problem_id && !!props.onIngest && !props.readOnly;
-  const rowAction = (): (() => void) | undefined => {
-    const it = item();
-    if (it.library_problem_id && props.onOpenLibrary) {
-      return () => props.onOpenLibrary?.(it.library_problem_id!);
-    }
-    if (!it.library_problem_id && props.onIngest && !props.readOnly) {
-      return () => props.onIngest?.();
-    }
-    if (it.url && props.onOpenExternal) {
-      return () => props.onOpenExternal?.(it.url!);
-    }
-    return undefined;
+  const canIngest = () =>
+    !props.readOnly && !!props.onIngest && !item().library_problem_id && !item().problem_id
+    && (!!item().url || (!!item().platform && !!item().problem_key));
+  const titleAction = (): (() => void) | undefined => {
+    const { url, library_problem_id, problem_id } = item();
+    if (url && props.onOpenExternal) return () => props.onOpenExternal?.(url);
+    const localId = library_problem_id ?? problem_id;
+    return localId && props.onOpenLibrary ? () => props.onOpenLibrary?.(localId) : undefined;
   };
 
   return (
     <View
       testID={props.testID}
-      onPress={rowAction()}
       onFocusIn={() => focusWithin.set(true)}
       onFocusOut={() => focusWithin.set(false)}
-      class={`group hover:bg-muted ${rowAction() ? FOCUS_RING : ""}`}
+      class="group hover:bg-muted"
       style={{
         height: props.dense ? PROBLEM_ROW_DENSE_H : PROBLEM_ROW_H,
         paddingLeft: SPACE[4],
@@ -78,7 +69,6 @@ export function ProblemRow(props: {
         flexDirection: "row",
         alignItems: "center",
         gap: SPACE[8],
-        cursor: rowAction() ? "pointer" : undefined,
         ...colorTransition(),
       }}
     >
@@ -92,19 +82,29 @@ export function ProblemRow(props: {
         </Text>
       </If>
 
-      {/* Title + hover `+` right next to the title when not yet in library */}
+      {/* Keep the title and import button as separate targets. */}
       <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE[4], flexShrink: 1, minWidth: 0 }}>
         <TruncText
-          style={[props.dense ? TYPE.caption : TYPE.body, { flexShrink: 1, minWidth: 0, numberOfLines: 1, textOverflow: "ellipsis" }]}
-          class={item().solved ? "text-muted-foreground" : "text-foreground"}
+          testID={`${props.testID}-title`}
+          onPress={titleAction()}
+          style={[
+            props.dense ? TYPE.caption : TYPE.body,
+            {
+              flexShrink: 1,
+              minWidth: 0,
+              numberOfLines: 1,
+              textOverflow: "ellipsis",
+              cursor: titleAction() ? "pointer" : undefined,
+            },
+          ]}
+          class={titleAction()
+            ? `text-ring hover:underline ${FOCUS_RING}`
+            : item().solved ? "text-muted-foreground" : "text-foreground"}
         >
           {item().title || keyLabel()}
         </TruncText>
         <If when={canIngest()}>
-          <View
-            class={focusWithin() ? "" : "opacity-0 group-hover:opacity-100"}
-            style={{ flexShrink: 0 }}
-          >
+          <View style={{ flexShrink: 0 }}>
             <IconBtn
               testID={`${props.testID}-ingest`}
               icon="plus"
@@ -187,4 +187,3 @@ export function ProblemRow(props: {
     </View>
   );
 }
-

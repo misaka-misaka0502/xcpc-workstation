@@ -1584,6 +1584,8 @@ export const zhCN = {
   "training.progression.nextGapProficiency": "还差 {points} 分到{level}",
   "training.progression.nextGapRequired": "还需完成 {count} 道必做题才能到{level}",
   "training.progression.nextGapBoth": "还差 {points} 分，并完成 {count} 道必做题，才能到{level}",
+  "training.progression.practiceTitle": "专项练习",
+  "training.progression.practiceEmpty": "此节点暂无所选平台的练习题",
   "training.progression.boundSheetTitle": "题单题目",
   "training.progression.openSheetSection": "前往题单章节",
   "training.progression.prereqsTitle": "前置",

@@ -21,7 +21,7 @@ import { Input } from "nsh/base";
 import { Preview } from "xcpc-workstation/native";
 import { Icon } from "../Icon";
 import { resolveLocalized, t } from "../i18n";
-import { Btn, Chip, FOCUS_RING, IconBtn, RatingBadge, tip, TruncText } from "../kit";
+import { Btn, Chip, FOCUS_RING, IconBtn, tip, TruncText } from "../kit";
 import { PageLoading } from "../layout";
 import { AppMenu, type MenuEntry } from "../Menu";
 import { cardShadow, popoverShadow, skillTreePalette, token } from "../theme";
@@ -64,6 +64,7 @@ import {
   type SkillDomainState,
   type SkillManualStatus,
   type SkillNodeState,
+  type SkillPracticePlatform,
   type ToggleSheetItemAcRequest,
   type TrainingProgression,
 } from "./progressionLogic";
@@ -74,6 +75,7 @@ const NARROW_BREAKPOINT = 960;
 const DOT_GRID_STEP = 20;
 const MAX_RECENT_SHOWN = 3;
 const NODE_BAR_H = 3;
+const SFOI_SHEET_ID = "builtin:sfoi-luogu";
 
 function levelDisplayLabel(level: MasteryLevel): string {
   switch (level) {
@@ -225,6 +227,7 @@ function SkillNodeCard(props: {
 
 export function SkillTreePane(props: {
   progression: TrainingProgression | undefined;
+  practicePlatform: SkillPracticePlatform;
   selectedDomainId: string;
   selectedNodeId: string | null;
   readOnly?: boolean;
@@ -238,7 +241,7 @@ export function SkillTreePane(props: {
   onDrilldownNode: (node: SkillNodeState) => void;
   onOpenSnippet?: (slug: string) => void;
   onOpenWiki?: (target: { docUid: string; anchor?: string }) => void;
-  onOpenProblemEditorial?: (problemId: string) => void;
+  onOpenProblem?: (problemId: string) => void;
 }) {
   const paneWidth = signal(1120);
   const canvasSize = signal({ width: 640, height: 480 });
@@ -254,7 +257,7 @@ export function SkillTreePane(props: {
   const domains = computed(() => props.progression?.domains ?? []);
   const allNodes = computed(() => props.progression?.nodes ?? []);
   const sheets = computed(() => props.progression?.sheets ?? []);
-  const hasSheets = computed(() => sheets().length > 0);
+  const hasSheets = computed(() => sheets().length > 0 || !!props.progression?.skill_practice);
 
   const nodeById = computed(() => {
     const m = new Map<string, SkillNodeState>();
@@ -277,7 +280,10 @@ export function SkillTreePane(props: {
   const domainRecommendations = computed<RecommendedProblem[]>(() => {
     const dom = activeDomain();
     if (!dom) return [];
-    return (props.progression?.recommended_problems ?? []).filter((r) => r.domain_id === dom.id);
+    const platform = props.practicePlatform;
+    const recommendations = props.progression?.skill_recommendations?.[platform]
+      ?? props.progression?.recommended_problems ?? [];
+    return recommendations.filter((r) => r.domain_id === dom.id && r.platform === platform);
   });
 
   const dagLayout = computed(() => layoutDomainDag(domainNodes()));
@@ -288,11 +294,53 @@ export function SkillTreePane(props: {
     props.selectedNodeId ? nodeById().get(props.selectedNodeId) : undefined,
   );
 
-  const selectedBoundSections = computed(() => {
-    const sel = selectedNode();
-    if (!sel || sel.bound_sections.length === 0) return [];
-    return resolveBoundSections(sheets(), sel.bound_sections);
+  const selectedProblemGroups = computed(() => {
+    const node = selectedNode();
+    if (!node) return [];
+    const platform = props.practicePlatform;
+    const practice = props.progression?.skill_practice?.sections.find((section) => section.id === node.id);
+    const practiceItems = practice?.items.filter((item) => item.platform === platform) ?? [];
+    const hasOriginalSheet = sheets().some((sheet) => sheet.id === SFOI_SHEET_ID && sheet.source === "builtin");
+    const originalSection = hasOriginalSheet && platform === "luogu"
+      ? node.bound_sections.find((ref) => ref.sheet_id === SFOI_SHEET_ID)
+      : undefined;
+    const groups = practiceItems.length
+      ? [{
+          sheetId: originalSection?.sheet_id ?? null,
+          sectionId: originalSection?.section_id ?? node.id,
+          name: t("training.progression.practiceTitle"),
+          items: practiceItems,
+        }]
+      : [];
+
+    for (const { ref, section } of resolveBoundSections(sheets(), node.bound_sections)) {
+      if (practiceItems.length && originalSection === ref) continue;
+      const items = section?.items.filter((item) => item.platform === platform) ?? [];
+      if (items.length) {
+        groups.push({
+          sheetId: ref.sheet_id,
+          sectionId: ref.section_id,
+          name: resolveLocalized(ref.section_name) || ref.section_id,
+          items,
+        });
+      }
+    }
+    return groups;
   });
+
+  const recentProblems = computed(() =>
+    (selectedNode()?.recent_problems ?? [])
+      .filter((item) => item.platform === props.practicePlatform)
+      .slice(0, MAX_RECENT_SHOWN),
+  );
+
+  const recommendationItem = (rec: RecommendedProblem): ProblemSheetItemState => {
+    const practice = props.progression?.skill_practice;
+    const sheet = practice?.id === rec.sheet_id ? practice : sheets().find((s) => s.id === rec.sheet_id);
+    return sheet?.sections.find((section) => section.id === rec.section_id)
+      ?.items.find((item) => sheetItemKey(item) === sheetItemKey(rec))
+      ?? { ...rec, solved: false, solved_by_oj: false, has_editorial: false };
+  };
 
   const hasWikiPacks = computed(() => {
     pluginsRevision();
@@ -561,54 +609,40 @@ export function SkillTreePane(props: {
               >
                 <View>
                   <Each of={domainRecommendations()} key={(r) => `${r.sheet_id}:${r.section_id}:${sheetItemKey(r)}`}>
-                    {(rec) => (
-                      <View style={{ gap: SPACE[2] }}>
-                        <ProblemRow
-                          testID={`skill-rec-problem-${rec().problem_key ?? rec().problem_id ?? rec().title}`}
-                          dense
-                          item={{ ...rec(), solved: false }}
-                          readOnly={props.readOnly || !props.onToggleSheetItemAc}
-                          onToggleAc={() => toggleItemAc({ ...rec(), solved: false })}
-                          onOpenExternal={openExternal}
-                          onOpenLibrary={props.onOpenProblemEditorial}
-                          onIngest={
-                            props.onIngestSheetItem
-                              ? () =>
-                                  props.onIngestSheetItem?.({
-                                    platform: rec().platform ?? null,
-                                    problem_key: rec().problem_key ?? null,
-                                    problem_id: rec().problem_id ?? null,
-                                    title: rec().title,
-                                    url: rec().url ?? null,
-                                    rating: null,
-                                    required: rec().required,
-                                    note: rec().note ?? null,
-                                    solved: false,
-                                    solved_by_oj: false,
-                                    has_editorial: false,
-                                  })
-                              : undefined
-                          }
-                        />
-                        <View
-                          testID={`skill-rec-node-${rec().node_id}`}
-                          onPress={() => jumpToNode(rec().node_id)}
-                          class={`hover:bg-muted ${FOCUS_RING}`}
-                          style={{
-                            alignSelf: "flex-start",
-                            marginLeft: SPACE[4],
-                            paddingLeft: SPACE[4],
-                            paddingRight: SPACE[4],
-                            borderRadius: RADIUS.xs,
-                            ...colorTransition(),
-                          }}
-                        >
-                          <Text style={TYPE.caption} class="text-secondary-foreground">
-                            {resolveLocalized(rec().node_name) || rec().node_id}
-                          </Text>
+                    {(rec) => {
+                      const item = () => recommendationItem(rec());
+                      return (
+                        <View style={{ gap: SPACE[2] }}>
+                          <ProblemRow
+                            testID={`skill-rec-problem-${rec().problem_key ?? rec().problem_id ?? rec().title}`}
+                            dense
+                            item={item()}
+                            readOnly={props.readOnly}
+                            onToggleAc={props.onToggleSheetItemAc ? () => toggleItemAc(item()) : undefined}
+                            onOpenExternal={openExternal}
+                            onOpenLibrary={props.onOpenProblem}
+                            onIngest={props.onIngestSheetItem ? () => props.onIngestSheetItem?.(item()) : undefined}
+                          />
+                          <View
+                            testID={`skill-rec-node-${rec().node_id}`}
+                            onPress={() => jumpToNode(rec().node_id)}
+                            class={`hover:bg-muted ${FOCUS_RING}`}
+                            style={{
+                              alignSelf: "flex-start",
+                              marginLeft: SPACE[4],
+                              paddingLeft: SPACE[4],
+                              paddingRight: SPACE[4],
+                              borderRadius: RADIUS.xs,
+                              ...colorTransition(),
+                            }}
+                          >
+                            <Text style={TYPE.caption} class="text-secondary-foreground">
+                              {resolveLocalized(rec().node_name) || rec().node_id}
+                            </Text>
+                          </View>
                         </View>
-                      </View>
-                    )}
+                      );
+                    }}
                   </Each>
                 </View>
               </If>
@@ -716,54 +750,50 @@ export function SkillTreePane(props: {
               </If>
             </View>
 
-            {/* 2. Sheet problems (main body) */}
-            <Each of={selectedBoundSections()} key={(b) => `${b.ref.sheet_id}:${b.ref.section_id}`}>
-              {(bound) => {
-                const bRef = () => bound().ref;
-                const items = () => bound().section?.items ?? [];
-                return (
-                  <View testID="skill-inspector-bound-sheets" style={{ gap: SPACE[8] }}>
-                    <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: SPACE[8] }}>
-                      {sectionLabel(
-                        selectedBoundSections().length > 1
-                          ? resolveLocalized(bRef().section_name) || bRef().section_id
-                          : t("training.progression.boundSheetTitle"),
+            <If when={selectedProblemGroups().length === 0}>
+              {sectionLabel(t("training.progression.practiceEmpty"))}
+            </If>
+            <Each of={selectedProblemGroups()} key={(group) => `${group.sheetId ?? ""}:${group.sectionId}`}>
+              {(group) => (
+                <View testID="skill-inspector-bound-sheets" style={{ gap: SPACE[8] }}>
+                  <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: SPACE[8] }}>
+                    {sectionLabel(group().name)}
+                    <Text style={[TYPE.caption, { fontVariant: ["tabular-nums"] }]} class="text-muted-foreground">
+                      {`${group().items.filter((item) => item.solved).length} / ${group().items.length}`}
+                    </Text>
+                  </View>
+                  <View>
+                    <Each of={group().items} key={sheetItemKey}>
+                      {(item) => (
+                        <ProblemRow
+                          testID={`skill-bound-item-${sheetItemKey(item())}`}
+                          dense
+                          item={item()}
+                          readOnly={props.readOnly}
+                          onToggleAc={props.onToggleSheetItemAc ? () => toggleItemAc(item()) : undefined}
+                          onOpenExternal={openExternal}
+                          onOpenLibrary={props.onOpenProblem}
+                          onIngest={props.onIngestSheetItem ? () => props.onIngestSheetItem?.(item()) : undefined}
+                        />
                       )}
-                      <Text style={[TYPE.caption, { fontVariant: ["tabular-nums"] }]} class="text-muted-foreground">
-                        {`${bRef().solved_items} / ${bRef().total_items}`}
-                      </Text>
-                    </View>
-                    <View>
-                      <Each of={items()} key={(it) => sheetItemKey(it)}>
-                        {(item) => (
-                          <ProblemRow
-                            testID={`skill-bound-item-${sheetItemKey(item())}`}
-                            dense
-                            item={item()}
-                            readOnly={props.readOnly || !props.onToggleSheetItemAc}
-                            onToggleAc={() => toggleItemAc(item())}
-                            onOpenExternal={openExternal}
-                            onOpenLibrary={props.onOpenProblemEditorial}
-                            onIngest={props.onIngestSheetItem ? () => props.onIngestSheetItem?.(item()) : undefined}
-                          />
-                        )}
-                      </Each>
-                    </View>
-                    <If when={props.onOpenSheetSection}>
+                    </Each>
+                  </View>
+                  <If when={group().sheetId && props.onOpenSheetSection ? group().sheetId : null}>
+                    {(sheetId) => (
                       <View style={{ alignItems: "flex-start" }}>
                         <Btn
-                          testID={`skill-open-sheet-section-${bRef().section_id}`}
+                          testID={`skill-open-sheet-section-${group().sectionId}`}
                           label={t("training.progression.openSheetSection")}
                           icon="arrowRight"
                           size="sm"
                           variant="ghost"
-                          onPress={() => props.onOpenSheetSection?.(bRef().sheet_id, bRef().section_id)}
+                          onPress={() => props.onOpenSheetSection?.(sheetId(), group().sectionId)}
                         />
                       </View>
-                    </If>
-                  </View>
-                );
-              }}
+                    )}
+                  </If>
+                </View>
+              )}
             </Each>
 
             {/* 3. Prerequisites */}
@@ -986,45 +1016,31 @@ export function SkillTreePane(props: {
             </If>
 
             {/* 4. Recent solves (≤ 3) */}
-            <If when={sel().recent_problems.length > 0}>
+            <If when={recentProblems().length > 0}>
               <View style={{ gap: SPACE[8] }}>
                 {sectionLabel(t("training.progression.recentProblemsTitle"))}
                 <View>
-                  <Each of={sel().recent_problems.slice(0, MAX_RECENT_SHOWN)} key={(p) => `${p.platform}:${p.problem_key}`}>
-                    {(prob) => (
-                      <View
-                        testID={`skill-recent-problem-${prob().problem_key}`}
-                        onPress={prob().url ? () => openExternal(prob().url) : undefined}
-                        class={`hover:bg-muted ${FOCUS_RING}`}
-                        style={{
-                          height: CONTROL.lg,
-                          paddingLeft: SPACE[4],
-                          paddingRight: SPACE[4],
-                          borderRadius: RADIUS.sm,
-                          flexDirection: "row",
-                          alignItems: "center",
-                          gap: SPACE[8],
-                          ...colorTransition(),
-                        }}
-                      >
-                        <TruncText
-                          style={[TYPE.caption, { flex: 1, minWidth: 0, numberOfLines: 1, textOverflow: "ellipsis" }]}
-                          class="text-foreground"
-                        >
-                          {prob().title || prob().problem_key}
-                        </TruncText>
-                        <If when={prob().rating != null || prob().difficulty_label}>
-                          <RatingBadge
-                            tone="oj"
-                            rating={prob().rating}
-                            platform={prob().platform}
-                            label={prob().difficulty_label}
-                            labelEn={prob().difficulty_label_en}
-                            color={prob().difficulty_color}
-                          />
-                        </If>
-                      </View>
-                    )}
+                  <Each of={recentProblems()} key={(item) => `${item.platform}:${item.problem_key}`}>
+                    {(prob) => {
+                      const item = (): ProblemSheetItemState => ({
+                        ...prob(),
+                        title: prob().title || prob().problem_key,
+                        required: true,
+                        solved: true,
+                        solved_by_oj: false,
+                      });
+                      return (
+                        <ProblemRow
+                          testID={`skill-recent-problem-${prob().problem_key}`}
+                          dense
+                          item={item()}
+                          readOnly={props.readOnly}
+                          onOpenExternal={openExternal}
+                          onOpenLibrary={props.onOpenProblem}
+                          onIngest={props.onIngestSheetItem ? () => props.onIngestSheetItem?.(item()) : undefined}
+                        />
+                      );
+                    }}
                   </Each>
                 </View>
                 <View style={{ alignItems: "flex-start" }}>

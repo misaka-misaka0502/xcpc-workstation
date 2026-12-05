@@ -1,0 +1,1696 @@
+# Curated practice for the default skill tree. Order is from the first exercise to follow-ups.
+# Only problem references and public metadata are included.
+# Luogu: https://www.luogu.com.cn/problem/list and https://www.luogu.com.cn/training/list
+# The Luogu selection also includes classics from StudyingFather's SFOI list.
+# SFOI data attribution: https://github.com/SFOI-Team/luogu-problem-list
+# CC BY-SA 4.0 + SATA: https://creativecommons.org/licenses/by-sa/4.0/
+# https://github.com/zTrix/sata-license
+# Codeforces: https://codeforces.com/problemset and https://codeforces.com/gym
+# Rating is omitted when an official difficulty is unavailable.
+
+id = "builtin:skill-practice"
+name = { zh = "技能树专项练习", en = "Skill Tree Practice" }
+
+[[sections]]
+id = "intro-warmup"
+name = { zh = "试机题", en = "Warm-up Problems" }
+items = [
+  { platform = "luogu", problem_key = "P1001", title = "A+B Problem", url = "https://www.luogu.com.cn/problem/P1001" },
+  { platform = "luogu", problem_key = "P1425", title = "小鱼的游泳时间", url = "https://www.luogu.com.cn/problem/P1425", rating = 1 },
+  { platform = "luogu", problem_key = "P5715", title = "【深基3.例8】三位数排序", url = "https://www.luogu.com.cn/problem/P5715", rating = 1 },
+  { platform = "luogu", problem_key = "P1008", title = "[NOIP 1998 普及组] 三连击", url = "https://www.luogu.com.cn/problem/P1008", rating = 2 },
+  { platform = "codeforces", problem_key = "231A", title = "Team", url = "https://codeforces.com/problemset/problem/231/A", rating = 800 },
+  { platform = "codeforces", problem_key = "282A", title = "Bit++", url = "https://codeforces.com/problemset/problem/282/A", rating = 800 },
+  { platform = "codeforces", problem_key = "4A", title = "Watermelon", url = "https://codeforces.com/problemset/problem/4/A", rating = 800 },
+  { platform = "codeforces", problem_key = "263A", title = "Beautiful Matrix", url = "https://codeforces.com/problemset/problem/263/A", rating = 800 },
+]
+
+[[sections]]
+id = "intro-basics"
+name = { zh = "从零开始", en = "Getting Started" }
+items = [
+  { platform = "luogu", problem_key = "P1423", title = "小玉在游泳", url = "https://www.luogu.com.cn/problem/P1423", rating = 1 },
+  { platform = "luogu", problem_key = "P5710", title = "【深基3.例2】数的性质", url = "https://www.luogu.com.cn/problem/P5710", rating = 1 },
+  { platform = "luogu", problem_key = "P1085", title = "[NOIP 2004 普及组] 不高兴的津津", url = "https://www.luogu.com.cn/problem/P1085", rating = 1 },
+  { platform = "luogu", problem_key = "P1307", title = "[NOIP 2011 普及组] 数字反转", url = "https://www.luogu.com.cn/problem/P1307", rating = 1 },
+  { platform = "luogu", problem_key = "P5722", title = "【深基4.例11】数列求和", url = "https://www.luogu.com.cn/problem/P5722", rating = 1 },
+  { platform = "luogu", problem_key = "P1089", title = "[NOIP 2004 提高组] 津津的储蓄计划", url = "https://www.luogu.com.cn/problem/P1089", rating = 1 },
+  { platform = "codeforces", problem_key = "546A", title = "Soldier and Bananas", url = "https://codeforces.com/problemset/problem/546/A", rating = 800 },
+  { platform = "codeforces", problem_key = "158A", title = "Next Round", url = "https://codeforces.com/problemset/problem/158/A", rating = 800 },
+  { platform = "codeforces", problem_key = "977A", title = "Wrong Subtraction", url = "https://codeforces.com/problemset/problem/977/A", rating = 800 },
+  { platform = "codeforces", problem_key = "110A", title = "Nearly Lucky Number", url = "https://codeforces.com/problemset/problem/110/A", rating = 800 },
+  { platform = "codeforces", problem_key = "116A", title = "Tram", url = "https://codeforces.com/problemset/problem/116/A", rating = 800 },
+  { platform = "codeforces", problem_key = "486A", title = "Calculating Function", url = "https://codeforces.com/problemset/problem/486/A", rating = 800 },
+]
+
+[[sections]]
+id = "intro-arrays"
+name = { zh = "数组基础", en = "Array Basics" }
+items = [
+  { platform = "luogu", problem_key = "P1427", title = "小鱼的数字游戏", url = "https://www.luogu.com.cn/problem/P1427", rating = 1 },
+  { platform = "luogu", problem_key = "P1047", title = "[NOIP 2005 普及组] 校门外的树", url = "https://www.luogu.com.cn/problem/P1047", rating = 1 },
+  { platform = "luogu", problem_key = "P1567", title = "统计天数", url = "https://www.luogu.com.cn/problem/P1567", rating = 1 },
+  { platform = "luogu", problem_key = "P2141", title = "[NOIP 2014 普及组] 珠心算测验", url = "https://www.luogu.com.cn/problem/P2141", rating = 2 },
+  { platform = "luogu", problem_key = "P2550", title = "[AHOI2001] 彩票摇奖", url = "https://www.luogu.com.cn/problem/P2550", rating = 1 },
+  { platform = "luogu", problem_key = "P2911", title = "[USACO08OCT] Bovine Bones G", url = "https://www.luogu.com.cn/problem/P2911", rating = 1 },
+  { platform = "codeforces", problem_key = "136A", title = "Presents", url = "https://codeforces.com/problemset/problem/136/A", rating = 800 },
+  { platform = "codeforces", problem_key = "228A", title = "Is your horseshoe on the other hoof?", url = "https://codeforces.com/problemset/problem/228/A", rating = 800 },
+  { platform = "codeforces", problem_key = "144A", title = "Arrival of the General", url = "https://codeforces.com/problemset/problem/144/A", rating = 800 },
+  { platform = "codeforces", problem_key = "1462A", title = "Favorite Sequence", url = "https://codeforces.com/problemset/problem/1462/A", rating = 800 },
+  { platform = "codeforces", problem_key = "1201A", title = "Important Exam", url = "https://codeforces.com/problemset/problem/1201/A", rating = 900 },
+  { platform = "codeforces", problem_key = "1551B1", title = "Wonderful Coloring - 1", url = "https://codeforces.com/problemset/problem/1551/B1", rating = 800 },
+]
+
+[[sections]]
+id = "intro-strings"
+name = { zh = "字符串基础", en = "Basic Strings" }
+items = [
+  { platform = "luogu", problem_key = "P5733", title = "【深基6.例1】自动修正", url = "https://www.luogu.com.cn/problem/P5733", rating = 1 },
+  { platform = "luogu", problem_key = "P5015", title = "[NOIP 2018 普及组] 标题统计", url = "https://www.luogu.com.cn/problem/P5015", rating = 1 },
+  { platform = "luogu", problem_key = "P1055", title = "[NOIP 2008 普及组] ISBN 号码", url = "https://www.luogu.com.cn/problem/P1055", rating = 2 },
+  { platform = "luogu", problem_key = "P1308", title = "[NOIP 2011 普及组] 统计单词数", url = "https://www.luogu.com.cn/problem/P1308", rating = 2 },
+  { platform = "luogu", problem_key = "P5734", title = "【深基6.例6】文字处理软件", url = "https://www.luogu.com.cn/problem/P5734", rating = 2 },
+  { platform = "luogu", problem_key = "P5587", title = "打字练习", url = "https://www.luogu.com.cn/problem/P5587", rating = 3 },
+  { platform = "codeforces", problem_key = "112A", title = "Petya and Strings", url = "https://codeforces.com/problemset/problem/112/A", rating = 800 },
+  { platform = "codeforces", problem_key = "1367A", title = "Short Substrings", url = "https://codeforces.com/problemset/problem/1367/A", rating = 800 },
+  { platform = "codeforces", problem_key = "520A", title = "Pangram", url = "https://codeforces.com/problemset/problem/520/A", rating = 800 },
+  { platform = "codeforces", problem_key = "474A", title = "Keyboard", url = "https://codeforces.com/problemset/problem/474/A", rating = 900 },
+  { platform = "codeforces", problem_key = "118A", title = "String Task", url = "https://codeforces.com/problemset/problem/118/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "131A", title = "cAPS lOCK", url = "https://codeforces.com/problemset/problem/131/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "43A", title = "Football", url = "https://codeforces.com/problemset/problem/43/A", rating = 1000 },
+]
+
+[[sections]]
+id = "intro-recursion"
+name = { zh = "函数、递归及递推", en = "Functions, Recursion & Recurrence" }
+items = [
+  { platform = "luogu", problem_key = "P1028", title = "[NOIP 2001 普及组] 数的计算", url = "https://www.luogu.com.cn/problem/P1028", rating = 2 },
+  { platform = "luogu", problem_key = "P1192", title = "台阶问题", url = "https://www.luogu.com.cn/problem/P1192", rating = 2 },
+  { platform = "luogu", problem_key = "P1464", title = "[PacNW 1999] Function", url = "https://www.luogu.com.cn/problem/P1464", rating = 2 },
+  { platform = "luogu", problem_key = "P3612", title = "[USACO17JAN] Secret Cow Code S", url = "https://www.luogu.com.cn/problem/P3612", rating = 2 },
+  { platform = "codeforces", problem_key = "1829D", title = "Gold Rush", url = "https://codeforces.com/problemset/problem/1829/D", rating = 1000 },
+  { platform = "codeforces", problem_key = "1097B", title = "Petr and a Combination Lock", url = "https://codeforces.com/problemset/problem/1097/B", rating = 1200 },
+]
+
+[[sections]]
+id = "simulation"
+name = { zh = "模拟", en = "Simulation" }
+items = [
+  { platform = "luogu", problem_key = "P2670", title = "[NOIP 2015 普及组] 扫雷游戏", url = "https://www.luogu.com.cn/problem/P2670", rating = 1 },
+  { platform = "luogu", problem_key = "P1320", title = "压缩技术（续集版）", url = "https://www.luogu.com.cn/problem/P1320", rating = 1 },
+  { platform = "luogu", problem_key = "P1042", title = "[NOIP 2003 普及组] 乒乓球", url = "https://www.luogu.com.cn/problem/P1042", rating = 2 },
+  { platform = "luogu", problem_key = "P1328", title = "[NOIP 2014 提高组] 生活大爆炸版石头剪刀布", url = "https://www.luogu.com.cn/problem/P1328", rating = 2 },
+  { platform = "luogu", problem_key = "P1563", title = "[NOIP 2016 提高组] 玩具谜题", url = "https://www.luogu.com.cn/problem/P1563", rating = 2 },
+  { platform = "luogu", problem_key = "P1598", title = "[USACO03FEB] 垂直柱状图 Vertical Histogram", url = "https://www.luogu.com.cn/problem/P1598", rating = 2 },
+  { platform = "codeforces", problem_key = "266B", title = "Queue at the School", url = "https://codeforces.com/problemset/problem/266/B", rating = 800 },
+  { platform = "codeforces", problem_key = "379A", title = "New Year Candles", url = "https://codeforces.com/problemset/problem/379/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "344A", title = "Magnets", url = "https://codeforces.com/problemset/problem/344/A", rating = 800 },
+  { platform = "codeforces", problem_key = "381A", title = "Sereja and Dima", url = "https://codeforces.com/problemset/problem/381/A", rating = 800 },
+  { platform = "codeforces", problem_key = "352B", title = "Jeff and Periods", url = "https://codeforces.com/problemset/problem/352/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "1209B", title = "Koala and Lights", url = "https://codeforces.com/problemset/problem/1209/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "1256A", title = "Payment Without Change", url = "https://codeforces.com/problemset/problem/1256/A", rating = 1000 },
+]
+
+[[sections]]
+id = "sorting"
+name = { zh = "排序算法", en = "Sorting Algorithms" }
+items = [
+  { platform = "luogu", problem_key = "P1177", title = "【模板】排序", url = "https://www.luogu.com.cn/problem/P1177", rating = 2 },
+  { platform = "luogu", problem_key = "P1059", title = "[NOIP 2006 普及组] 明明的随机数", url = "https://www.luogu.com.cn/problem/P1059", rating = 2 },
+  { platform = "luogu", problem_key = "P1271", title = "【深基9.例1】选举学生会", url = "https://www.luogu.com.cn/problem/P1271", rating = 2 },
+  { platform = "luogu", problem_key = "P1068", title = "[NOIP 2009 普及组] 分数线划定", url = "https://www.luogu.com.cn/problem/P1068", rating = 2 },
+  { platform = "luogu", problem_key = "P1093", title = "[NOIP 2007 普及组] 奖学金", url = "https://www.luogu.com.cn/problem/P1093", rating = 2 },
+  { platform = "luogu", problem_key = "P1104", title = "生日", url = "https://www.luogu.com.cn/problem/P1104", rating = 2 },
+  { platform = "luogu", problem_key = "P1051", title = "[NOIP 2005 提高组] 谁拿了最多奖学金", url = "https://www.luogu.com.cn/problem/P1051", rating = 2 },
+  { platform = "luogu", problem_key = "P1781", title = "宇宙总统", url = "https://www.luogu.com.cn/problem/P1781", rating = 2 },
+  { platform = "codeforces", problem_key = "405A", title = "Gravity Flip", url = "https://codeforces.com/problemset/problem/405/A", rating = 900 },
+  { platform = "codeforces", problem_key = "1605B", title = "Reverse Sort", url = "https://codeforces.com/problemset/problem/1605/B", rating = 1000 },
+  { platform = "codeforces", problem_key = "451B", title = "Sort the Array", url = "https://codeforces.com/problemset/problem/451/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "479C", title = "Exams", url = "https://codeforces.com/problemset/problem/479/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "456A", title = "Laptops", url = "https://codeforces.com/problemset/problem/456/A", rating = 1100 },
+  { platform = "codeforces", problem_key = "1154B", title = "Make Them Equal", url = "https://codeforces.com/problemset/problem/1154/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "1006C", title = "Three Parts of the Array", url = "https://codeforces.com/problemset/problem/1006/C", rating = 1200 },
+]
+
+[[sections]]
+id = "bsearch"
+name = { zh = "二分答案", en = "Binary Search" }
+items = [
+  { platform = "luogu", problem_key = "P1678", title = "烦恼的高考志愿", url = "https://www.luogu.com.cn/problem/P1678", rating = 2 },
+  { platform = "luogu", problem_key = "P1873", title = "[COCI 2011/2012 #5] EKO / 砍树", url = "https://www.luogu.com.cn/problem/P1873", rating = 2 },
+  { platform = "luogu", problem_key = "P2440", title = "木材加工", url = "https://www.luogu.com.cn/problem/P2440", rating = 3 },
+  { platform = "luogu", problem_key = "P1824", title = "[USACO05FEB] 进击的奶牛 Aggressive Cows G", url = "https://www.luogu.com.cn/problem/P1824", rating = 2 },
+  { platform = "luogu", problem_key = "P1182", title = "数列分段 Section II", url = "https://www.luogu.com.cn/problem/P1182", rating = 3 },
+  { platform = "luogu", problem_key = "P2678", title = "[NOIP 2015 提高组] 跳石头", url = "https://www.luogu.com.cn/problem/P2678", rating = 3 },
+  { platform = "codeforces", problem_key = "706B", title = "Interesting drink", url = "https://codeforces.com/problemset/problem/706/B", rating = 1100 },
+  { platform = "codeforces", problem_key = "1850E", title = "Cardboard for Pictures", url = "https://codeforces.com/problemset/problem/1850/E", rating = 1100 },
+  { platform = "codeforces", problem_key = "1201C", title = "Maximum Median", url = "https://codeforces.com/problemset/problem/1201/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "670D2", title = "Magic Powder - 2", url = "https://codeforces.com/problemset/problem/670/D2", rating = 1500 },
+  { platform = "codeforces", problem_key = "812C", title = "Sagheer and Nubian Market", url = "https://codeforces.com/problemset/problem/812/C", rating = 1500 },
+  { platform = "codeforces", problem_key = "371C", title = "Hamburgers", url = "https://codeforces.com/problemset/problem/371/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1623C", title = "Balanced Stone Heaps", url = "https://codeforces.com/problemset/problem/1623/C", rating = 1600 },
+]
+
+[[sections]]
+id = "dnc"
+name = { zh = "分治", en = "Divide & Conquer" }
+items = [
+  { platform = "luogu", problem_key = "P5461", title = "赦免战俘", url = "https://www.luogu.com.cn/problem/P5461", rating = 3 },
+  { platform = "luogu", problem_key = "P1010", title = "[NOIP 1998 普及组] 幂次方", url = "https://www.luogu.com.cn/problem/P1010", rating = 2 },
+  { platform = "luogu", problem_key = "P3612", title = "[USACO17JAN] Secret Cow Code S", url = "https://www.luogu.com.cn/problem/P3612", rating = 2 },
+  { platform = "luogu", problem_key = "P1923", title = "【深基9.例4】求第 k 小的数", url = "https://www.luogu.com.cn/problem/P1923", rating = 2 },
+  { platform = "luogu", problem_key = "P1908", title = "逆序对", url = "https://www.luogu.com.cn/problem/P1908", rating = 3 },
+  { platform = "codeforces", problem_key = "1385D", title = "a-Good String", url = "https://codeforces.com/problemset/problem/1385/D", rating = 1500 },
+  { platform = "codeforces", problem_key = "448C", title = "Painting Fence", url = "https://codeforces.com/problemset/problem/448/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "768B", title = "Code For 1", url = "https://codeforces.com/problemset/problem/768/B", rating = 1600 },
+]
+
+[[sections]]
+id = "greedy"
+name = { zh = "贪心", en = "Greedy Algorithms" }
+items = [
+  { platform = "luogu", problem_key = "P1223", title = "排队接水", url = "https://www.luogu.com.cn/problem/P1223", rating = 2 },
+  { platform = "luogu", problem_key = "P1208", title = "[USACO1.3] 混合牛奶 Mixing Milk", url = "https://www.luogu.com.cn/problem/P1208", rating = 2 },
+  { platform = "luogu", problem_key = "P1094", title = "[NOIP 2007 普及组] 纪念品分组", url = "https://www.luogu.com.cn/problem/P1094", rating = 2 },
+  { platform = "luogu", problem_key = "P1803", title = "凌乱的yyy / 线段覆盖", url = "https://www.luogu.com.cn/problem/P1803", rating = 2 },
+  { platform = "luogu", problem_key = "P3817", title = "小 A 的糖果", url = "https://www.luogu.com.cn/problem/P3817", rating = 2 },
+  { platform = "luogu", problem_key = "P4995", title = "跳跳！", url = "https://www.luogu.com.cn/problem/P4995", rating = 2 },
+  { platform = "codeforces", problem_key = "160A", title = "Twins", url = "https://codeforces.com/problemset/problem/160/A", rating = 900 },
+  { platform = "codeforces", problem_key = "545D", title = "Queue", url = "https://codeforces.com/problemset/problem/545/D", rating = 1300 },
+  { platform = "codeforces", problem_key = "1343C", title = "Alternating Subsequence", url = "https://codeforces.com/problemset/problem/1343/C", rating = 1200 },
+  { platform = "codeforces", problem_key = "1607D", title = "Blue-Red Permutation", url = "https://codeforces.com/problemset/problem/1607/D", rating = 1300 },
+  { platform = "codeforces", problem_key = "230A", title = "Dragons", url = "https://codeforces.com/problemset/problem/230/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "1385C", title = "Make It Good", url = "https://codeforces.com/problemset/problem/1385/C", rating = 1200 },
+]
+
+[[sections]]
+id = "constructive"
+name = { zh = "构造", en = "Constructive Algorithms" }
+items = [
+  { platform = "luogu", problem_key = "P5595", title = "【XR-4】歌唱比赛", url = "https://www.luogu.com.cn/problem/P5595", rating = 2 },
+  { platform = "luogu", problem_key = "P3514", title = "[POI 2011] LIZ-Lollipop", url = "https://www.luogu.com.cn/problem/P3514" },
+  { platform = "codeforces", problem_key = "1530B", title = "Putting Plates", url = "https://codeforces.com/problemset/problem/1530/B", rating = 800 },
+  { platform = "codeforces", problem_key = "1671B", title = "Consecutive Points Segment", url = "https://codeforces.com/problemset/problem/1671/B", rating = 1000 },
+  { platform = "codeforces", problem_key = "1631B", title = "Fun with Even Subarrays", url = "https://codeforces.com/problemset/problem/1631/B", rating = 1100 },
+  { platform = "codeforces", problem_key = "1352B", title = "Same Parity Summands", url = "https://codeforces.com/problemset/problem/1352/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "1512C", title = "A-B Palindrome", url = "https://codeforces.com/problemset/problem/1512/C", rating = 1200 },
+  { platform = "codeforces", problem_key = "1559C", title = "Mocha and Hiking", url = "https://codeforces.com/problemset/problem/1559/C", rating = 1200 },
+  { platform = "codeforces", problem_key = "1427A", title = "Avoiding Zero", url = "https://codeforces.com/problemset/problem/1427/A", rating = 900 },
+  { platform = "codeforces", problem_key = "1368B", title = "Codeforces Subsequences", url = "https://codeforces.com/problemset/problem/1368/B", rating = 1500 },
+]
+
+[[sections]]
+id = "bigint"
+name = { zh = "高精度", en = "Arbitrary-Precision Arithmetic" }
+items = [
+  { platform = "luogu", problem_key = "P1601", title = "高精度加法", url = "https://www.luogu.com.cn/problem/P1601", rating = 2 },
+  { platform = "luogu", problem_key = "P2142", title = "高精度减法", url = "https://www.luogu.com.cn/problem/P2142", rating = 2 },
+  { platform = "luogu", problem_key = "P1303", title = "A*B Problem", url = "https://www.luogu.com.cn/problem/P1303", rating = 2 },
+  { platform = "luogu", problem_key = "P1480", title = "A/B Problem（高精度除法Ⅰ）", url = "https://www.luogu.com.cn/problem/P1480", rating = 2 },
+  { platform = "luogu", problem_key = "P1009", title = "[NOIP 1998 普及组] 阶乘之和", url = "https://www.luogu.com.cn/problem/P1009", rating = 2 },
+  { platform = "luogu", problem_key = "P1255", title = "数楼梯", url = "https://www.luogu.com.cn/problem/P1255", rating = 2 },
+  { platform = "luogu", problem_key = "P1604", title = "B进制星球", url = "https://www.luogu.com.cn/problem/P1604", rating = 2 },
+  { platform = "luogu", problem_key = "P2437", title = "蜜蜂路线", url = "https://www.luogu.com.cn/problem/P2437" },
+  { platform = "codeforces", problem_key = "1181B", title = "Split a Number", url = "https://codeforces.com/problemset/problem/1181/B", rating = 1500 },
+  { platform = "codeforces", problem_key = "106431B", title = "Bigint", url = "https://codeforces.com/gym/106431/problem/B" },
+]
+
+[[sections]]
+id = "prefix-diff"
+name = { zh = "前缀和与差分", en = "Prefix Sums & Difference" }
+items = [
+  { platform = "luogu", problem_key = "P1115", title = "最大子段和", url = "https://www.luogu.com.cn/problem/P1115", rating = 2 },
+  { platform = "luogu", problem_key = "P3131", title = "[USACO16JAN] Subsequences Summing to Sevens S", url = "https://www.luogu.com.cn/problem/P3131", rating = 2 },
+  { platform = "luogu", problem_key = "P3397", title = "地毯", url = "https://www.luogu.com.cn/problem/P3397", rating = 2 },
+  { platform = "luogu", problem_key = "P2367", title = "语文成绩", url = "https://www.luogu.com.cn/problem/P2367", rating = 2 },
+  { platform = "luogu", problem_key = "P2004", title = "领地选择", url = "https://www.luogu.com.cn/problem/P2004", rating = 2 },
+  { platform = "luogu", problem_key = "P2280", title = "[HNOI2003] 激光炸弹", url = "https://www.luogu.com.cn/problem/P2280", rating = 3 },
+  { platform = "luogu", problem_key = "P1719", title = "最大加权矩形", url = "https://www.luogu.com.cn/problem/P1719", rating = 3 },
+  { platform = "luogu", problem_key = "P4552", title = "[Poetize6] IncDec Sequence", url = "https://www.luogu.com.cn/problem/P4552", rating = 4 },
+  { platform = "codeforces", problem_key = "313B", title = "Ilya and Queries", url = "https://codeforces.com/problemset/problem/313/B", rating = 1100 },
+  { platform = "codeforces", problem_key = "433B", title = "Kuriyama Mirai's Stones", url = "https://codeforces.com/problemset/problem/433/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "295A", title = "Greg and Array", url = "https://codeforces.com/problemset/problem/295/A", rating = 1400 },
+  { platform = "codeforces", problem_key = "816B", title = "Karen and Coffee", url = "https://codeforces.com/problemset/problem/816/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "276C", title = "Little Girl and Maximum Sum", url = "https://codeforces.com/problemset/problem/276/C", rating = 1500 },
+  { platform = "codeforces", problem_key = "1398C", title = "Good Subarrays", url = "https://codeforces.com/problemset/problem/1398/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1807D", title = "Odd Queries", url = "https://codeforces.com/problemset/problem/1807/D", rating = 900 },
+]
+
+[[sections]]
+id = "dfs"
+name = { zh = "深度优先搜索", en = "Depth-First Search (DFS)" }
+items = [
+  { platform = "luogu", problem_key = "P1706", title = "全排列问题", url = "https://www.luogu.com.cn/problem/P1706", rating = 2 },
+  { platform = "luogu", problem_key = "P1157", title = "组合的输出", url = "https://www.luogu.com.cn/problem/P1157", rating = 2 },
+  { platform = "luogu", problem_key = "P1451", title = "求细胞数量", url = "https://www.luogu.com.cn/problem/P1451", rating = 2 },
+  { platform = "luogu", problem_key = "P1596", title = "[USACO10OCT] Lake Counting S", url = "https://www.luogu.com.cn/problem/P1596", rating = 2 },
+  { platform = "luogu", problem_key = "P1219", title = "[USACO1.5] 八皇后 Checker Challenge", url = "https://www.luogu.com.cn/problem/P1219", rating = 3 },
+  { platform = "luogu", problem_key = "P5440", title = "【XR-2】奇迹", url = "https://www.luogu.com.cn/problem/P5440", rating = 3 },
+  { platform = "codeforces", problem_key = "1097B", title = "Petr and a Combination Lock", url = "https://codeforces.com/problemset/problem/1097/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "510B", title = "Fox And Two Dots", url = "https://codeforces.com/problemset/problem/510/B", rating = 1500 },
+  { platform = "codeforces", problem_key = "377A", title = "Maze", url = "https://codeforces.com/problemset/problem/377/A", rating = 1600 },
+  { platform = "codeforces", problem_key = "580C", title = "Kefa and Park", url = "https://codeforces.com/problemset/problem/580/C", rating = 1500 },
+  { platform = "codeforces", problem_key = "1182B", title = "Plus from Picture", url = "https://codeforces.com/problemset/problem/1182/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "1249B1", title = "Books Exchange (easy version)", url = "https://codeforces.com/problemset/problem/1249/B1", rating = 1000 },
+  { platform = "codeforces", problem_key = "2060C", title = "Game of Mathletes", url = "https://codeforces.com/problemset/problem/2060/C", rating = 900 },
+]
+
+[[sections]]
+id = "bfs"
+name = { zh = "广度优先搜索", en = "Breadth-First Search (BFS)" }
+items = [
+  { platform = "luogu", problem_key = "P1162", title = "填涂颜色", url = "https://www.luogu.com.cn/problem/P1162", rating = 2 },
+  { platform = "luogu", problem_key = "P1443", title = "马的遍历", url = "https://www.luogu.com.cn/problem/P1443", rating = 2 },
+  { platform = "luogu", problem_key = "P1747", title = "好奇怪的游戏", url = "https://www.luogu.com.cn/problem/P1747", rating = 3 },
+  { platform = "luogu", problem_key = "P1332", title = "血色先锋队", url = "https://www.luogu.com.cn/problem/P1332", rating = 3 },
+  { platform = "luogu", problem_key = "P2895", title = "[USACO08FEB] Meteor Shower S", url = "https://www.luogu.com.cn/problem/P2895", rating = 3 },
+  { platform = "codeforces", problem_key = "520B", title = "Two Buttons", url = "https://codeforces.com/problemset/problem/520/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "329B", title = "Biridian Forest", url = "https://codeforces.com/problemset/problem/329/B", rating = 1500 },
+  { platform = "codeforces", problem_key = "1063B", title = "Labyrinth", url = "https://codeforces.com/problemset/problem/1063/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "242C", title = "King's Path", url = "https://codeforces.com/problemset/problem/242/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "1272E", title = "Nearest Opposite Parity", url = "https://codeforces.com/problemset/problem/1272/E", rating = 1900 },
+  { platform = "codeforces", problem_key = "796D", title = "Police Stations", url = "https://codeforces.com/problemset/problem/796/D", rating = 2100 },
+]
+
+[[sections]]
+id = "memo-search"
+name = { zh = "记忆化搜索", en = "Memoized Search" }
+items = [
+  { platform = "luogu", problem_key = "P1002", title = "[NOIP 2002 普及组] 过河卒", url = "https://www.luogu.com.cn/problem/P1002", rating = 2 },
+  { platform = "luogu", problem_key = "P1434", title = "[SHOI2002] 滑雪", url = "https://www.luogu.com.cn/problem/P1434", rating = 3 },
+  { platform = "luogu", problem_key = "P1535", title = "[USACO08MAR] Cow Travelling S", url = "https://www.luogu.com.cn/problem/P1535", rating = 3 },
+  { platform = "luogu", problem_key = "P4017", title = "最大食物链计数", url = "https://www.luogu.com.cn/problem/P4017", rating = 3 },
+  { platform = "codeforces", problem_key = "189A", title = "Cut Ribbon", url = "https://codeforces.com/problemset/problem/189/A", rating = 1300 },
+  { platform = "codeforces", problem_key = "414B", title = "Mashmokh and ACM", url = "https://codeforces.com/problemset/problem/414/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "711C", title = "Coloring Trees", url = "https://codeforces.com/problemset/problem/711/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "467C", title = "George and Job", url = "https://codeforces.com/problemset/problem/467/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "118D", title = "Caesar's Legions", url = "https://codeforces.com/problemset/problem/118/D", rating = 1700 },
+]
+
+[[sections]]
+id = "search-pruning"
+name = { zh = "搜索的剪枝", en = "Search Pruning" }
+items = [
+  { platform = "luogu", problem_key = "P1433", title = "吃奶酪", url = "https://www.luogu.com.cn/problem/P1433", rating = 4 },
+  { platform = "luogu", problem_key = "P1731", title = "[NOI1999] 生日蛋糕", url = "https://www.luogu.com.cn/problem/P1731", rating = 4 },
+  { platform = "luogu", problem_key = "P1120", title = "[CERC 1995] 小木棍", url = "https://www.luogu.com.cn/problem/P1120", rating = 5 },
+  { platform = "luogu", problem_key = "P1074", title = "[NOIP 2009 提高组] 靶形数独", url = "https://www.luogu.com.cn/problem/P1074", rating = 5 },
+  { platform = "luogu", problem_key = "P1312", title = "[NOIP 2011 提高组] Mayan 游戏", url = "https://www.luogu.com.cn/problem/P1312", rating = 5 },
+]
+
+[[sections]]
+id = "mitm"
+name = { zh = "双向搜索", en = "Meet-in-the-Middle & Bidirectional Search" }
+items = [
+  { platform = "luogu", problem_key = "P4799", title = "[CEOI 2015] 世界冰球锦标赛 (Day2)", url = "https://www.luogu.com.cn/problem/P4799", rating = 4 },
+  { platform = "luogu", problem_key = "P2962", title = "[USACO09NOV] Lights G", url = "https://www.luogu.com.cn/problem/P2962", rating = 5 },
+  { platform = "luogu", problem_key = "P5195", title = "[USACO05DEC] Knights of Ni S", url = "https://www.luogu.com.cn/problem/P5195", rating = 4 },
+  { platform = "luogu", problem_key = "P3067", title = "[USACO12OPEN] Balanced Cow Subsets G", url = "https://www.luogu.com.cn/problem/P3067", rating = 5 },
+  { platform = "codeforces", problem_key = "888E", title = "Maximum Subsequence", url = "https://codeforces.com/problemset/problem/888/E", rating = 1800 },
+  { platform = "codeforces", problem_key = "525E", title = "Anya and Cubes", url = "https://codeforces.com/problemset/problem/525/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "1006F", title = "Xor-Paths", url = "https://codeforces.com/problemset/problem/1006/F", rating = 2100 },
+  { platform = "codeforces", problem_key = "912E", title = "Prime Gift", url = "https://codeforces.com/problemset/problem/912/E", rating = 2400 },
+]
+
+[[sections]]
+id = "astar"
+name = { zh = "A*", en = "A* Search" }
+items = [
+  { platform = "luogu", problem_key = "P1379", title = "八数码难题", url = "https://www.luogu.com.cn/problem/P1379", rating = 4 },
+  { platform = "luogu", problem_key = "P5507", title = "机关", url = "https://www.luogu.com.cn/problem/P5507" },
+]
+
+[[sections]]
+id = "idastar"
+name = { zh = "IDA*", en = "IDA* Search" }
+items = [
+  { platform = "luogu", problem_key = "P1763", title = "埃及分数", url = "https://www.luogu.com.cn/problem/P1763" },
+  { platform = "luogu", problem_key = "P2324", title = "[SCOI2005] 骑士精神", url = "https://www.luogu.com.cn/problem/P2324", rating = 5 },
+  { platform = "luogu", problem_key = "UVA1343", title = "旋转游戏 The Rotation Game", url = "https://www.luogu.com.cn/problem/UVA1343" },
+  { platform = "luogu", problem_key = "P2534", title = "[AHOI2012] 铁盘整理", url = "https://www.luogu.com.cn/problem/P2534", rating = 5 },
+  { platform = "luogu", problem_key = "UVA10181", title = "15-Puzzle Problem", url = "https://www.luogu.com.cn/problem/UVA10181" },
+]
+
+[[sections]]
+id = "dlx"
+name = { zh = "DLX", en = "Dancing Links (DLX)" }
+items = [
+  { platform = "luogu", problem_key = "P1784", title = "数独", url = "https://www.luogu.com.cn/problem/P1784", rating = 3 },
+  { platform = "luogu", problem_key = "P4929", title = "【模板】舞蹈链（DLX）", url = "https://www.luogu.com.cn/problem/P4929", rating = 7 },
+  { platform = "luogu", problem_key = "P4205", title = "[NOI2005] 智慧珠游戏", url = "https://www.luogu.com.cn/problem/P4205", rating = 7 },
+]
+
+[[sections]]
+id = "dp-linear"
+name = { zh = "线性动态规划", en = "Linear DP" }
+items = [
+  { platform = "luogu", problem_key = "P1216", title = "[IOI 1994 / USACO1.5] 数字三角形 Number Triangles", url = "https://www.luogu.com.cn/problem/P1216", rating = 2 },
+  { platform = "luogu", problem_key = "P1002", title = "[NOIP 2002 普及组] 过河卒", url = "https://www.luogu.com.cn/problem/P1002", rating = 2 },
+  { platform = "luogu", problem_key = "P1091", title = "[NOIP 2004 提高组] 合唱队形", url = "https://www.luogu.com.cn/problem/P1091", rating = 2 },
+  { platform = "luogu", problem_key = "P1140", title = "[ICPC 2001 Taejon R] 相似基因", url = "https://www.luogu.com.cn/problem/P1140", rating = 3 },
+  { platform = "luogu", problem_key = "P1280", title = "[CHCI 2002 National Competition #2 Juniors] 尼克的任务", url = "https://www.luogu.com.cn/problem/P1280", rating = 3 },
+  { platform = "luogu", problem_key = "P1095", title = "[NOIP 2007 普及组] 守望者的逃离", url = "https://www.luogu.com.cn/problem/P1095", rating = 3 },
+  { platform = "codeforces", problem_key = "698A", title = "Vacations", url = "https://codeforces.com/problemset/problem/698/A", rating = 1400 },
+  { platform = "codeforces", problem_key = "455A", title = "Boredom", url = "https://codeforces.com/problemset/problem/455/A", rating = 1500 },
+  { platform = "codeforces", problem_key = "1350B", title = "Orac and Models", url = "https://codeforces.com/problemset/problem/1350/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "1741E", title = "Sending a Sequence Over the Network", url = "https://codeforces.com/problemset/problem/1741/E", rating = 1600 },
+  { platform = "codeforces", problem_key = "1513C", title = "Add One", url = "https://codeforces.com/problemset/problem/1513/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1155D", title = "Beautiful Array", url = "https://codeforces.com/problemset/problem/1155/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1526C1", title = "Potions (Easy Version)", url = "https://codeforces.com/problemset/problem/1526/C1", rating = 1500 },
+]
+
+[[sections]]
+id = "dp-knapsack"
+name = { zh = "背包动态规划", en = "Knapsack DP" }
+items = [
+  { platform = "luogu", problem_key = "P1048", title = "[NOIP 2005 普及组] 采药", url = "https://www.luogu.com.cn/problem/P1048", rating = 2 },
+  { platform = "luogu", problem_key = "P1616", title = "疯狂的采药", url = "https://www.luogu.com.cn/problem/P1616", rating = 2 },
+  { platform = "luogu", problem_key = "P2925", title = "[USACO08DEC] Hay For Sale S", url = "https://www.luogu.com.cn/problem/P2925", rating = 2 },
+  { platform = "luogu", problem_key = "P1060", title = "[NOIP 2006 普及组] 开心的金明", url = "https://www.luogu.com.cn/problem/P1060", rating = 2 },
+  { platform = "luogu", problem_key = "P1855", title = "榨取kkksc03", url = "https://www.luogu.com.cn/problem/P1855", rating = 2 },
+  { platform = "luogu", problem_key = "P1757", title = "通天之分组背包", url = "https://www.luogu.com.cn/problem/P1757", rating = 2 },
+  { platform = "luogu", problem_key = "P1833", title = "樱花", url = "https://www.luogu.com.cn/problem/P1833", rating = 3 },
+  { platform = "luogu", problem_key = "P2347", title = "[NOIP 1996 提高组] 砝码称重", url = "https://www.luogu.com.cn/problem/P2347", rating = 2 },
+  { platform = "codeforces", problem_key = "1381B", title = "Unmerge", url = "https://codeforces.com/problemset/problem/1381/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "366C", title = "Dima and Salad", url = "https://codeforces.com/problemset/problem/366/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "687C", title = "The Values You Can Make", url = "https://codeforces.com/problemset/problem/687/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "837D", title = "Round Subset", url = "https://codeforces.com/problemset/problem/837/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "864E", title = "Fire", url = "https://codeforces.com/problemset/problem/864/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "1132E", title = "Knapsack", url = "https://codeforces.com/problemset/problem/1132/E", rating = 2300 },
+]
+
+[[sections]]
+id = "dp-interval"
+name = { zh = "区间动态规划", en = "Interval DP" }
+items = [
+  { platform = "luogu", problem_key = "P1775", title = "石子合并（弱化版）", url = "https://www.luogu.com.cn/problem/P1775", rating = 3 },
+  { platform = "luogu", problem_key = "P1880", title = "[NOI1995] 石子合并", url = "https://www.luogu.com.cn/problem/P1880", rating = 4 },
+  { platform = "luogu", problem_key = "P3146", title = "[USACO16OPEN] 248 G", url = "https://www.luogu.com.cn/problem/P3146", rating = 4 },
+  { platform = "luogu", problem_key = "P1063", title = "[NOIP 2006 提高组] 能量项链", url = "https://www.luogu.com.cn/problem/P1063", rating = 4 },
+  { platform = "luogu", problem_key = "P1043", title = "[NOIP 2003 普及组] 数字游戏", url = "https://www.luogu.com.cn/problem/P1043", rating = 4 },
+  { platform = "luogu", problem_key = "P4302", title = "[SCOI2003] 字符串折叠", url = "https://www.luogu.com.cn/problem/P4302", rating = 4 },
+  { platform = "luogu", problem_key = "P3205", title = "[HNOI2010] 合唱队", url = "https://www.luogu.com.cn/problem/P3205", rating = 4 },
+  { platform = "codeforces", problem_key = "1509C", title = "The Sports Festival", url = "https://codeforces.com/problemset/problem/1509/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "607B", title = "Zuma", url = "https://codeforces.com/problemset/problem/607/B", rating = 1900 },
+  { platform = "codeforces", problem_key = "1114D", title = "Flood Fill", url = "https://codeforces.com/problemset/problem/1114/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1132F", title = "Clear the String", url = "https://codeforces.com/problemset/problem/1132/F", rating = 2000 },
+  { platform = "codeforces", problem_key = "1312E", title = "Array Shrinking", url = "https://codeforces.com/problemset/problem/1312/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "149D", title = "Coloring Brackets", url = "https://codeforces.com/problemset/problem/149/D", rating = 1900 },
+]
+
+[[sections]]
+id = "dp-tree"
+name = { zh = "树形动态规划", en = "Tree DP" }
+items = [
+  { platform = "luogu", problem_key = "P1352", title = "没有上司的舞会", url = "https://www.luogu.com.cn/problem/P1352", rating = 3 },
+  { platform = "luogu", problem_key = "P1122", title = "最大子树和", url = "https://www.luogu.com.cn/problem/P1122", rating = 3 },
+  { platform = "luogu", problem_key = "P2014", title = "[CTSC1997] 选课", url = "https://www.luogu.com.cn/problem/P2014", rating = 4 },
+  { platform = "luogu", problem_key = "P2015", title = "二叉苹果树", url = "https://www.luogu.com.cn/problem/P2015" },
+  { platform = "luogu", problem_key = "P1273", title = "[CHCI 2002 Final Exam #2] 有线电视网", url = "https://www.luogu.com.cn/problem/P1273", rating = 4 },
+  { platform = "luogu", problem_key = "P1040", title = "加分二叉树", url = "https://www.luogu.com.cn/problem/P1040" },
+  { platform = "luogu", problem_key = "P3478", title = "[POI 2008] STA-Station", url = "https://www.luogu.com.cn/problem/P3478" },
+  { platform = "codeforces", problem_key = "1528A", title = "Parsa's Humongous Tree", url = "https://codeforces.com/problemset/problem/1528/A", rating = 1600 },
+  { platform = "codeforces", problem_key = "1324F", title = "Maximum White Subtree", url = "https://codeforces.com/problemset/problem/1324/F", rating = 1800 },
+  { platform = "codeforces", problem_key = "1092F", title = "Tree with Maximum Cost", url = "https://codeforces.com/problemset/problem/1092/F", rating = 1900 },
+  { platform = "codeforces", problem_key = "461B", title = "Appleman and Tree", url = "https://codeforces.com/problemset/problem/461/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "1187E", title = "Tree Painting", url = "https://codeforces.com/problemset/problem/1187/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "743D", title = "Chloe and pleasant prizes", url = "https://codeforces.com/problemset/problem/743/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "161D", title = "Distance in Tree", url = "https://codeforces.com/problemset/problem/161/D", rating = 1800 },
+]
+
+[[sections]]
+id = "dp-bitmask"
+name = { zh = "状态压缩动态规划", en = "Bitmask DP" }
+items = [
+  { platform = "luogu", problem_key = "P1879", title = "[USACO06NOV]Corn Fields", url = "https://www.luogu.com.cn/problem/P1879" },
+  { platform = "luogu", problem_key = "P1896", title = "[SCOI2005]互不侵犯", url = "https://www.luogu.com.cn/problem/P1896" },
+  { platform = "luogu", problem_key = "P2622", title = "关灯问题 II", url = "https://www.luogu.com.cn/problem/P2622" },
+  { platform = "luogu", problem_key = "P2704", title = "[NOI2001]炮兵阵地", url = "https://www.luogu.com.cn/problem/P2704" },
+  { platform = "luogu", problem_key = "P3052", title = "[USACO12MAR] Cows in a Skyscraper G", url = "https://www.luogu.com.cn/problem/P3052" },
+  { platform = "luogu", problem_key = "P3694", title = "邦邦的大合唱站队", url = "https://www.luogu.com.cn/problem/P3694" },
+  { platform = "luogu", problem_key = "P2831", title = "[NOIP 2016 提高组] 愤怒的小鸟", url = "https://www.luogu.com.cn/problem/P2831" },
+  { platform = "luogu", problem_key = "P3092", title = "[USACO13NOV]No Change", url = "https://www.luogu.com.cn/problem/P3092" },
+  { platform = "codeforces", problem_key = "580D", title = "Kefa and Dishes", url = "https://codeforces.com/problemset/problem/580/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "16E", title = "Fish", url = "https://codeforces.com/problemset/problem/16/E", rating = 1900 },
+  { platform = "codeforces", problem_key = "453B", title = "Little Pony and Harmony Chest", url = "https://codeforces.com/problemset/problem/453/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "401D", title = "Roman and Numbers", url = "https://codeforces.com/problemset/problem/401/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "1185G1", title = "Playlist for Polycarp (easy version)", url = "https://codeforces.com/problemset/problem/1185/G1", rating = 2100 },
+  { platform = "codeforces", problem_key = "11D", title = "A Simple Task", url = "https://codeforces.com/problemset/problem/11/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "165E", title = "Compatible Numbers", url = "https://codeforces.com/problemset/problem/165/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "1215E", title = "Marbles", url = "https://codeforces.com/problemset/problem/1215/E", rating = 2200 },
+]
+
+[[sections]]
+id = "dp-doubling"
+name = { zh = "倍增优化动态规划", en = "Binary-Lifting DP" }
+items = [
+  { platform = "luogu", problem_key = "P1613", title = "跑路", url = "https://www.luogu.com.cn/problem/P1613" },
+  { platform = "luogu", problem_key = "P4155", title = "[SCOI2015] 国旗计划", url = "https://www.luogu.com.cn/problem/P4155" },
+  { platform = "luogu", problem_key = "P1081", title = "开车旅行", url = "https://www.luogu.com.cn/problem/P1081" },
+  { platform = "codeforces", problem_key = "702E", title = "Analysis of Pathes in Functional Graph", url = "https://codeforces.com/problemset/problem/702/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "1516D", title = "Cut", url = "https://codeforces.com/problemset/problem/1516/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "1142B", title = "Lynyrd Skynyrd", url = "https://codeforces.com/problemset/problem/1142/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "1175E", title = "Minimal Segment Cover", url = "https://codeforces.com/problemset/problem/1175/E", rating = 2200 },
+]
+
+[[sections]]
+id = "dp-ds"
+name = { zh = "数据结构优化动态规划", en = "DS-Optimized DP" }
+items = [
+  { platform = "luogu", problem_key = "P4644", title = "[USACO05DEC] Cleaning Shifts S", url = "https://www.luogu.com.cn/problem/P4644" },
+  { platform = "luogu", problem_key = "P2605", title = "[ZJOI2010]基站选址", url = "https://www.luogu.com.cn/problem/P2605" },
+  { platform = "luogu", problem_key = "P3287", title = "[SCOI2014]方伯伯的玉米田", url = "https://www.luogu.com.cn/problem/P3287" },
+  { platform = "codeforces", problem_key = "474E", title = "Pillars", url = "https://codeforces.com/problemset/problem/474/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "777E", title = "Hanoi Factory", url = "https://codeforces.com/problemset/problem/777/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "833B", title = "The Bakery", url = "https://codeforces.com/problemset/problem/833/B", rating = 2200 },
+  { platform = "codeforces", problem_key = "1304F2", title = "Animal Observation (hard version)", url = "https://codeforces.com/problemset/problem/1304/F2", rating = 2400 },
+]
+
+[[sections]]
+id = "dp-mono"
+name = { zh = "单调队列优化动态规划", en = "Monotonic Queue DP" }
+items = [
+  { platform = "luogu", problem_key = "P1725", title = "琪露诺", url = "https://www.luogu.com.cn/problem/P1725", rating = 4 },
+  { platform = "luogu", problem_key = "P2034", title = "选择数字", url = "https://www.luogu.com.cn/problem/P2034" },
+  { platform = "luogu", problem_key = "P2627", title = "[USACO11OPEN] Mowing the Lawn G", url = "https://www.luogu.com.cn/problem/P2627" },
+  { platform = "luogu", problem_key = "P3957", title = "[NOIP 2017 普及组] 跳房子", url = "https://www.luogu.com.cn/problem/P3957" },
+  { platform = "luogu", problem_key = "P1776", title = "宝物筛选", url = "https://www.luogu.com.cn/problem/P1776" },
+  { platform = "luogu", problem_key = "P4852", title = "yyf hates choukapai", url = "https://www.luogu.com.cn/problem/P4852" },
+  { platform = "codeforces", problem_key = "940E", title = "Cashback", url = "https://codeforces.com/problemset/problem/940/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "487B", title = "Strip", url = "https://codeforces.com/problemset/problem/487/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "1077F2", title = "Pictures with Kittens (hard version)", url = "https://codeforces.com/problemset/problem/1077/F2", rating = 2100 },
+  { platform = "codeforces", problem_key = "372C", title = "Watching Fireworks is Fun", url = "https://codeforces.com/problemset/problem/372/C", rating = 2100 },
+  { platform = "codeforces", problem_key = "939F", title = "Cutlet", url = "https://codeforces.com/problemset/problem/939/F", rating = 2400 },
+]
+
+[[sections]]
+id = "dp-cht"
+name = { zh = "斜率优化动态规划", en = "Convex Hull Trick DP" }
+items = [
+  { platform = "luogu", problem_key = "P3195", title = "[HNOI2008]玩具装箱", url = "https://www.luogu.com.cn/problem/P3195" },
+  { platform = "luogu", problem_key = "P5785", title = "[SDOI2012] 任务安排", url = "https://www.luogu.com.cn/problem/P5785" },
+  { platform = "luogu", problem_key = "P2900", title = "[USACO08MAR]Land Acquisition", url = "https://www.luogu.com.cn/problem/P2900" },
+  { platform = "luogu", problem_key = "P3628", title = "[APIO2010]特别行动队", url = "https://www.luogu.com.cn/problem/P3628" },
+  { platform = "luogu", problem_key = "P5017", title = "[NOIP 2018 普及组] 摆渡车", url = "https://www.luogu.com.cn/problem/P5017" },
+  { platform = "luogu", problem_key = "P4360", title = "[CEOI2004]锯木厂选址", url = "https://www.luogu.com.cn/problem/P4360" },
+  { platform = "codeforces", problem_key = "319C", title = "Kalila and Dimna in the Logging Industry", url = "https://codeforces.com/problemset/problem/319/C", rating = 2100 },
+  { platform = "codeforces", problem_key = "1083E", title = "The Fair Nut and Rectangles", url = "https://codeforces.com/problemset/problem/1083/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "660F", title = "Bear and Bowling 4", url = "https://codeforces.com/problemset/problem/660/F", rating = 2500 },
+  { platform = "codeforces", problem_key = "631E", title = "Product Sum", url = "https://codeforces.com/problemset/problem/631/E", rating = 2600 },
+]
+
+[[sections]]
+id = "dp-dnc"
+name = { zh = "决策单调性优化动态规划", en = "D&C & Knuth DP Opt" }
+items = [
+  { platform = "luogu", problem_key = "P1912", title = "[NOI2009]诗人小G", url = "https://www.luogu.com.cn/problem/P1912" },
+  { platform = "luogu", problem_key = "P4767", title = "[IOI2000]邮局", url = "https://www.luogu.com.cn/problem/P4767" },
+  { platform = "luogu", problem_key = "P3515", title = "[POI2011]Lightning Conductor", url = "https://www.luogu.com.cn/problem/P3515" },
+  { platform = "luogu", problem_key = "P3724", title = "[AH2017/HNOI2017]大佬", url = "https://www.luogu.com.cn/problem/P3724" },
+  { platform = "luogu", problem_key = "P5574", title = "[CmdOI2019]任务分配问题", url = "https://www.luogu.com.cn/problem/P5574" },
+  { platform = "codeforces", problem_key = "321E", title = "Ciel and Gondolas", url = "https://codeforces.com/problemset/problem/321/E", rating = 2600 },
+  { platform = "codeforces", problem_key = "868F", title = "Yet Another Minimization Problem", url = "https://codeforces.com/problemset/problem/868/F", rating = 2500 },
+  { platform = "codeforces", problem_key = "1527E", title = "Partition Game", url = "https://codeforces.com/problemset/problem/1527/E", rating = 2500 },
+  { platform = "codeforces", problem_key = "1101F", title = "Trucks and Cities", url = "https://codeforces.com/problemset/problem/1101/F", rating = 2400 },
+]
+
+[[sections]]
+id = "dp-digit"
+name = { zh = "数位统计类动态规划", en = "Digit DP" }
+items = [
+  { platform = "luogu", problem_key = "P2657", title = "[SCOI2009]windy数", url = "https://www.luogu.com.cn/problem/P2657" },
+  { platform = "luogu", problem_key = "P4317", title = "花神的数论题", url = "https://www.luogu.com.cn/problem/P4317" },
+  { platform = "luogu", problem_key = "P2602", title = "[ZJOI2010]数字计数", url = "https://www.luogu.com.cn/problem/P2602" },
+  { platform = "luogu", problem_key = "P6218", title = "[USACO06NOV] Round Numbers S", url = "https://www.luogu.com.cn/problem/P6218" },
+  { platform = "luogu", problem_key = "P4999", title = "烦人的数学作业", url = "https://www.luogu.com.cn/problem/P4999" },
+  { platform = "luogu", problem_key = "P4124", title = "[CQOI2016]手机号码", url = "https://www.luogu.com.cn/problem/P4124" },
+  { platform = "luogu", problem_key = "P4798", title = "[CEOI2015 Day1]卡尔文球锦标赛", url = "https://www.luogu.com.cn/problem/P4798" },
+  { platform = "codeforces", problem_key = "1036C", title = "Classy Numbers", url = "https://codeforces.com/problemset/problem/1036/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "628D", title = "Magic Numbers", url = "https://codeforces.com/problemset/problem/628/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "1073E", title = "Segment Sum", url = "https://codeforces.com/problemset/problem/1073/E", rating = 2300 },
+  { platform = "codeforces", problem_key = "1245F", title = "Daniel and Spring Cleaning", url = "https://codeforces.com/problemset/problem/1245/F", rating = 2300 },
+  { platform = "codeforces", problem_key = "55D", title = "Beautiful numbers", url = "https://codeforces.com/problemset/problem/55/D", rating = 2500 },
+]
+
+[[sections]]
+id = "dp-broken-profile"
+name = { zh = "轮廓线动态规划", en = "Broken Profile DP" }
+items = [
+  { platform = "luogu", problem_key = "P5056", title = "【模板】插头dp", url = "https://www.luogu.com.cn/problem/P5056" },
+  { platform = "luogu", problem_key = "P2289", title = "[HNOI2004]邮递员", url = "https://www.luogu.com.cn/problem/P2289" },
+  { platform = "luogu", problem_key = "P5074", title = "Eat the Trees", url = "https://www.luogu.com.cn/problem/P5074" },
+  { platform = "luogu", problem_key = "P5347", title = "【XR-1】俄罗斯方块", url = "https://www.luogu.com.cn/problem/P5347" },
+  { platform = "codeforces", problem_key = "100124G", title = "Domino Covering", url = "https://codeforces.com/gym/100124/problem/G" },
+  { platform = "codeforces", problem_key = "903F", title = "Clear The Matrix", url = "https://codeforces.com/problemset/problem/903/F", rating = 2200 },
+]
+
+[[sections]]
+id = "hash"
+name = { zh = "字符串哈希", en = "String Hashing" }
+items = [
+  { platform = "luogu", problem_key = "P3370", title = "【模板】字符串哈希", url = "https://www.luogu.com.cn/problem/P3370" },
+  { platform = "luogu", problem_key = "P2957", title = "[USACO09OCT] Barn Echoes G", url = "https://www.luogu.com.cn/problem/P2957" },
+  { platform = "luogu", problem_key = "P2852", title = "[USACO06DEC]Milk Patterns", url = "https://www.luogu.com.cn/problem/P2852" },
+  { platform = "luogu", problem_key = "P5270", title = "无论怎样神树大人都会删库跑路", url = "https://www.luogu.com.cn/problem/P5270" },
+  { platform = "codeforces", problem_key = "271D", title = "Good Substrings", url = "https://codeforces.com/problemset/problem/271/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "1200E", title = "Compress Words", url = "https://codeforces.com/problemset/problem/1200/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "514C", title = "Watto and Mechanism", url = "https://codeforces.com/problemset/problem/514/C", rating = 2000 },
+  { platform = "codeforces", problem_key = "1968G1", title = "Division + LCP (easy version)", url = "https://codeforces.com/problemset/problem/1968/G1", rating = 1900 },
+  { platform = "codeforces", problem_key = "1326D2", title = "Prefix-Suffix Palindrome (Hard version)", url = "https://codeforces.com/problemset/problem/1326/D2", rating = 1800 },
+]
+
+[[sections]]
+id = "kmp"
+name = { zh = "KMP", en = "KMP & Prefix Function" }
+items = [
+  { platform = "luogu", problem_key = "P3375", title = "【模板】KMP字符串匹配", url = "https://www.luogu.com.cn/problem/P3375" },
+  { platform = "luogu", problem_key = "P5410", title = "〖模板〗扩展 KMP / exKMP（Z 函数）", url = "https://www.luogu.com.cn/problem/P5410" },
+  { platform = "luogu", problem_key = "P4391", title = "[BOI2009]Radio Transmission", url = "https://www.luogu.com.cn/problem/P4391" },
+  { platform = "luogu", problem_key = "P3435", title = "[POI2006]OKR-Periods of Words", url = "https://www.luogu.com.cn/problem/P3435" },
+  { platform = "luogu", problem_key = "P4824", title = "[USACO15FEB]Censoring (Silver)", url = "https://www.luogu.com.cn/problem/P4824" },
+  { platform = "luogu", problem_key = "P2375", title = "[NOI2014]动物园", url = "https://www.luogu.com.cn/problem/P2375" },
+  { platform = "codeforces", problem_key = "625B", title = "War of the Corporations", url = "https://codeforces.com/problemset/problem/625/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "126B", title = "Password", url = "https://codeforces.com/problemset/problem/126/B", rating = 1700 },
+  { platform = "codeforces", problem_key = "471D", title = "MUH and Cube Walls", url = "https://codeforces.com/problemset/problem/471/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "432D", title = "Prefixes and Suffixes", url = "https://codeforces.com/problemset/problem/432/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "1200E", title = "Compress Words", url = "https://codeforces.com/problemset/problem/1200/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "7D", title = "Palindrome Degree", url = "https://codeforces.com/problemset/problem/7/D", rating = 2200 },
+]
+
+[[sections]]
+id = "manacher"
+name = { zh = "Manacher", en = "Manacher" }
+items = [
+  { platform = "luogu", problem_key = "P3805", title = "【模板】manacher算法", url = "https://www.luogu.com.cn/problem/P3805" },
+  { platform = "luogu", problem_key = "P3501", title = "[POI 2010] ANT-Antisymmetry", url = "https://www.luogu.com.cn/problem/P3501" },
+  { platform = "luogu", problem_key = "P4555", title = "[国家集训队]最长双回文串", url = "https://www.luogu.com.cn/problem/P4555" },
+  { platform = "luogu", problem_key = "P1659", title = "[国家集训队]拉拉队排练", url = "https://www.luogu.com.cn/problem/P1659" },
+  { platform = "codeforces", problem_key = "1326D2", title = "Prefix-Suffix Palindrome (Hard version)", url = "https://codeforces.com/problemset/problem/1326/D2", rating = 1800 },
+  { platform = "codeforces", problem_key = "17E", title = "Palisection", url = "https://codeforces.com/problemset/problem/17/E", rating = 2900 },
+]
+
+[[sections]]
+id = "trie"
+name = { zh = "Trie 树", en = "Trie" }
+items = [
+  { platform = "luogu", problem_key = "P2580", title = "于是他错误的点名开始了", url = "https://www.luogu.com.cn/problem/P2580" },
+  { platform = "luogu", problem_key = "P3879", title = "[TJOI2010]阅读理解", url = "https://www.luogu.com.cn/problem/P3879" },
+  { platform = "luogu", problem_key = "P2922", title = "[USACO08DEC]Secret Message", url = "https://www.luogu.com.cn/problem/P2922" },
+  { platform = "luogu", problem_key = "P1481", title = "魔族密码", url = "https://www.luogu.com.cn/problem/P1481" },
+  { platform = "luogu", problem_key = "P2292", title = "[HNOI2004]L语言", url = "https://www.luogu.com.cn/problem/P2292" },
+  { platform = "luogu", problem_key = "P4551", title = "最长异或路径", url = "https://www.luogu.com.cn/problem/P4551" },
+  { platform = "codeforces", problem_key = "706D", title = "Vasiliy's Multiset", url = "https://codeforces.com/problemset/problem/706/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "455B", title = "A Lot of Games", url = "https://codeforces.com/problemset/problem/455/B", rating = 1900 },
+  { platform = "codeforces", problem_key = "514C", title = "Watto and Mechanism", url = "https://codeforces.com/problemset/problem/514/C", rating = 2000 },
+  { platform = "codeforces", problem_key = "817E", title = "Choosing The Commander", url = "https://codeforces.com/problemset/problem/817/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "665E", title = "Beautiful Subarrays", url = "https://codeforces.com/problemset/problem/665/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "633C", title = "Spy Syndrome 2", url = "https://codeforces.com/problemset/problem/633/C", rating = 1900 },
+]
+
+[[sections]]
+id = "acam"
+name = { zh = "AC 自动机", en = "Aho-Corasick Automaton" }
+items = [
+  { platform = "luogu", problem_key = "P3808", title = "【模板】AC自动机（简单版）", url = "https://www.luogu.com.cn/problem/P3808" },
+  { platform = "luogu", problem_key = "P3796", title = "【模板】AC自动机（加强版）", url = "https://www.luogu.com.cn/problem/P3796" },
+  { platform = "luogu", problem_key = "P5357", title = "【模板】AC自动机（二次加强版）", url = "https://www.luogu.com.cn/problem/P5357" },
+  { platform = "luogu", problem_key = "P3121", title = "[USACO15FEB]Censoring (Gold)", url = "https://www.luogu.com.cn/problem/P3121" },
+  { platform = "luogu", problem_key = "P3966", title = "[TJOI2013]单词", url = "https://www.luogu.com.cn/problem/P3966" },
+  { platform = "codeforces", problem_key = "1202E", title = "You Are Given Some Strings...", url = "https://codeforces.com/problemset/problem/1202/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "963D", title = "Frequency of String", url = "https://codeforces.com/problemset/problem/963/D", rating = 2500 },
+  { platform = "codeforces", problem_key = "1437G", title = "Death DBMS", url = "https://codeforces.com/problemset/problem/1437/G", rating = 2600 },
+  { platform = "codeforces", problem_key = "86C", title = "Genetic engineering", url = "https://codeforces.com/problemset/problem/86/C", rating = 2500 },
+]
+
+[[sections]]
+id = "pam"
+name = { zh = "回文自动机", en = "Palindromic Automaton (PAM)" }
+items = [
+  { platform = "luogu", problem_key = "P5496", title = "【模板】回文自动机（PAM）", url = "https://www.luogu.com.cn/problem/P5496" },
+  { platform = "luogu", problem_key = "P3649", title = "[APIO2014]回文串", url = "https://www.luogu.com.cn/problem/P3649" },
+  { platform = "luogu", problem_key = "P4287", title = "[SHOI2011]双倍回文", url = "https://www.luogu.com.cn/problem/P4287" },
+  { platform = "luogu", problem_key = "P4762", title = "[CERC2014]Virus synthesis", url = "https://www.luogu.com.cn/problem/P4762" },
+  { platform = "codeforces", problem_key = "932G", title = "Palindrome Partition", url = "https://codeforces.com/problemset/problem/932/G", rating = 2900 },
+  { platform = "codeforces", problem_key = "17E", title = "Palisection", url = "https://codeforces.com/problemset/problem/17/E", rating = 2900 },
+]
+
+[[sections]]
+id = "sa"
+name = { zh = "后缀数组", en = "Suffix Array" }
+items = [
+  { platform = "luogu", problem_key = "P3809", title = "【模板】后缀排序", url = "https://www.luogu.com.cn/problem/P3809" },
+  { platform = "luogu", problem_key = "P2408", title = "不同子串个数", url = "https://www.luogu.com.cn/problem/P2408" },
+  { platform = "luogu", problem_key = "P5353", title = "【模板】树上后缀排序", url = "https://www.luogu.com.cn/problem/P5353" },
+  { platform = "luogu", problem_key = "P2852", title = "[USACO06DEC]Milk Patterns", url = "https://www.luogu.com.cn/problem/P2852" },
+  { platform = "luogu", problem_key = "P4051", title = "[JSOI2007]字符加密", url = "https://www.luogu.com.cn/problem/P4051" },
+  { platform = "luogu", problem_key = "P2463", title = "[SDOI2008]Sandy的卡片", url = "https://www.luogu.com.cn/problem/P2463" },
+  { platform = "codeforces", problem_key = "123D", title = "String", url = "https://codeforces.com/problemset/problem/123/D", rating = 2300 },
+  { platform = "codeforces", problem_key = "873F", title = "Forbidden Indices", url = "https://codeforces.com/problemset/problem/873/F", rating = 2400 },
+  { platform = "codeforces", problem_key = "204E", title = "Little Elephant and Strings", url = "https://codeforces.com/problemset/problem/204/E", rating = 2800 },
+  { platform = "codeforces", problem_key = "235C", title = "Cyclical Quest", url = "https://codeforces.com/problemset/problem/235/C", rating = 2700 },
+]
+
+[[sections]]
+id = "sam"
+name = { zh = "后缀自动机", en = "Suffix Automaton" }
+items = [
+  { platform = "luogu", problem_key = "P3804", title = "【模板】后缀自动机", url = "https://www.luogu.com.cn/problem/P3804" },
+  { platform = "luogu", problem_key = "P4070", title = "[SDOI2016] 生成魔咒", url = "https://www.luogu.com.cn/problem/P4070" },
+  { platform = "luogu", problem_key = "P3975", title = "[TJOI2015]弦论", url = "https://www.luogu.com.cn/problem/P3975" },
+  { platform = "luogu", problem_key = "P4248", title = "[AHOI2013]差异", url = "https://www.luogu.com.cn/problem/P4248" },
+  { platform = "luogu", problem_key = "P5341", title = "[TJOI2019]甲苯先生和大中锋的字符串", url = "https://www.luogu.com.cn/problem/P5341" },
+  { platform = "codeforces", problem_key = "123D", title = "String", url = "https://codeforces.com/problemset/problem/123/D", rating = 2300 },
+  { platform = "codeforces", problem_key = "427D", title = "Match & Catch", url = "https://codeforces.com/problemset/problem/427/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "316G3", title = "Good Substrings", url = "https://codeforces.com/problemset/problem/316/G3", rating = 2400 },
+  { platform = "codeforces", problem_key = "873F", title = "Forbidden Indices", url = "https://codeforces.com/problemset/problem/873/F", rating = 2400 },
+  { platform = "codeforces", problem_key = "235C", title = "Cyclical Quest", url = "https://codeforces.com/problemset/problem/235/C", rating = 2700 },
+  { platform = "codeforces", problem_key = "128B", title = "String", url = "https://codeforces.com/problemset/problem/128/B", rating = 2100 },
+]
+
+[[sections]]
+id = "bit-ops"
+name = { zh = "位运算", en = "Bit Operations" }
+items = [
+  { platform = "luogu", problem_key = "P1469", title = "找筷子", url = "https://www.luogu.com.cn/problem/P1469" },
+  { platform = "luogu", problem_key = "P1100", title = "高低位交换", url = "https://www.luogu.com.cn/problem/P1100" },
+  { platform = "luogu", problem_key = "P5657", title = "格雷码", url = "https://www.luogu.com.cn/problem/P5657" },
+  { platform = "luogu", problem_key = "P1582", title = "倒水", url = "https://www.luogu.com.cn/problem/P1582" },
+  { platform = "luogu", problem_key = "P5514", title = "[MtOI2019]永夜的报应", url = "https://www.luogu.com.cn/problem/P5514" },
+  { platform = "codeforces", problem_key = "467B", title = "Fedor and New Game", url = "https://codeforces.com/problemset/problem/467/B", rating = 1100 },
+  { platform = "codeforces", problem_key = "1420B", title = "Rock and Lever", url = "https://codeforces.com/problemset/problem/1420/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "1362C", title = "Johnny and Another Rating Drop", url = "https://codeforces.com/problemset/problem/1362/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "1095C", title = "Powers Of Two", url = "https://codeforces.com/problemset/problem/1095/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "1742G", title = "Orray", url = "https://codeforces.com/problemset/problem/1742/G", rating = 1500 },
+  { platform = "codeforces", problem_key = "276D", title = "Little Girl and Maximum XOR", url = "https://codeforces.com/problemset/problem/276/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "1325D", title = "Ehab the Xorcist", url = "https://codeforces.com/problemset/problem/1325/D", rating = 1700 },
+]
+
+[[sections]]
+id = "primes"
+name = { zh = "素数", en = "Primes & Sieves" }
+items = [
+  { platform = "luogu", problem_key = "P5736", title = "〖深基7.例2〗质数筛", url = "https://www.luogu.com.cn/problem/P5736" },
+  { platform = "luogu", problem_key = "P1075", title = "质因数分解", url = "https://www.luogu.com.cn/problem/P1075" },
+  { platform = "luogu", problem_key = "P3383", title = "【模板】线性筛素数", url = "https://www.luogu.com.cn/problem/P3383" },
+  { platform = "luogu", problem_key = "P3912", title = "素数个数", url = "https://www.luogu.com.cn/problem/P3912" },
+  { platform = "luogu", problem_key = "P1865", title = "A % B Problem", url = "https://www.luogu.com.cn/problem/P1865" },
+  { platform = "luogu", problem_key = "P1217", title = "[USACO1.5] 回文质数 Prime Palindromes", url = "https://www.luogu.com.cn/problem/P1217" },
+  { platform = "codeforces", problem_key = "26A", title = "Almost Prime", url = "https://codeforces.com/problemset/problem/26/A", rating = 900 },
+  { platform = "codeforces", problem_key = "17A", title = "Noldbach problem", url = "https://codeforces.com/problemset/problem/17/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "776B", title = "Sherlock and his girlfriend", url = "https://codeforces.com/problemset/problem/776/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "230B", title = "T-primes", url = "https://codeforces.com/problemset/problem/230/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "546D", title = "Soldier and Number Game", url = "https://codeforces.com/problemset/problem/546/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "1228C", title = "Primes and Multiplication", url = "https://codeforces.com/problemset/problem/1228/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "385C", title = "Bear and Prime Numbers", url = "https://codeforces.com/problemset/problem/385/C", rating = 1700 },
+]
+
+[[sections]]
+id = "gcd"
+name = { zh = "最大公约数", en = "GCD & Extended Euclid" }
+items = [
+  { platform = "luogu", problem_key = "P1888", title = "三角函数", url = "https://www.luogu.com.cn/problem/P1888" },
+  { platform = "luogu", problem_key = "P1029", title = "最大公约数和最小公倍数问题", url = "https://www.luogu.com.cn/problem/P1029" },
+  { platform = "luogu", problem_key = "P1414", title = "又是毕业季II", url = "https://www.luogu.com.cn/problem/P1414" },
+  { platform = "luogu", problem_key = "P2651", title = "添加括号III", url = "https://www.luogu.com.cn/problem/P2651" },
+  { platform = "luogu", problem_key = "P5435", title = "【模板】快速 GCD", url = "https://www.luogu.com.cn/problem/P5435" },
+  { platform = "luogu", problem_key = "P2152", title = "[SDOI2009]SuperGCD", url = "https://www.luogu.com.cn/problem/P2152" },
+  { platform = "luogu", problem_key = "P1072", title = "Hankson 的趣味题", url = "https://www.luogu.com.cn/problem/P1072" },
+  { platform = "codeforces", problem_key = "1618C", title = "Paint the Array", url = "https://codeforces.com/problemset/problem/1618/C", rating = 1100 },
+  { platform = "codeforces", problem_key = "891A", title = "Pride", url = "https://codeforces.com/problemset/problem/891/A", rating = 1500 },
+  { platform = "codeforces", problem_key = "75C", title = "Modified GCD", url = "https://codeforces.com/problemset/problem/75/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1458A", title = "Row GCD", url = "https://codeforces.com/problemset/problem/1458/A", rating = 1600 },
+  { platform = "codeforces", problem_key = "992B", title = "Nastya Studies Informatics", url = "https://codeforces.com/problemset/problem/992/B", rating = 1600 },
+  { platform = "codeforces", problem_key = "1010C", title = "Border", url = "https://codeforces.com/problemset/problem/1010/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "803C", title = "Maximal GCD", url = "https://codeforces.com/problemset/problem/803/C", rating = 1900 },
+]
+
+[[sections]]
+id = "euler-phi"
+name = { zh = "欧拉函数", en = "Euler's Totient Function" }
+items = [
+  { platform = "luogu", problem_key = "P2158", title = "[SDOI2008]仪仗队", url = "https://www.luogu.com.cn/problem/P2158" },
+  { platform = "luogu", problem_key = "P2568", title = "GCD", url = "https://www.luogu.com.cn/problem/P2568" },
+  { platform = "luogu", problem_key = "P2398", title = "GCD SUM", url = "https://www.luogu.com.cn/problem/P2398" },
+  { platform = "luogu", problem_key = "P4139", title = "上帝与集合的正确用法", url = "https://www.luogu.com.cn/problem/P4139" },
+  { platform = "codeforces", problem_key = "1295D", title = "Same GCDs", url = "https://codeforces.com/problemset/problem/1295/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "776E", title = "The Holmes Children", url = "https://codeforces.com/problemset/problem/776/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "906D", title = "Power Tower", url = "https://codeforces.com/problemset/problem/906/D", rating = 2700 },
+]
+
+[[sections]]
+id = "mod-inv"
+name = { zh = "线性同余方程与乘法逆元", en = "Linear Congruence & Modular Inverse" }
+items = [
+  { platform = "luogu", problem_key = "P3811", title = "【模板】乘法逆元", url = "https://www.luogu.com.cn/problem/P3811" },
+  { platform = "luogu", problem_key = "P1082", title = "同余方程", url = "https://www.luogu.com.cn/problem/P1082" },
+  { platform = "luogu", problem_key = "P1516", title = "青蛙的约会", url = "https://www.luogu.com.cn/problem/P1516" },
+  { platform = "luogu", problem_key = "P2613", title = "【模板】有理数取余", url = "https://www.luogu.com.cn/problem/P2613" },
+  { platform = "luogu", problem_key = "P5431", title = "【模板】乘法逆元2", url = "https://www.luogu.com.cn/problem/P5431" },
+  { platform = "codeforces", problem_key = "1061C", title = "Multiplicity", url = "https://codeforces.com/problemset/problem/1061/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "1833F", title = "Ira and Flamenco", url = "https://codeforces.com/problemset/problem/1833/F", rating = 1700 },
+  { platform = "codeforces", problem_key = "963A", title = "Alternating Sum", url = "https://codeforces.com/problemset/problem/963/A", rating = 1800 },
+  { platform = "codeforces", problem_key = "300C", title = "Beautiful Numbers", url = "https://codeforces.com/problemset/problem/300/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "869C", title = "The Intriguing Obsession", url = "https://codeforces.com/problemset/problem/869/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "1091D", title = "New Year and the Permutation Concatenation", url = "https://codeforces.com/problemset/problem/1091/D", rating = 1700 },
+]
+
+[[sections]]
+id = "crt"
+name = { zh = "中国剩余定理", en = "Chinese Remainder Theorem" }
+items = [
+  { platform = "luogu", problem_key = "P1495", title = "〖模板〗中国剩余定理（CRT）/ 曹冲养猪", url = "https://www.luogu.com.cn/problem/P1495" },
+  { platform = "luogu", problem_key = "P3868", title = "[TJOI2009]猜数字", url = "https://www.luogu.com.cn/problem/P3868" },
+  { platform = "luogu", problem_key = "P4777", title = "〖模板〗扩展中国剩余定理（EXCRT）", url = "https://www.luogu.com.cn/problem/P4777" },
+  { platform = "luogu", problem_key = "P5345", title = "【XR-1】快乐肥宅", url = "https://www.luogu.com.cn/problem/P5345" },
+  { platform = "codeforces", problem_key = "1500B", title = "Two chandeliers", url = "https://codeforces.com/problemset/problem/1500/B", rating = 2200 },
+  { platform = "codeforces", problem_key = "982E", title = "Billiard", url = "https://codeforces.com/problemset/problem/982/E", rating = 2600 },
+]
+
+[[sections]]
+id = "bsgs"
+name = { zh = "高次同余方程", en = "Discrete Log & BSGS" }
+items = [
+  { platform = "luogu", problem_key = "P3846", title = "〖模板〗BSGS / [TJOI2007] 可爱的质数", url = "https://www.luogu.com.cn/problem/P3846" },
+  { platform = "luogu", problem_key = "P4195", title = "【模板】exBSGS", url = "https://www.luogu.com.cn/problem/P4195" },
+  { platform = "luogu", problem_key = "P2485", title = "[SDOI2011]计算器", url = "https://www.luogu.com.cn/problem/P2485" },
+  { platform = "luogu", problem_key = "P3306", title = "[SDOI2013]随机数生成器", url = "https://www.luogu.com.cn/problem/P3306" },
+  { platform = "luogu", problem_key = "P5491", title = "【模板】二次剩余", url = "https://www.luogu.com.cn/problem/P5491" },
+]
+
+[[sections]]
+id = "game"
+name = { zh = "博弈论", en = "Game Theory & SG" }
+items = [
+  { platform = "luogu", problem_key = "P2197", title = "【模板】nim游戏", url = "https://www.luogu.com.cn/problem/P2197" },
+  { platform = "luogu", problem_key = "P1247", title = "取火柴游戏", url = "https://www.luogu.com.cn/problem/P1247" },
+  { platform = "luogu", problem_key = "P1288", title = "取数游戏II", url = "https://www.luogu.com.cn/problem/P1288" },
+  { platform = "luogu", problem_key = "P1290", title = "欧几里德的游戏", url = "https://www.luogu.com.cn/problem/P1290" },
+  { platform = "luogu", problem_key = "P2575", title = "高手过招", url = "https://www.luogu.com.cn/problem/P2575" },
+  { platform = "luogu", problem_key = "P2148", title = "[SDOI2009] E&D", url = "https://www.luogu.com.cn/problem/P2148" },
+  { platform = "codeforces", problem_key = "1382B", title = "Sequential Nim", url = "https://codeforces.com/problemset/problem/1382/B", rating = 1100 },
+  { platform = "codeforces", problem_key = "1370C", title = "Number Game", url = "https://codeforces.com/problemset/problem/1370/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "1738C", title = "Even Number Addicts", url = "https://codeforces.com/problemset/problem/1738/C", rating = 1500 },
+  { platform = "codeforces", problem_key = "1194D", title = "1-2-K Game", url = "https://codeforces.com/problemset/problem/1194/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "1396B", title = "Stoned Game", url = "https://codeforces.com/problemset/problem/1396/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "451D", title = "Count Good Substrings", url = "https://codeforces.com/problemset/problem/451/D", rating = 2000 },
+]
+
+[[sections]]
+id = "prob-ev"
+name = { zh = "概率与期望", en = "Probability & Expectation" }
+items = [
+  { platform = "luogu", problem_key = "P1291", title = "[SHOI2002] 百事世界杯之旅", url = "https://www.luogu.com.cn/problem/P1291" },
+  { platform = "luogu", problem_key = "P5104", title = "红包发红包", url = "https://www.luogu.com.cn/problem/P5104" },
+  { platform = "luogu", problem_key = "P4316", title = "绿豆蛙的归宿", url = "https://www.luogu.com.cn/problem/P4316" },
+  { platform = "luogu", problem_key = "P1365", title = "WJMZBMR打osu! / Easy", url = "https://www.luogu.com.cn/problem/P1365" },
+  { platform = "luogu", problem_key = "P2221", title = "[HAOI2012]高速公路", url = "https://www.luogu.com.cn/problem/P2221" },
+  { platform = "luogu", problem_key = "P3830", title = "[SHOI2012]随机树", url = "https://www.luogu.com.cn/problem/P3830" },
+  { platform = "codeforces", problem_key = "476B", title = "Dreamoon and WiFi", url = "https://codeforces.com/problemset/problem/476/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "518D", title = "Ilya and Escalator", url = "https://codeforces.com/problemset/problem/518/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "621C", title = "Wet Shark and Flowers", url = "https://codeforces.com/problemset/problem/621/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "148D", title = "Bag of mice", url = "https://codeforces.com/problemset/problem/148/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "626D", title = "Jerry's Protest", url = "https://codeforces.com/problemset/problem/626/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "540D", title = "Bad Luck Island", url = "https://codeforces.com/problemset/problem/540/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1265E", title = "Beautiful Mirrors", url = "https://codeforces.com/problemset/problem/1265/E", rating = 2100 },
+]
+
+[[sections]]
+id = "comb"
+name = { zh = "排列组合", en = "Combinatorics" }
+items = [
+  { platform = "luogu", problem_key = "P1313", title = "[NOIP 2011 提高组] 计算系数", url = "https://www.luogu.com.cn/problem/P1313" },
+  { platform = "luogu", problem_key = "P1641", title = "[SCOI2010] 生成字符串", url = "https://www.luogu.com.cn/problem/P1641" },
+  { platform = "luogu", problem_key = "P3223", title = "[HNOI2012] 排队", url = "https://www.luogu.com.cn/problem/P3223" },
+  { platform = "luogu", problem_key = "P2822", title = "组合数问题", url = "https://www.luogu.com.cn/problem/P2822" },
+  { platform = "luogu", problem_key = "P5520", title = "[yLOI2019]青原樱", url = "https://www.luogu.com.cn/problem/P5520" },
+  { platform = "luogu", problem_key = "P3807", title = "【模板】卢卡斯定理", url = "https://www.luogu.com.cn/problem/P3807" },
+  { platform = "codeforces", problem_key = "1475E", title = "Advertising Agency", url = "https://codeforces.com/problemset/problem/1475/E", rating = 1600 },
+  { platform = "codeforces", problem_key = "1452D", title = "Radio Towers", url = "https://codeforces.com/problemset/problem/1452/D", rating = 1600 },
+  { platform = "codeforces", problem_key = "1327E", title = "Count The Blocks", url = "https://codeforces.com/problemset/problem/1327/E", rating = 1800 },
+  { platform = "codeforces", problem_key = "1420D", title = "Rescue Nibel!", url = "https://codeforces.com/problemset/problem/1420/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "869C", title = "The Intriguing Obsession", url = "https://codeforces.com/problemset/problem/869/C", rating = 1800 },
+  { platform = "codeforces", problem_key = "1622D", title = "Shuffle", url = "https://codeforces.com/problemset/problem/1622/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "559C", title = "Gerald and Giant Chess", url = "https://codeforces.com/problemset/problem/559/C", rating = 2200 },
+]
+
+[[sections]]
+id = "catalan-stirling"
+name = { zh = "卡特兰数与斯特林数", en = "Catalan & Stirling Numbers" }
+items = [
+  { platform = "luogu", problem_key = "P1044", title = "[NOIP 2003 普及组] 栈", url = "https://www.luogu.com.cn/problem/P1044", rating = 2 },
+  { platform = "luogu", problem_key = "P1976", title = "鸡蛋饼", url = "https://www.luogu.com.cn/problem/P1976" },
+  { platform = "luogu", problem_key = "P2532", title = "[AHOI2012]树屋阶梯", url = "https://www.luogu.com.cn/problem/P2532" },
+  { platform = "luogu", problem_key = "P1655", title = "小朋友的球", url = "https://www.luogu.com.cn/problem/P1655" },
+  { platform = "luogu", problem_key = "P5395", title = "第二类斯特林数·行", url = "https://www.luogu.com.cn/problem/P5395" },
+  { platform = "luogu", problem_key = "P5408", title = "第一类斯特林数·行", url = "https://www.luogu.com.cn/problem/P5408" },
+  { platform = "codeforces", problem_key = "1264D1", title = "Beautiful Bracket Sequence (easy version)", url = "https://codeforces.com/problemset/problem/1264/D1", rating = 2600 },
+  { platform = "codeforces", problem_key = "1830C", title = "Hyperregular Bracket Strings", url = "https://codeforces.com/problemset/problem/1830/C", rating = 2400 },
+]
+
+[[sections]]
+id = "ie"
+name = { zh = "容斥原理", en = "Inclusion-Exclusion" }
+items = [
+  { platform = "luogu", problem_key = "P1450", title = "[HAOI2008]硬币购物", url = "https://www.luogu.com.cn/problem/P1450" },
+  { platform = "luogu", problem_key = "P3214", title = "[HNOI2011]卡农", url = "https://www.luogu.com.cn/problem/P3214" },
+  { platform = "luogu", problem_key = "P4336", title = "[SHOI2016]黑暗前的幻想乡", url = "https://www.luogu.com.cn/problem/P4336" },
+  { platform = "luogu", problem_key = "P5664", title = "Emiya 家今天的饭", url = "https://www.luogu.com.cn/problem/P5664" },
+  { platform = "codeforces", problem_key = "1207D", title = "Number Of Permutations", url = "https://codeforces.com/problemset/problem/1207/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "1750D", title = "Count GCD", url = "https://codeforces.com/problemset/problem/1750/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "803F", title = "Coprime Subsequences", url = "https://codeforces.com/problemset/problem/803/F", rating = 2000 },
+  { platform = "codeforces", problem_key = "451E", title = "Devu and Flowers", url = "https://codeforces.com/problemset/problem/451/E", rating = 2300 },
+  { platform = "codeforces", problem_key = "840C", title = "On the Bench", url = "https://codeforces.com/problemset/problem/840/C", rating = 2500 },
+]
+
+[[sections]]
+id = "mat"
+name = { zh = "矩阵", en = "Matrices & Exponentiation" }
+items = [
+  { platform = "luogu", problem_key = "P1962", title = "斐波那契数列", url = "https://www.luogu.com.cn/problem/P1962" },
+  { platform = "luogu", problem_key = "P3390", title = "【模板】矩阵快速幂", url = "https://www.luogu.com.cn/problem/P3390" },
+  { platform = "luogu", problem_key = "P1939", title = "【模板】矩阵加速（数列）", url = "https://www.luogu.com.cn/problem/P1939" },
+  { platform = "luogu", problem_key = "P1349", title = "广义斐波那契数列", url = "https://www.luogu.com.cn/problem/P1349" },
+  { platform = "luogu", problem_key = "P2044", title = "[NOI2012] 随机数生成器", url = "https://www.luogu.com.cn/problem/P2044" },
+  { platform = "luogu", problem_key = "P3758", title = "[TJOI2017]可乐", url = "https://www.luogu.com.cn/problem/P3758" },
+  { platform = "codeforces", problem_key = "166E", title = "Tetrahedron", url = "https://codeforces.com/problemset/problem/166/E", rating = 1500 },
+  { platform = "codeforces", problem_key = "450B", title = "Jzzhu and Sequences", url = "https://codeforces.com/problemset/problem/450/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "222E", title = "Decoding Genome", url = "https://codeforces.com/problemset/problem/222/E", rating = 1900 },
+  { platform = "codeforces", problem_key = "621E", title = "Wet Shark and Blocks", url = "https://codeforces.com/problemset/problem/621/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "1117D", title = "Magic Gems", url = "https://codeforces.com/problemset/problem/1117/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "954F", title = "Runner's Problem", url = "https://codeforces.com/problemset/problem/954/F", rating = 2100 },
+  { platform = "codeforces", problem_key = "1182E", title = "Product Oriented Recurrence", url = "https://codeforces.com/problemset/problem/1182/E", rating = 2300 },
+]
+
+[[sections]]
+id = "gauss"
+name = { zh = "高斯消元", en = "Gaussian Elimination" }
+items = [
+  { platform = "luogu", problem_key = "P3389", title = "【模板】高斯消元法", url = "https://www.luogu.com.cn/problem/P3389" },
+  { platform = "luogu", problem_key = "P2455", title = "[SDOI2006] 线性方程组", url = "https://www.luogu.com.cn/problem/P2455" },
+  { platform = "luogu", problem_key = "P2447", title = "[SDOI2010]外星千足虫", url = "https://www.luogu.com.cn/problem/P2447" },
+  { platform = "luogu", problem_key = "P4035", title = "[JSOI2008]球形空间产生器", url = "https://www.luogu.com.cn/problem/P4035" },
+  { platform = "luogu", problem_key = "P5516", title = "[MtOI2019]小铃的烦恼", url = "https://www.luogu.com.cn/problem/P5516" },
+  { platform = "codeforces", problem_key = "24D", title = "Broken robot", url = "https://codeforces.com/problemset/problem/24/D", rating = 2400 },
+]
+
+[[sections]]
+id = "linear-basis"
+name = { zh = "线性基", en = "XOR Linear Basis" }
+items = [
+  { platform = "luogu", problem_key = "P3812", title = "【模板】线性基", url = "https://www.luogu.com.cn/problem/P3812" },
+  { platform = "luogu", problem_key = "P4301", title = "[CQOI2013]新Nim游戏", url = "https://www.luogu.com.cn/problem/P4301" },
+  { platform = "luogu", problem_key = "P3857", title = "[TJOI2008]彩灯", url = "https://www.luogu.com.cn/problem/P3857" },
+  { platform = "luogu", problem_key = "P4570", title = "[BJWC2011]元素", url = "https://www.luogu.com.cn/problem/P4570" },
+  { platform = "luogu", problem_key = "P4151", title = "[WC2011]最大XOR和路径", url = "https://www.luogu.com.cn/problem/P4151" },
+  { platform = "codeforces", problem_key = "845G", title = "Shortest Path Problem?", url = "https://codeforces.com/problemset/problem/845/G", rating = 2300 },
+  { platform = "codeforces", problem_key = "1101G", title = "(Zero XOR Subset)-less", url = "https://codeforces.com/problemset/problem/1101/G", rating = 2300 },
+  { platform = "codeforces", problem_key = "959F", title = "Mahmoud and Ehab and yet another xor task", url = "https://codeforces.com/problemset/problem/959/F", rating = 2400 },
+  { platform = "codeforces", problem_key = "1100F", title = "Ivan and Burgers", url = "https://codeforces.com/problemset/problem/1100/F", rating = 2500 },
+]
+
+[[sections]]
+id = "ntt"
+name = { zh = "多项式", en = "FFT / NTT & Polynomials" }
+items = [
+  { platform = "luogu", problem_key = "P3803", title = "【模板】多项式乘法（FFT）", url = "https://www.luogu.com.cn/problem/P3803" },
+  { platform = "luogu", problem_key = "P1919", title = "〖模板〗高精度乘法 / A*B Problem 升级版", url = "https://www.luogu.com.cn/problem/P1919" },
+  { platform = "luogu", problem_key = "P4173", title = "残缺的字符串", url = "https://www.luogu.com.cn/problem/P4173" },
+  { platform = "luogu", problem_key = "P4245", title = "【模板】任意模数NTT", url = "https://www.luogu.com.cn/problem/P4245" },
+  { platform = "luogu", problem_key = "P4238", title = "【模板】多项式求逆", url = "https://www.luogu.com.cn/problem/P4238" },
+  { platform = "luogu", problem_key = "P4512", title = "【模板】多项式除法", url = "https://www.luogu.com.cn/problem/P4512" },
+  { platform = "codeforces", problem_key = "954I", title = "Yet Another String Matching Problem", url = "https://codeforces.com/problemset/problem/954/I", rating = 2200 },
+  { platform = "codeforces", problem_key = "993E", title = "Nikita and Order Statistics", url = "https://codeforces.com/problemset/problem/993/E", rating = 2300 },
+  { platform = "codeforces", problem_key = "632E", title = "Thief in a Shop", url = "https://codeforces.com/problemset/problem/632/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "1096G", title = "Lucky Tickets", url = "https://codeforces.com/problemset/problem/1096/G", rating = 2400 },
+  { platform = "codeforces", problem_key = "528D", title = "Fuzzy Search", url = "https://codeforces.com/problemset/problem/528/D", rating = 2500 },
+  { platform = "codeforces", problem_key = "1251F", title = "Red-White Fence", url = "https://codeforces.com/problemset/problem/1251/F", rating = 2500 },
+]
+
+[[sections]]
+id = "mobius"
+name = { zh = "莫比乌斯反演", en = "Möbius Inversion" }
+items = [
+  { platform = "luogu", problem_key = "P3172", title = "[CQOI2015]选数", url = "https://www.luogu.com.cn/problem/P3172" },
+  { platform = "luogu", problem_key = "P2257", title = "YY的GCD", url = "https://www.luogu.com.cn/problem/P2257" },
+  { platform = "luogu", problem_key = "P2522", title = "[HAOI2011]Problem b", url = "https://www.luogu.com.cn/problem/P2522" },
+  { platform = "luogu", problem_key = "P3455", title = "[POI2007]ZAP-Queries", url = "https://www.luogu.com.cn/problem/P3455" },
+  { platform = "luogu", problem_key = "P3327", title = "[SDOI2015]约数个数和", url = "https://www.luogu.com.cn/problem/P3327" },
+  { platform = "luogu", problem_key = "P1829", title = "[国家集训队]Crash的数字表格 / JZPTAB", url = "https://www.luogu.com.cn/problem/P1829" },
+  { platform = "luogu", problem_key = "P4619", title = "[SDOI2018]旧试题", url = "https://www.luogu.com.cn/problem/P4619" },
+  { platform = "codeforces", problem_key = "803F", title = "Coprime Subsequences", url = "https://codeforces.com/problemset/problem/803/F", rating = 2000 },
+  { platform = "codeforces", problem_key = "839D", title = "Winter is here", url = "https://codeforces.com/problemset/problem/839/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "1559E", title = "Mocha and Stars", url = "https://codeforces.com/problemset/problem/1559/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "547C", title = "Mike and Foam", url = "https://codeforces.com/problemset/problem/547/C", rating = 2300 },
+  { platform = "codeforces", problem_key = "1139D", title = "Steps to One", url = "https://codeforces.com/problemset/problem/1139/D", rating = 2300 },
+  { platform = "codeforces", problem_key = "1043F", title = "Make It One", url = "https://codeforces.com/problemset/problem/1043/F", rating = 2500 },
+]
+
+[[sections]]
+id = "sieve-adv"
+name = { zh = "筛法", en = "Multiplicative Sieves" }
+items = [
+  { platform = "luogu", problem_key = "P5495", title = "〖模板〗Dirichlet 前缀和", url = "https://www.luogu.com.cn/problem/P5495" },
+  { platform = "luogu", problem_key = "P4213", title = "【模板】杜教筛（Sum）", url = "https://www.luogu.com.cn/problem/P4213" },
+  { platform = "luogu", problem_key = "P3768", title = "简单的数学题", url = "https://www.luogu.com.cn/problem/P3768" },
+  { platform = "luogu", problem_key = "P5325", title = "【模板】Min_25筛", url = "https://www.luogu.com.cn/problem/P5325" },
+  { platform = "codeforces", problem_key = "1499D", title = "The Number of Pairs", url = "https://codeforces.com/problemset/problem/1499/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "776E", title = "The Holmes Children", url = "https://codeforces.com/problemset/problem/776/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "757E", title = "Bash Plays with Functions", url = "https://codeforces.com/problemset/problem/757/E", rating = 2500 },
+]
+
+[[sections]]
+id = "linear-prog"
+name = { zh = "线性规划", en = "Linear Programming" }
+items = [
+  { platform = "luogu", problem_key = "P3980", title = "[NOI2008]志愿者招募", url = "https://www.luogu.com.cn/problem/P3980" },
+  { platform = "luogu", problem_key = "P4232", title = "无意识之外的捉迷藏", url = "https://www.luogu.com.cn/problem/P4232" },
+]
+
+[[sections]]
+id = "ternary-search"
+name = { zh = "三分法", en = "Ternary Search" }
+items = [
+  { platform = "luogu", problem_key = "P3382", title = "三分", url = "https://www.luogu.com.cn/problem/P3382" },
+  { platform = "luogu", problem_key = "P1883", title = "函数", url = "https://www.luogu.com.cn/problem/P1883" },
+  { platform = "luogu", problem_key = "P2571", title = "[SCOI2010] 传送带", url = "https://www.luogu.com.cn/problem/P2571" },
+  { platform = "luogu", problem_key = "P3745", title = "[六省联考 2017] 期末考试", url = "https://www.luogu.com.cn/problem/P3745" },
+  { platform = "codeforces", problem_key = "1354C1", title = "Simple Polygon Embedding", url = "https://codeforces.com/problemset/problem/1354/C1", rating = 1400 },
+  { platform = "codeforces", problem_key = "439D", title = "Devu and his Brother", url = "https://codeforces.com/problemset/problem/439/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "578C", title = "Weakness and Poorness", url = "https://codeforces.com/problemset/problem/578/C", rating = 2000 },
+  { platform = "codeforces", problem_key = "250D", title = "Building Bridge", url = "https://codeforces.com/problemset/problem/250/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "106E", title = "Space Rescuers", url = "https://codeforces.com/problemset/problem/106/E", rating = 2100 },
+]
+
+[[sections]]
+id = "simpson"
+name = { zh = "自适应辛普森法", en = "Adaptive Simpson's Method" }
+items = [
+  { platform = "luogu", problem_key = "P4525", title = "【模板】自适应辛普森法1", url = "https://www.luogu.com.cn/problem/P4525" },
+  { platform = "luogu", problem_key = "P4526", title = "【模板】自适应辛普森法2", url = "https://www.luogu.com.cn/problem/P4526" },
+  { platform = "luogu", problem_key = "P3779", title = "[SDOI2017]龙与地下城", url = "https://www.luogu.com.cn/problem/P3779" },
+]
+
+[[sections]]
+id = "polya"
+name = { zh = "置换群", en = "Permutation Groups & Polya" }
+items = [
+  { platform = "luogu", problem_key = "P4980", title = "【模板】Polya定理", url = "https://www.luogu.com.cn/problem/P4980" },
+  { platform = "luogu", problem_key = "P1446", title = "[HNOI2008]Cards", url = "https://www.luogu.com.cn/problem/P1446" },
+  { platform = "luogu", problem_key = "P2561", title = "[AHOI2002]黑白瓷砖", url = "https://www.luogu.com.cn/problem/P2561" },
+  { platform = "luogu", problem_key = "P4128", title = "[SHOI2006]有色图", url = "https://www.luogu.com.cn/problem/P4128" },
+]
+
+[[sections]]
+id = "linked-list"
+name = { zh = "链表", en = "Linked List" }
+items = [
+  { platform = "luogu", problem_key = "P1996", title = "约瑟夫问题", url = "https://www.luogu.com.cn/problem/P1996" },
+  { platform = "luogu", problem_key = "P1160", title = "队列安排", url = "https://www.luogu.com.cn/problem/P1160" },
+  { platform = "codeforces", problem_key = "1154E", title = "Two Teams", url = "https://codeforces.com/problemset/problem/1154/E", rating = 1800 },
+  { platform = "codeforces", problem_key = "899E", title = "Segments Removal", url = "https://codeforces.com/problemset/problem/899/E", rating = 2000 },
+]
+
+[[sections]]
+id = "stack"
+name = { zh = "栈", en = "Stack & Monotonic Stack" }
+items = [
+  { platform = "luogu", problem_key = "P1739", title = "表达式括号匹配", url = "https://www.luogu.com.cn/problem/P1739" },
+  { platform = "luogu", problem_key = "P1449", title = "后缀表达式", url = "https://www.luogu.com.cn/problem/P1449" },
+  { platform = "luogu", problem_key = "P5788", title = "〖模板〗单调栈", url = "https://www.luogu.com.cn/problem/P5788" },
+  { platform = "luogu", problem_key = "P2947", title = "[USACO09MAR] Look Up S", url = "https://www.luogu.com.cn/problem/P2947" },
+  { platform = "luogu", problem_key = "P1981", title = "表达式求值", url = "https://www.luogu.com.cn/problem/P1981" },
+  { platform = "luogu", problem_key = "P1175", title = "表达式的转换", url = "https://www.luogu.com.cn/problem/P1175" },
+  { platform = "luogu", problem_key = "P5658", title = "括号树", url = "https://www.luogu.com.cn/problem/P5658" },
+  { platform = "codeforces", problem_key = "26B", title = "Regular Bracket Sequence", url = "https://codeforces.com/problemset/problem/26/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "343B", title = "Alternating Current", url = "https://codeforces.com/problemset/problem/343/B", rating = 1600 },
+  { platform = "codeforces", problem_key = "797C", title = "Minimal string", url = "https://codeforces.com/problemset/problem/797/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "280B", title = "Maximum Xor Secondary", url = "https://codeforces.com/problemset/problem/280/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "5C", title = "Longest Regular Bracket Sequence", url = "https://codeforces.com/problemset/problem/5/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "547B", title = "Mike and Feet", url = "https://codeforces.com/problemset/problem/547/B", rating = 1900 },
+  { platform = "codeforces", problem_key = "817D", title = "Imbalanced Array", url = "https://codeforces.com/problemset/problem/817/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1313C2", title = "Skyscrapers (hard version)", url = "https://codeforces.com/problemset/problem/1313/C2", rating = 1900 },
+]
+
+[[sections]]
+id = "queue"
+name = { zh = "队列", en = "Queue & Monotonic Queue" }
+items = [
+  { platform = "luogu", problem_key = "P1540", title = "机器翻译", url = "https://www.luogu.com.cn/problem/P1540" },
+  { platform = "luogu", problem_key = "P2058", title = "[NOIP 2016 普及组] 海港", url = "https://www.luogu.com.cn/problem/P2058" },
+  { platform = "luogu", problem_key = "P1440", title = "求m区间内的最小值", url = "https://www.luogu.com.cn/problem/P1440" },
+  { platform = "luogu", problem_key = "P1886", title = "〖模板〗单调队列 / 滑动窗口", url = "https://www.luogu.com.cn/problem/P1886" },
+  { platform = "luogu", problem_key = "P2032", title = "扫描", url = "https://www.luogu.com.cn/problem/P2032" },
+  { platform = "codeforces", problem_key = "450A", title = "Jzzhu and Children", url = "https://codeforces.com/problemset/problem/450/A", rating = 1000 },
+  { platform = "codeforces", problem_key = "1179A", title = "Valeriy and Deque", url = "https://codeforces.com/problemset/problem/1179/A", rating = 1500 },
+]
+
+[[sections]]
+id = "dsu"
+name = { zh = "并查集", en = "Disjoint Set Union" }
+items = [
+  { platform = "luogu", problem_key = "P3367", title = "〖模板〗并查集", url = "https://www.luogu.com.cn/problem/P3367" },
+  { platform = "luogu", problem_key = "P1551", title = "亲戚", url = "https://www.luogu.com.cn/problem/P1551" },
+  { platform = "luogu", problem_key = "P1536", title = "村村通", url = "https://www.luogu.com.cn/problem/P1536" },
+  { platform = "luogu", problem_key = "P1111", title = "修复公路", url = "https://www.luogu.com.cn/problem/P1111" },
+  { platform = "luogu", problem_key = "P1955", title = "[NOI2015]程序自动分析", url = "https://www.luogu.com.cn/problem/P1955" },
+  { platform = "luogu", problem_key = "P1525", title = "关押罪犯", url = "https://www.luogu.com.cn/problem/P1525" },
+  { platform = "luogu", problem_key = "P1196", title = "[NOI2002]银河英雄传说", url = "https://www.luogu.com.cn/problem/P1196" },
+  { platform = "luogu", problem_key = "P2024", title = "[NOI2001]食物链", url = "https://www.luogu.com.cn/problem/P2024" },
+  { platform = "codeforces", problem_key = "1167C", title = "News Distribution", url = "https://codeforces.com/problemset/problem/1167/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "277A", title = "Learning Languages", url = "https://codeforces.com/problemset/problem/277/A", rating = 1400 },
+  { platform = "codeforces", problem_key = "1559D1", title = "Mocha and Diana (Easy Version)", url = "https://codeforces.com/problemset/problem/1559/D1", rating = 1400 },
+  { platform = "codeforces", problem_key = "771A", title = "Bear and Friendship Condition", url = "https://codeforces.com/problemset/problem/771/A", rating = 1500 },
+  { platform = "codeforces", problem_key = "500B", title = "New Year Permutation", url = "https://codeforces.com/problemset/problem/500/B", rating = 1600 },
+  { platform = "codeforces", problem_key = "1213G", title = "Path Queries", url = "https://codeforces.com/problemset/problem/1213/G", rating = 1800 },
+  { platform = "codeforces", problem_key = "25D", title = "Roads not only in Berland", url = "https://codeforces.com/problemset/problem/25/D", rating = 1900 },
+]
+
+[[sections]]
+id = "heap"
+name = { zh = "二叉堆", en = "Binary Heap" }
+items = [
+  { platform = "luogu", problem_key = "P3378", title = "【模板】堆", url = "https://www.luogu.com.cn/problem/P3378" },
+  { platform = "luogu", problem_key = "P1090", title = "合并果子", url = "https://www.luogu.com.cn/problem/P1090" },
+  { platform = "luogu", problem_key = "P1168", title = "中位数", url = "https://www.luogu.com.cn/problem/P1168" },
+  { platform = "luogu", problem_key = "P1801", title = "黑匣子", url = "https://www.luogu.com.cn/problem/P1801" },
+  { platform = "luogu", problem_key = "P2085", title = "最小函数值", url = "https://www.luogu.com.cn/problem/P2085" },
+  { platform = "luogu", problem_key = "P2168", title = "[NOI2015] 荷马史诗", url = "https://www.luogu.com.cn/problem/P2168" },
+  { platform = "codeforces", problem_key = "681C", title = "Heap Operations", url = "https://codeforces.com/problemset/problem/681/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1353D", title = "Constructing the Array", url = "https://codeforces.com/problemset/problem/1353/D", rating = 1600 },
+  { platform = "codeforces", problem_key = "962D", title = "Merge Equals", url = "https://codeforces.com/problemset/problem/962/D", rating = 1600 },
+  { platform = "codeforces", problem_key = "1140C", title = "Playlist", url = "https://codeforces.com/problemset/problem/1140/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1413D", title = "Shurikens", url = "https://codeforces.com/problemset/problem/1413/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "978G", title = "Petya's Exams", url = "https://codeforces.com/problemset/problem/978/G", rating = 1700 },
+  { platform = "codeforces", problem_key = "1374E1", title = "Reading Books (easy version)", url = "https://codeforces.com/problemset/problem/1374/E1", rating = 1600 },
+]
+
+[[sections]]
+id = "st"
+name = { zh = "ST 表", en = "Sparse Table" }
+items = [
+  { platform = "luogu", problem_key = "P3865", title = "【模板】ST表", url = "https://www.luogu.com.cn/problem/P3865" },
+  { platform = "luogu", problem_key = "P1816", title = "忠诚", url = "https://www.luogu.com.cn/problem/P1816" },
+  { platform = "luogu", problem_key = "P2880", title = "[USACO07JAN]Balanced Lineup", url = "https://www.luogu.com.cn/problem/P2880" },
+  { platform = "luogu", problem_key = "P1890", title = "gcd 区间", url = "https://www.luogu.com.cn/problem/P1890" },
+  { platform = "luogu", problem_key = "P2251", title = "质量检测", url = "https://www.luogu.com.cn/problem/P2251" },
+  { platform = "codeforces", problem_key = "1548B", title = "Integers Have Friends", url = "https://codeforces.com/problemset/problem/1548/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "514D", title = "R2D2 and Droid Army", url = "https://codeforces.com/problemset/problem/514/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "475D", title = "CGCDSSQ", url = "https://codeforces.com/problemset/problem/475/D", rating = 2000 },
+]
+
+[[sections]]
+id = "bit"
+name = { zh = "树状数组", en = "Fenwick Tree (BIT)" }
+items = [
+  { platform = "luogu", problem_key = "P3374", title = "【模板】树状数组 1", url = "https://www.luogu.com.cn/problem/P3374" },
+  { platform = "luogu", problem_key = "P3368", title = "【模板】树状数组 2", url = "https://www.luogu.com.cn/problem/P3368" },
+  { platform = "luogu", problem_key = "P2344", title = "[USACO11FEB] Generic Cow Protests G", url = "https://www.luogu.com.cn/problem/P2344" },
+  { platform = "luogu", problem_key = "P5057", title = "[CQOI2006] 简单题", url = "https://www.luogu.com.cn/problem/P5057" },
+  { platform = "luogu", problem_key = "P1966", title = "火柴排队", url = "https://www.luogu.com.cn/problem/P1966" },
+  { platform = "luogu", problem_key = "P3605", title = "[USACO17JAN]Promotion Counting", url = "https://www.luogu.com.cn/problem/P3605" },
+  { platform = "luogu", problem_key = "P1972", title = "[SDOI2009]HH的项链", url = "https://www.luogu.com.cn/problem/P1972" },
+  { platform = "codeforces", problem_key = "652D", title = "Nested Segments", url = "https://codeforces.com/problemset/problem/652/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "459D", title = "Pashmak and Parmida's problem", url = "https://codeforces.com/problemset/problem/459/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "1042D", title = "Petya and Array", url = "https://codeforces.com/problemset/problem/1042/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "61E", title = "Enemy is weak", url = "https://codeforces.com/problemset/problem/61/E", rating = 1900 },
+  { platform = "codeforces", problem_key = "597C", title = "Subsequences", url = "https://codeforces.com/problemset/problem/597/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "1354D", title = "Multiset", url = "https://codeforces.com/problemset/problem/1354/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "961E", title = "Tufurama", url = "https://codeforces.com/problemset/problem/961/E", rating = 1900 },
+]
+
+[[sections]]
+id = "segtree"
+name = { zh = "线段树", en = "Segment Tree" }
+items = [
+  { platform = "luogu", problem_key = "P3372", title = "【模板】线段树 1", url = "https://www.luogu.com.cn/problem/P3372" },
+  { platform = "luogu", problem_key = "P2846", title = "[USACO08NOV] Light Switching G", url = "https://www.luogu.com.cn/problem/P2846" },
+  { platform = "luogu", problem_key = "P3373", title = "【模板】线段树 2", url = "https://www.luogu.com.cn/problem/P3373" },
+  { platform = "luogu", problem_key = "P1253", title = "扶苏的问题", url = "https://www.luogu.com.cn/problem/P1253" },
+  { platform = "luogu", problem_key = "P4588", title = "[TJOI2018]数学计算", url = "https://www.luogu.com.cn/problem/P4588" },
+  { platform = "luogu", problem_key = "P4513", title = "小白逛公园", url = "https://www.luogu.com.cn/problem/P4513" },
+  { platform = "luogu", problem_key = "P2574", title = "XOR 的艺术", url = "https://www.luogu.com.cn/problem/P2574" },
+  { platform = "codeforces", problem_key = "1234D", title = "Distinct Characters Queries", url = "https://codeforces.com/problemset/problem/1234/D", rating = 1600 },
+  { platform = "codeforces", problem_key = "339D", title = "Xenia and Bit Operations", url = "https://codeforces.com/problemset/problem/339/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "380C", title = "Sereja and Brackets", url = "https://codeforces.com/problemset/problem/380/C", rating = 2000 },
+  { platform = "codeforces", problem_key = "242E", title = "XOR on Segment", url = "https://codeforces.com/problemset/problem/242/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "52C", title = "Circular RMQ", url = "https://codeforces.com/problemset/problem/52/C", rating = 2200 },
+  { platform = "codeforces", problem_key = "438D", title = "The Child and Sequence", url = "https://codeforces.com/problemset/problem/438/D", rating = 2300 },
+  { platform = "codeforces", problem_key = "474F", title = "Ant colony", url = "https://codeforces.com/problemset/problem/474/F", rating = 2100 },
+  { platform = "codeforces", problem_key = "915E", title = "Physical Education Lessons", url = "https://codeforces.com/problemset/problem/915/E", rating = 2300 },
+]
+
+[[sections]]
+id = "sqrt-decomp"
+name = { zh = "分块", en = "Sqrt Decomposition" }
+items = [
+  { platform = "luogu", problem_key = "P2801", title = "教主的魔法", url = "https://www.luogu.com.cn/problem/P2801" },
+  { platform = "luogu", problem_key = "P3870", title = "[TJOI2009]开关", url = "https://www.luogu.com.cn/problem/P3870" },
+  { platform = "luogu", problem_key = "P5356", title = "[Ynoi Easy Round 2017] 由乃打扑克", url = "https://www.luogu.com.cn/problem/P5356" },
+  { platform = "luogu", problem_key = "P3203", title = "[HNOI2010]弹飞绵羊", url = "https://www.luogu.com.cn/problem/P3203" },
+  { platform = "luogu", problem_key = "P3396", title = "哈希冲突", url = "https://www.luogu.com.cn/problem/P3396" },
+  { platform = "luogu", problem_key = "P5443", title = "[APIO2019] 桥梁", url = "https://www.luogu.com.cn/problem/P5443" },
+  { platform = "luogu", problem_key = "P3710", title = "方方方的数据结构", url = "https://www.luogu.com.cn/problem/P3710" },
+  { platform = "codeforces", problem_key = "785E", title = "Anton and Permutation", url = "https://codeforces.com/problemset/problem/785/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "551E", title = "GukiZ and GukiZiana", url = "https://codeforces.com/problemset/problem/551/E", rating = 2500 },
+  { platform = "codeforces", problem_key = "13E", title = "Holes", url = "https://codeforces.com/problemset/problem/13/E", rating = 2700 },
+  { platform = "codeforces", problem_key = "455D", title = "Serega and Fun", url = "https://codeforces.com/problemset/problem/455/D", rating = 2700 },
+]
+
+[[sections]]
+id = "mergeable-heap"
+name = { zh = "可并堆", en = "Mergeable Heap" }
+items = [
+  { platform = "luogu", problem_key = "P3377", title = "【模板】左偏树（可并堆）", url = "https://www.luogu.com.cn/problem/P3377" },
+  { platform = "luogu", problem_key = "P1456", title = "Monkey King", url = "https://www.luogu.com.cn/problem/P1456" },
+  { platform = "luogu", problem_key = "P2713", title = "罗马游戏", url = "https://www.luogu.com.cn/problem/P2713" },
+  { platform = "luogu", problem_key = "P1552", title = "[APIO2012]派遣", url = "https://www.luogu.com.cn/problem/P1552" },
+  { platform = "luogu", problem_key = "P3261", title = "[JLOI2015]城池攻占", url = "https://www.luogu.com.cn/problem/P3261" },
+]
+
+[[sections]]
+id = "hjt"
+name = { zh = "主席树", en = "Persistent Segment Tree" }
+items = [
+  { platform = "luogu", problem_key = "P3834", title = "【模板】可持久化线段树 2", url = "https://www.luogu.com.cn/problem/P3834" },
+  { platform = "luogu", problem_key = "P3168", title = "[CQOI2015]任务查询系统", url = "https://www.luogu.com.cn/problem/P3168" },
+  { platform = "luogu", problem_key = "P2468", title = "[SDOI2010]粟粟的书架", url = "https://www.luogu.com.cn/problem/P2468" },
+  { platform = "luogu", problem_key = "P2633", title = "Count on a tree", url = "https://www.luogu.com.cn/problem/P2633" },
+  { platform = "luogu", problem_key = "P4559", title = "[JSOI2018]列队", url = "https://www.luogu.com.cn/problem/P4559" },
+  { platform = "codeforces", problem_key = "813E", title = "Army Creation", url = "https://codeforces.com/problemset/problem/813/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "893F", title = "Subtree Minimum Query", url = "https://codeforces.com/problemset/problem/893/F", rating = 2300 },
+  { platform = "codeforces", problem_key = "786C", title = "Till I Collapse", url = "https://codeforces.com/problemset/problem/786/C", rating = 2400 },
+  { platform = "codeforces", problem_key = "484E", title = "Sign on Fence", url = "https://codeforces.com/problemset/problem/484/E", rating = 2500 },
+  { platform = "codeforces", problem_key = "1422F", title = "Boring Queries", url = "https://codeforces.com/problemset/problem/1422/F", rating = 2700 },
+]
+
+[[sections]]
+id = "bbst"
+name = { zh = "平衡树", en = "Balanced BST" }
+items = [
+  { platform = "luogu", problem_key = "P3369", title = "【模板】普通平衡树", url = "https://www.luogu.com.cn/problem/P3369" },
+  { platform = "luogu", problem_key = "P5076", title = "〖深基16.例7〗普通二叉树（简化版）", url = "https://www.luogu.com.cn/problem/P5076" },
+  { platform = "luogu", problem_key = "P2234", title = "[HNOI2002] 营业额统计", url = "https://www.luogu.com.cn/problem/P2234" },
+  { platform = "luogu", problem_key = "P3850", title = "[TJOI2007]书架", url = "https://www.luogu.com.cn/problem/P3850" },
+  { platform = "luogu", problem_key = "P1486", title = "[NOI2004]郁闷的出纳员", url = "https://www.luogu.com.cn/problem/P1486" },
+  { platform = "luogu", problem_key = "P3391", title = "【模板】文艺平衡树（Splay）", url = "https://www.luogu.com.cn/problem/P3391" },
+  { platform = "codeforces", problem_key = "863D", title = "Yet Another Array Queries Problem", url = "https://codeforces.com/problemset/problem/863/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "85D", title = "Sum of Medians", url = "https://codeforces.com/problemset/problem/85/D", rating = 2300 },
+  { platform = "codeforces", problem_key = "702F", title = "T-Shirts", url = "https://codeforces.com/problemset/problem/702/F", rating = 2800 },
+]
+
+[[sections]]
+id = "hld"
+name = { zh = "树链剖分", en = "Heavy-Light Decomposition" }
+items = [
+  { platform = "luogu", problem_key = "P3384", title = "【模板】树链剖分", url = "https://www.luogu.com.cn/problem/P3384" },
+  { platform = "luogu", problem_key = "P3178", title = "[HAOI2015] 树上操作", url = "https://www.luogu.com.cn/problem/P3178" },
+  { platform = "luogu", problem_key = "P2590", title = "[ZJOI2008]树的统计", url = "https://www.luogu.com.cn/problem/P2590" },
+  { platform = "luogu", problem_key = "P2146", title = "[NOI2015] 软件包管理器", url = "https://www.luogu.com.cn/problem/P2146" },
+  { platform = "luogu", problem_key = "P1505", title = "[国家集训队]旅游", url = "https://www.luogu.com.cn/problem/P1505" },
+  { platform = "luogu", problem_key = "P2486", title = "[SDOI2011]染色", url = "https://www.luogu.com.cn/problem/P2486" },
+  { platform = "codeforces", problem_key = "343D", title = "Water Tree", url = "https://codeforces.com/problemset/problem/343/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "593D", title = "Happy Tree Party", url = "https://codeforces.com/problemset/problem/593/D", rating = 2400 },
+  { platform = "codeforces", problem_key = "916E", title = "Jamie and Tree", url = "https://codeforces.com/problemset/problem/916/E", rating = 2400 },
+]
+
+[[sections]]
+id = "seg-in-seg"
+name = { zh = "树套树", en = "Nested Data Structures" }
+items = [
+  { platform = "luogu", problem_key = "P3380", title = "【模板】二逼平衡树（树套树）", url = "https://www.luogu.com.cn/problem/P3380" },
+  { platform = "luogu", problem_key = "P2617", title = "Dynamic Rankings", url = "https://www.luogu.com.cn/problem/P2617" },
+  { platform = "luogu", problem_key = "P3332", title = "[ZJOI2013]K大数查询", url = "https://www.luogu.com.cn/problem/P3332" },
+  { platform = "luogu", problem_key = "P4278", title = "带插入区间K小值", url = "https://www.luogu.com.cn/problem/P4278" },
+  { platform = "luogu", problem_key = "P3242", title = "[HNOI2015]接水果", url = "https://www.luogu.com.cn/problem/P3242" },
+  { platform = "codeforces", problem_key = "869E", title = "The Untended Antiquity", url = "https://codeforces.com/problemset/problem/869/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "1093E", title = "Intersection of Permutations", url = "https://codeforces.com/problemset/problem/1093/E", rating = 2400 },
+]
+
+[[sections]]
+id = "lct"
+name = { zh = "动态树 LCT", en = "Link-Cut Tree" }
+items = [
+  { platform = "luogu", problem_key = "P3690", title = "【模板】Link Cut Tree （动态树）", url = "https://www.luogu.com.cn/problem/P3690" },
+  { platform = "luogu", problem_key = "P3203", title = "[HNOI2010]弹飞绵羊", url = "https://www.luogu.com.cn/problem/P3203" },
+  { platform = "luogu", problem_key = "P1501", title = "[国家集训队]Tree II", url = "https://www.luogu.com.cn/problem/P1501" },
+  { platform = "luogu", problem_key = "P4219", title = "[BJOI2014]大融合", url = "https://www.luogu.com.cn/problem/P4219" },
+  { platform = "luogu", problem_key = "P2387", title = "[NOI2014]魔法森林", url = "https://www.luogu.com.cn/problem/P2387" },
+  { platform = "codeforces", problem_key = "603E", title = "Pastoral Oddities", url = "https://codeforces.com/problemset/problem/603/E", rating = 3000 },
+  { platform = "codeforces", problem_key = "487E", title = "Tourists", url = "https://codeforces.com/problemset/problem/487/E", rating = 3200 },
+]
+
+[[sections]]
+id = "persistent-ds"
+name = { zh = "可持久化数据结构", en = "Persistent Data Structures" }
+items = [
+  { platform = "luogu", problem_key = "P3919", title = "【模板】可持久化线段树 1（可持久化数组）", url = "https://www.luogu.com.cn/problem/P3919" },
+  { platform = "luogu", problem_key = "P3402", title = "【模板】可持久化并查集", url = "https://www.luogu.com.cn/problem/P3402" },
+  { platform = "luogu", problem_key = "P3835", title = "【模板】可持久化平衡树", url = "https://www.luogu.com.cn/problem/P3835" },
+  { platform = "luogu", problem_key = "P5055", title = "【模板】可持久化文艺平衡树", url = "https://www.luogu.com.cn/problem/P5055" },
+  { platform = "luogu", problem_key = "P5384", title = "[Cnoi2019] 雪松果树", url = "https://www.luogu.com.cn/problem/P5384" },
+  { platform = "codeforces", problem_key = "707D", title = "Persistent Bookcase", url = "https://codeforces.com/problemset/problem/707/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "893F", title = "Subtree Minimum Query", url = "https://codeforces.com/problemset/problem/893/F", rating = 2300 },
+  { platform = "codeforces", problem_key = "837G", title = "Functions On The Segments", url = "https://codeforces.com/problemset/problem/837/G", rating = 2500 },
+]
+
+[[sections]]
+id = "kdtree"
+name = { zh = "K-D Tree", en = "K-D Tree" }
+items = [
+  { platform = "luogu", problem_key = "P4357", title = "[CQOI2016]K远点对", url = "https://www.luogu.com.cn/problem/P4357" },
+  { platform = "luogu", problem_key = "P2093", title = "[国家集训队]JZPFAR", url = "https://www.luogu.com.cn/problem/P2093" },
+  { platform = "luogu", problem_key = "P4148", title = "简单题", url = "https://www.luogu.com.cn/problem/P4148" },
+  { platform = "luogu", problem_key = "P2479", title = "[SDOI2010]捉迷藏", url = "https://www.luogu.com.cn/problem/P2479" },
+]
+
+[[sections]]
+id = "odt"
+name = { zh = "珂朵莉树", en = "Old Driver Tree (ODT)" }
+items = [
+  { platform = "luogu", problem_key = "P4979", title = "矿洞：坍塌", url = "https://www.luogu.com.cn/problem/P4979" },
+  { platform = "luogu", problem_key = "P2787", title = "语文1（chin1）- 理理思维", url = "https://www.luogu.com.cn/problem/P2787" },
+  { platform = "luogu", problem_key = "P5251", title = "[LnOI2019]第二代图灵机", url = "https://www.luogu.com.cn/problem/P5251" },
+  { platform = "luogu", problem_key = "P5350", title = "序列", url = "https://www.luogu.com.cn/problem/P5350" },
+  { platform = "codeforces", problem_key = "896C", title = "Willem, Chtholly and Seniorious", url = "https://codeforces.com/problemset/problem/896/C", rating = 2600 },
+  { platform = "codeforces", problem_key = "444C", title = "DZY Loves Colors", url = "https://codeforces.com/problemset/problem/444/C", rating = 2400 },
+  { platform = "codeforces", problem_key = "1638E", title = "Colorful Operations", url = "https://codeforces.com/problemset/problem/1638/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "915E", title = "Physical Education Lessons", url = "https://codeforces.com/problemset/problem/915/E", rating = 2300 },
+  { platform = "codeforces", problem_key = "558E", title = "A Simple Task", url = "https://codeforces.com/problemset/problem/558/E", rating = 2300 },
+]
+
+[[sections]]
+id = "graph-basic"
+name = { zh = "图的存储与遍历", en = "Graph Representation & Traversal" }
+items = [
+  { platform = "luogu", problem_key = "P5318", title = "〖深基18.例3〗查找文献", url = "https://www.luogu.com.cn/problem/P5318" },
+  { platform = "luogu", problem_key = "P3916", title = "图的遍历", url = "https://www.luogu.com.cn/problem/P3916" },
+  { platform = "luogu", problem_key = "P2661", title = "信息传递", url = "https://www.luogu.com.cn/problem/P2661" },
+  { platform = "luogu", problem_key = "P2921", title = "[USACO08DEC]Trick or Treat on the Farm", url = "https://www.luogu.com.cn/problem/P2921" },
+  { platform = "codeforces", problem_key = "115A", title = "Party", url = "https://codeforces.com/problemset/problem/115/A", rating = 900 },
+  { platform = "codeforces", problem_key = "1829E", title = "The Lakes", url = "https://codeforces.com/problemset/problem/1829/E", rating = 1100 },
+  { platform = "codeforces", problem_key = "1249B2", title = "Books Exchange (hard version)", url = "https://codeforces.com/problemset/problem/1249/B2", rating = 1300 },
+  { platform = "codeforces", problem_key = "977E", title = "Cyclic Components", url = "https://codeforces.com/problemset/problem/977/E", rating = 1500 },
+  { platform = "codeforces", problem_key = "1176E", title = "Cover it!", url = "https://codeforces.com/problemset/problem/1176/E", rating = 1700 },
+  { platform = "codeforces", problem_key = "1037D", title = "Valid BFS?", url = "https://codeforces.com/problemset/problem/1037/D", rating = 1700 },
+]
+
+[[sections]]
+id = "sp"
+name = { zh = "最短路", en = "Shortest Paths" }
+items = [
+  { platform = "luogu", problem_key = "P3371", title = "【模板】单源最短路径（弱化版）", url = "https://www.luogu.com.cn/problem/P3371" },
+  { platform = "luogu", problem_key = "P1339", title = "[USACO09OCT] Heat Wave G", url = "https://www.luogu.com.cn/problem/P1339" },
+  { platform = "luogu", problem_key = "P1629", title = "邮递员送信", url = "https://www.luogu.com.cn/problem/P1629" },
+  { platform = "luogu", problem_key = "P4779", title = "【模板】单源最短路径（标准版）", url = "https://www.luogu.com.cn/problem/P4779" },
+  { platform = "luogu", problem_key = "P1144", title = "最短路计数", url = "https://www.luogu.com.cn/problem/P1144" },
+  { platform = "luogu", problem_key = "P1576", title = "最小花费", url = "https://www.luogu.com.cn/problem/P1576" },
+  { platform = "luogu", problem_key = "P1346", title = "[CHCI 2002 Regional Competition Juniors] 电车", url = "https://www.luogu.com.cn/problem/P1346" },
+  { platform = "codeforces", problem_key = "20C", title = "Dijkstra?", url = "https://codeforces.com/problemset/problem/20/C", rating = 1900 },
+  { platform = "codeforces", problem_key = "295B", title = "Greg and Graph", url = "https://codeforces.com/problemset/problem/295/B", rating = 1700 },
+  { platform = "codeforces", problem_key = "449B", title = "Jzzhu and Cities", url = "https://codeforces.com/problemset/problem/449/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "545E", title = "Paths and Trees", url = "https://codeforces.com/problemset/problem/545/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "59E", title = "Shortest Path", url = "https://codeforces.com/problemset/problem/59/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "938D", title = "Buy a Ticket", url = "https://codeforces.com/problemset/problem/938/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "567E", title = "President and Roads", url = "https://codeforces.com/problemset/problem/567/E", rating = 2200 },
+]
+
+[[sections]]
+id = "binary-tree"
+name = { zh = "二叉树", en = "Binary Trees" }
+items = [
+  { platform = "luogu", problem_key = "P1305", title = "新二叉树", url = "https://www.luogu.com.cn/problem/P1305" },
+  { platform = "luogu", problem_key = "P1087", title = "FBI树", url = "https://www.luogu.com.cn/problem/P1087" },
+  { platform = "luogu", problem_key = "P1030", title = "求先序排列", url = "https://www.luogu.com.cn/problem/P1030" },
+  { platform = "luogu", problem_key = "P1827", title = "[USACO3.4] 美国血统 American Heritage", url = "https://www.luogu.com.cn/problem/P1827" },
+  { platform = "luogu", problem_key = "P1364", title = "医院设置", url = "https://www.luogu.com.cn/problem/P1364" },
+  { platform = "luogu", problem_key = "P5018", title = "对称二叉树", url = "https://www.luogu.com.cn/problem/P5018" },
+  { platform = "codeforces", problem_key = "797D", title = "Broken BST", url = "https://codeforces.com/problemset/problem/797/D", rating = 2100 },
+  { platform = "codeforces", problem_key = "1535D", title = "Playoff Tournament", url = "https://codeforces.com/problemset/problem/1535/D", rating = 1800 },
+]
+
+[[sections]]
+id = "tree-dia"
+name = { zh = "树的直径", en = "Tree Diameter" }
+items = [
+  { platform = "luogu", problem_key = "P3304", title = "[SDOI2013] 直径", url = "https://www.luogu.com.cn/problem/P3304" },
+  { platform = "luogu", problem_key = "P2195", title = "HXY造公园", url = "https://www.luogu.com.cn/problem/P2195" },
+  { platform = "luogu", problem_key = "P5536", title = "【XR-3】核心城市", url = "https://www.luogu.com.cn/problem/P5536" },
+  { platform = "luogu", problem_key = "P1099", title = "树网的核", url = "https://www.luogu.com.cn/problem/P1099" },
+  { platform = "luogu", problem_key = "P3629", title = "[APIO2010]巡逻", url = "https://www.luogu.com.cn/problem/P3629" },
+  { platform = "codeforces", problem_key = "1083A", title = "The Fair Nut and the Best Path", url = "https://codeforces.com/problemset/problem/1083/A", rating = 1800 },
+  { platform = "codeforces", problem_key = "1294F", title = "Three Paths on a Tree", url = "https://codeforces.com/problemset/problem/1294/F", rating = 2000 },
+  { platform = "codeforces", problem_key = "592D", title = "Super M", url = "https://codeforces.com/problemset/problem/592/D", rating = 2200 },
+]
+
+[[sections]]
+id = "lca"
+name = { zh = "最近公共祖先", en = "Lowest Common Ancestor" }
+items = [
+  { platform = "luogu", problem_key = "P3379", title = "【模板】最近公共祖先（LCA）", url = "https://www.luogu.com.cn/problem/P3379" },
+  { platform = "luogu", problem_key = "P5836", title = "[USACO19DEC] Milk Visits S", url = "https://www.luogu.com.cn/problem/P5836" },
+  { platform = "luogu", problem_key = "P4281", title = "[AHOI2008]紧急集合 / 聚会", url = "https://www.luogu.com.cn/problem/P4281" },
+  { platform = "luogu", problem_key = "P3938", title = "斐波那契", url = "https://www.luogu.com.cn/problem/P3938" },
+  { platform = "codeforces", problem_key = "832D", title = "Misha, Grisha and Underground", url = "https://codeforces.com/problemset/problem/832/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1702G1", title = "Passable Paths (easy version)", url = "https://codeforces.com/problemset/problem/1702/G1", rating = 1900 },
+  { platform = "codeforces", problem_key = "1304E", title = "1-Trees and Queries", url = "https://codeforces.com/problemset/problem/1304/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "519E", title = "A and B and Lecture Rooms", url = "https://codeforces.com/problemset/problem/519/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "1062E", title = "Company", url = "https://codeforces.com/problemset/problem/1062/E", rating = 2300 },
+]
+
+[[sections]]
+id = "mst"
+name = { zh = "生成树", en = "Spanning Trees (MST)" }
+items = [
+  { platform = "luogu", problem_key = "P3366", title = "【模板】最小生成树", url = "https://www.luogu.com.cn/problem/P3366" },
+  { platform = "luogu", problem_key = "P1546", title = "[USACO3.1] 最短网络 Agri-Net", url = "https://www.luogu.com.cn/problem/P1546" },
+  { platform = "luogu", problem_key = "P1265", title = "公路修建", url = "https://www.luogu.com.cn/problem/P1265" },
+  { platform = "luogu", problem_key = "P2330", title = "[SCOI2005] 繁忙的都市", url = "https://www.luogu.com.cn/problem/P2330" },
+  { platform = "luogu", problem_key = "P1195", title = "口袋的天空", url = "https://www.luogu.com.cn/problem/P1195" },
+  { platform = "luogu", problem_key = "P2872", title = "[USACO07DEC]Building Roads", url = "https://www.luogu.com.cn/problem/P2872" },
+  { platform = "luogu", problem_key = "P1991", title = "无线通讯网", url = "https://www.luogu.com.cn/problem/P1991" },
+  { platform = "codeforces", problem_key = "1245D", title = "Shichikuji and Power Grid", url = "https://codeforces.com/problemset/problem/1245/D", rating = 1900 },
+  { platform = "codeforces", problem_key = "1513D", title = "GCD and MST", url = "https://codeforces.com/problemset/problem/1513/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "1108F", title = "MST Unification", url = "https://codeforces.com/problemset/problem/1108/F", rating = 2100 },
+]
+
+[[sections]]
+id = "toposort"
+name = { zh = "拓扑排序", en = "Topological Sort" }
+items = [
+  { platform = "luogu", problem_key = "P1137", title = "旅行计划", url = "https://www.luogu.com.cn/problem/P1137" },
+  { platform = "luogu", problem_key = "P1347", title = "[ECNA 2001] 排序", url = "https://www.luogu.com.cn/problem/P1347" },
+  { platform = "luogu", problem_key = "P1113", title = "杂务", url = "https://www.luogu.com.cn/problem/P1113" },
+  { platform = "luogu", problem_key = "P4017", title = "最大食物链计数", url = "https://www.luogu.com.cn/problem/P4017", rating = 3 },
+  { platform = "luogu", problem_key = "P1983", title = "车站分级", url = "https://www.luogu.com.cn/problem/P1983" },
+  { platform = "luogu", problem_key = "P1807", title = "最长路", url = "https://www.luogu.com.cn/problem/P1807" },
+  { platform = "codeforces", problem_key = "770C", title = "Online Courses In BSU", url = "https://codeforces.com/problemset/problem/770/C", rating = 1500 },
+  { platform = "codeforces", problem_key = "510C", title = "Fox And Names", url = "https://codeforces.com/problemset/problem/510/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "919D", title = "Substring", url = "https://codeforces.com/problemset/problem/919/D", rating = 1700 },
+  { platform = "codeforces", problem_key = "1572A", title = "Book", url = "https://codeforces.com/problemset/problem/1572/A", rating = 1800 },
+  { platform = "codeforces", problem_key = "1385E", title = "Directing Edges", url = "https://codeforces.com/problemset/problem/1385/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "825E", title = "Minimal Labels", url = "https://codeforces.com/problemset/problem/825/E", rating = 2300 },
+]
+
+[[sections]]
+id = "diff-constraints"
+name = { zh = "差分约束", en = "Difference Constraints" }
+items = [
+  { platform = "luogu", problem_key = "P5960", title = "【模板】差分约束算法", url = "https://www.luogu.com.cn/problem/P5960" },
+  { platform = "luogu", problem_key = "P1993", title = "小 K 的农场", url = "https://www.luogu.com.cn/problem/P1993" },
+  { platform = "luogu", problem_key = "P1250", title = "种树", url = "https://www.luogu.com.cn/problem/P1250" },
+  { platform = "luogu", problem_key = "P3275", title = "[SCOI2011]糖果", url = "https://www.luogu.com.cn/problem/P3275" },
+  { platform = "luogu", problem_key = "P2294", title = "[HNOI2005]狡猾的商人", url = "https://www.luogu.com.cn/problem/P2294" },
+]
+
+[[sections]]
+id = "scc"
+name = { zh = "图的连通性", en = "Graph Connectivity (SCC & BCC)" }
+items = [
+  { platform = "luogu", problem_key = "P2863", title = "[USACO06JAN]The Cow Prom", url = "https://www.luogu.com.cn/problem/P2863" },
+  { platform = "luogu", problem_key = "P2341", title = "[HAOI2006]受欢迎的牛", url = "https://www.luogu.com.cn/problem/P2341" },
+  { platform = "luogu", problem_key = "P3387", title = "【模板】缩点", url = "https://www.luogu.com.cn/problem/P3387" },
+  { platform = "luogu", problem_key = "P2002", title = "消息扩散", url = "https://www.luogu.com.cn/problem/P2002" },
+  { platform = "luogu", problem_key = "P3388", title = "【模板】割点（割顶）", url = "https://www.luogu.com.cn/problem/P3388" },
+  { platform = "luogu", problem_key = "P1656", title = "炸铁路", url = "https://www.luogu.com.cn/problem/P1656" },
+  { platform = "luogu", problem_key = "P2746", title = "[USACO5.3]Network of Schools", url = "https://www.luogu.com.cn/problem/P2746" },
+  { platform = "codeforces", problem_key = "427C", title = "Checkposts", url = "https://codeforces.com/problemset/problem/427/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "118E", title = "Bertown roads", url = "https://codeforces.com/problemset/problem/118/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "999E", title = "Reachability from the Capital", url = "https://codeforces.com/problemset/problem/999/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "1547G", title = "How Many Paths?", url = "https://codeforces.com/problemset/problem/1547/G", rating = 2100 },
+  { platform = "codeforces", problem_key = "894E", title = "Ralph and Mushrooms", url = "https://codeforces.com/problemset/problem/894/E", rating = 2100 },
+]
+
+[[sections]]
+id = "bipartite"
+name = { zh = "二分图", en = "Bipartite Graphs & Matching" }
+items = [
+  { platform = "luogu", problem_key = "P1330", title = "封锁阳光大学", url = "https://www.luogu.com.cn/problem/P1330" },
+  { platform = "luogu", problem_key = "P3386", title = "【模板】二分图匹配", url = "https://www.luogu.com.cn/problem/P3386" },
+  { platform = "luogu", problem_key = "P1894", title = "[USACO4.2] 完美的牛栏The Perfect Stall", url = "https://www.luogu.com.cn/problem/P1894" },
+  { platform = "luogu", problem_key = "P2071", title = "座位安排", url = "https://www.luogu.com.cn/problem/P2071" },
+  { platform = "luogu", problem_key = "P2756", title = "飞行员配对方案问题", url = "https://www.luogu.com.cn/problem/P2756" },
+  { platform = "luogu", problem_key = "P1129", title = "[ZJOI2007]矩阵游戏", url = "https://www.luogu.com.cn/problem/P1129" },
+  { platform = "codeforces", problem_key = "862B", title = "Mahmoud and Ehab and the bipartiteness", url = "https://codeforces.com/problemset/problem/862/B", rating = 1300 },
+  { platform = "codeforces", problem_key = "687A", title = "NP-Hard Problem", url = "https://codeforces.com/problemset/problem/687/A", rating = 1500 },
+  { platform = "codeforces", problem_key = "1702E", title = "Split Into Two Sets", url = "https://codeforces.com/problemset/problem/1702/E", rating = 1600 },
+  { platform = "codeforces", problem_key = "489B", title = "BerSU Ball", url = "https://codeforces.com/problemset/problem/489/B", rating = 1200 },
+  { platform = "codeforces", problem_key = "1423B", title = "Valuable Paper", url = "https://codeforces.com/problemset/problem/1423/B", rating = 1900 },
+]
+
+[[sections]]
+id = "flow"
+name = { zh = "最大流", en = "Maximum Flow" }
+items = [
+  { platform = "luogu", problem_key = "P3376", title = "【模板】网络最大流", url = "https://www.luogu.com.cn/problem/P3376" },
+  { platform = "luogu", problem_key = "P1231", title = "教辅的组成", url = "https://www.luogu.com.cn/problem/P1231" },
+  { platform = "luogu", problem_key = "P2065", title = "[TJOI2011]卡片", url = "https://www.luogu.com.cn/problem/P2065" },
+  { platform = "luogu", problem_key = "P2763", title = "试题库问题", url = "https://www.luogu.com.cn/problem/P2763" },
+  { platform = "luogu", problem_key = "P2472", title = "[SCOI2007]蜥蜴", url = "https://www.luogu.com.cn/problem/P2472" },
+  { platform = "luogu", problem_key = "P4722", title = "【模板】最大流 加强版 / 预流推进", url = "https://www.luogu.com.cn/problem/P4722" },
+  { platform = "codeforces", problem_key = "1360G", title = "A/B Matrix", url = "https://codeforces.com/problemset/problem/1360/G", rating = 1900 },
+  { platform = "codeforces", problem_key = "546E", title = "Soldier and Traveling", url = "https://codeforces.com/problemset/problem/546/E", rating = 2100 },
+  { platform = "codeforces", problem_key = "498C", title = "Array and Operations", url = "https://codeforces.com/problemset/problem/498/C", rating = 2100 },
+  { platform = "codeforces", problem_key = "653D", title = "Delivery Bears", url = "https://codeforces.com/problemset/problem/653/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "808F", title = "Card Game", url = "https://codeforces.com/problemset/problem/808/F", rating = 2400 },
+]
+
+[[sections]]
+id = "min-cut"
+name = { zh = "最小割", en = "Minimum Cut" }
+items = [
+  { platform = "luogu", problem_key = "P2057", title = "[SHOI2007]善意的投票", url = "https://www.luogu.com.cn/problem/P2057" },
+  { platform = "luogu", problem_key = "P1345", title = "[USACO5.4]Telecowmunication", url = "https://www.luogu.com.cn/problem/P1345" },
+  { platform = "luogu", problem_key = "P1344", title = "[USACO4.4]Pollutant Control", url = "https://www.luogu.com.cn/problem/P1344" },
+  { platform = "luogu", problem_key = "P2774", title = "方格取数问题", url = "https://www.luogu.com.cn/problem/P2774" },
+  { platform = "luogu", problem_key = "P4174", title = "[NOI2006] 最大获利", url = "https://www.luogu.com.cn/problem/P4174" },
+  { platform = "luogu", problem_key = "P2598", title = "[ZJOI2009]狼和羊的故事", url = "https://www.luogu.com.cn/problem/P2598" },
+  { platform = "codeforces", problem_key = "311E", title = "Biologist", url = "https://codeforces.com/problemset/problem/311/E", rating = 2300 },
+  { platform = "codeforces", problem_key = "1082G", title = "Petya and Graph", url = "https://codeforces.com/problemset/problem/1082/G", rating = 2400 },
+  { platform = "codeforces", problem_key = "1473F", title = "Strange Set", url = "https://codeforces.com/problemset/problem/1473/F", rating = 2700 },
+]
+
+[[sections]]
+id = "mcmf"
+name = { zh = "费用流", en = "Min-Cost Max-Flow" }
+items = [
+  { platform = "luogu", problem_key = "P3381", title = "【模板】最小费用最大流", url = "https://www.luogu.com.cn/problem/P3381" },
+  { platform = "luogu", problem_key = "P4016", title = "负载平衡问题", url = "https://www.luogu.com.cn/problem/P4016" },
+  { platform = "luogu", problem_key = "P4014", title = "分配问题", url = "https://www.luogu.com.cn/problem/P4014" },
+  { platform = "luogu", problem_key = "P4015", title = "运输问题", url = "https://www.luogu.com.cn/problem/P4015" },
+  { platform = "luogu", problem_key = "P2045", title = "方格取数加强版", url = "https://www.luogu.com.cn/problem/P2045" },
+  { platform = "luogu", problem_key = "P4452", title = "[国家集训队]航班安排", url = "https://www.luogu.com.cn/problem/P4452" },
+  { platform = "codeforces", problem_key = "237E", title = "Build String", url = "https://codeforces.com/problemset/problem/237/E", rating = 2000 },
+  { platform = "codeforces", problem_key = "863F", title = "Almost Permutation", url = "https://codeforces.com/problemset/problem/863/F", rating = 2200 },
+  { platform = "codeforces", problem_key = "277E", title = "Binary Tree on Plane", url = "https://codeforces.com/problemset/problem/277/E", rating = 2400 },
+]
+
+[[sections]]
+id = "bounded-flow"
+name = { zh = "上下界网络流", en = "Bounded Network Flow" }
+items = [
+  { platform = "luogu", problem_key = "P4843", title = "清理雪道", url = "https://www.luogu.com.cn/problem/P4843" },
+  { platform = "luogu", problem_key = "P5192", title = "Shoot the Bullet | 东方文花帖", url = "https://www.luogu.com.cn/problem/P5192" },
+  { platform = "luogu", problem_key = "P3980", title = "[NOI2008]志愿者招募", url = "https://www.luogu.com.cn/problem/P3980" },
+  { platform = "luogu", problem_key = "P4043", title = "[AHOI2014/JSOI2014]支线剧情", url = "https://www.luogu.com.cn/problem/P4043" },
+  { platform = "codeforces", problem_key = "1009G", title = "Allowed Letters", url = "https://codeforces.com/problemset/problem/1009/G", rating = 2400 },
+  { platform = "codeforces", problem_key = "704D", title = "Captain America", url = "https://codeforces.com/problemset/problem/704/D", rating = 3100 },
+]
+
+[[sections]]
+id = "2sat"
+name = { zh = "2-SAT", en = "2-SAT" }
+items = [
+  { platform = "luogu", problem_key = "P4782", title = "【模板】2-SAT 问题", url = "https://www.luogu.com.cn/problem/P4782" },
+  { platform = "luogu", problem_key = "P4171", title = "[JSOI2010]满汉全席", url = "https://www.luogu.com.cn/problem/P4171" },
+  { platform = "luogu", problem_key = "P6378", title = "[PA 2010] Riddle", url = "https://www.luogu.com.cn/problem/P6378" },
+  { platform = "luogu", problem_key = "P3825", title = "[NOI2017]游戏", url = "https://www.luogu.com.cn/problem/P3825" },
+  { platform = "codeforces", problem_key = "776D", title = "The Door Problem", url = "https://codeforces.com/problemset/problem/776/D", rating = 2000 },
+  { platform = "codeforces", problem_key = "468B", title = "Two Sets", url = "https://codeforces.com/problemset/problem/468/B", rating = 2000 },
+  { platform = "codeforces", problem_key = "27D", title = "Ring Road 2", url = "https://codeforces.com/problemset/problem/27/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "1635E", title = "Cars", url = "https://codeforces.com/problemset/problem/1635/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "875E", title = "Delivery Club", url = "https://codeforces.com/problemset/problem/875/E", rating = 2600 },
+  { platform = "codeforces", problem_key = "1215F", title = "Radio Stations", url = "https://codeforces.com/problemset/problem/1215/F", rating = 2700 },
+]
+
+[[sections]]
+id = "centroid"
+name = { zh = "点分治", en = "Centroid Decomposition" }
+items = [
+  { platform = "luogu", problem_key = "P3806", title = "【模板】点分治1", url = "https://www.luogu.com.cn/problem/P3806" },
+  { platform = "luogu", problem_key = "P4178", title = "Tree", url = "https://www.luogu.com.cn/problem/P4178" },
+  { platform = "luogu", problem_key = "P4149", title = "[IOI2011]Race", url = "https://www.luogu.com.cn/problem/P4149" },
+  { platform = "luogu", problem_key = "P2634", title = "[国家集训队]聪聪可可", url = "https://www.luogu.com.cn/problem/P2634" },
+  { platform = "luogu", problem_key = "P2664", title = "树上游戏", url = "https://www.luogu.com.cn/problem/P2664" },
+  { platform = "codeforces", problem_key = "321C", title = "Ciel the Commander", url = "https://codeforces.com/problemset/problem/321/C", rating = 2100 },
+  { platform = "codeforces", problem_key = "342E", title = "Xenia and Tree", url = "https://codeforces.com/problemset/problem/342/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "914E", title = "Palindromes in a Tree", url = "https://codeforces.com/problemset/problem/914/E", rating = 2400 },
+  { platform = "codeforces", problem_key = "293E", title = "Close Vertices", url = "https://codeforces.com/problemset/problem/293/E", rating = 2700 },
+]
+
+[[sections]]
+id = "vtree"
+name = { zh = "虚树", en = "Virtual Tree" }
+items = [
+  { platform = "luogu", problem_key = "P2495", title = "[SDOI2011]消耗战", url = "https://www.luogu.com.cn/problem/P2495" },
+  { platform = "luogu", problem_key = "P3233", title = "[HNOI2014]世界树", url = "https://www.luogu.com.cn/problem/P3233" },
+  { platform = "luogu", problem_key = "P4103", title = "[HEOI2014] 大工程", url = "https://www.luogu.com.cn/problem/P4103" },
+  { platform = "luogu", problem_key = "P5439", title = "【XR-2】永恒", url = "https://www.luogu.com.cn/problem/P5439" },
+  { platform = "codeforces", problem_key = "613D", title = "Kingdom and its Cities", url = "https://codeforces.com/problemset/problem/613/D", rating = 2800 },
+  { platform = "codeforces", problem_key = "809E", title = "Surprise me!", url = "https://codeforces.com/problemset/problem/809/E", rating = 3100 },
+]
+
+[[sections]]
+id = "matrix-tree"
+name = { zh = "矩阵树定理", en = "Matrix-Tree Theorem" }
+items = [
+  { platform = "luogu", problem_key = "P4111", title = "[HEOI2015]小Z的房间", url = "https://www.luogu.com.cn/problem/P4111" },
+  { platform = "luogu", problem_key = "P2144", title = "[FJOI2007]轮状病毒", url = "https://www.luogu.com.cn/problem/P2144" },
+  { platform = "luogu", problem_key = "P3317", title = "[SDOI2014]重建", url = "https://www.luogu.com.cn/problem/P3317" },
+  { platform = "luogu", problem_key = "P6178", title = "〖模板〗Matrix-Tree 定理", url = "https://www.luogu.com.cn/problem/P6178" },
+  { platform = "codeforces", problem_key = "156D", title = "Clues", url = "https://codeforces.com/problemset/problem/156/D", rating = 2500 },
+]
+
+[[sections]]
+id = "convex"
+name = { zh = "凸包", en = "Convex Hull" }
+items = [
+  { platform = "luogu", problem_key = "P2742", title = "【模板】二维凸包", url = "https://www.luogu.com.cn/problem/P2742" },
+  { platform = "luogu", problem_key = "P3829", title = "[SHOI2012]信用卡凸包", url = "https://www.luogu.com.cn/problem/P3829" },
+  { platform = "luogu", problem_key = "P2287", title = "[HNOI2004]最佳包裹", url = "https://www.luogu.com.cn/problem/P2287" },
+  { platform = "luogu", problem_key = "P4557", title = "[JSOI2018]战争", url = "https://www.luogu.com.cn/problem/P4557" },
+  { platform = "codeforces", problem_key = "166B", title = "Polygons", url = "https://codeforces.com/problemset/problem/166/B", rating = 2100 },
+  { platform = "codeforces", problem_key = "605C", title = "Freelancer's Dreams", url = "https://codeforces.com/problemset/problem/605/C", rating = 2400 },
+  { platform = "codeforces", problem_key = "70D", title = "Professor's task", url = "https://codeforces.com/problemset/problem/70/D", rating = 2700 },
+]
+
+[[sections]]
+id = "calipers"
+name = { zh = "旋转卡壳", en = "Rotating Calipers" }
+items = [
+  { platform = "luogu", problem_key = "P16223", title = "〖模板〗旋转卡壳/最远点对", url = "https://www.luogu.com.cn/problem/P16223" },
+  { platform = "luogu", problem_key = "P1452", title = "Beauty Contest", url = "https://www.luogu.com.cn/problem/P1452" },
+  { platform = "luogu", problem_key = "P4166", title = "[SCOI2007] 最大土地面积", url = "https://www.luogu.com.cn/problem/P4166" },
+  { platform = "luogu", problem_key = "P3187", title = "[HNOI2007]最小矩形覆盖", url = "https://www.luogu.com.cn/problem/P3187" },
+  { platform = "codeforces", problem_key = "1578F", title = "Framing Pictures", url = "https://codeforces.com/problemset/problem/1578/F", rating = 2900 },
+]
+
+[[sections]]
+id = "halfplane"
+name = { zh = "半平面交", en = "Half-Plane Intersection" }
+items = [
+  { platform = "luogu", problem_key = "P4196", title = "[CQOI2006]凸多边形", url = "https://www.luogu.com.cn/problem/P4196" },
+  { platform = "luogu", problem_key = "P3256", title = "[JLOI2013]赛车", url = "https://www.luogu.com.cn/problem/P3256" },
+  { platform = "luogu", problem_key = "P4250", title = "[SCOI2015]小凸想跑步", url = "https://www.luogu.com.cn/problem/P4250" },
+  { platform = "luogu", problem_key = "P3297", title = "[SDOI2013]逃考", url = "https://www.luogu.com.cn/problem/P3297" },
+  { platform = "codeforces", problem_key = "104736H", title = "Health in Hazard", url = "https://codeforces.com/gym/104736/problem/H" },
+  { platform = "codeforces", problem_key = "103202A", title = "The Grand Tournament", url = "https://codeforces.com/gym/103202/problem/A" },
+]
+
+[[sections]]
+id = "simulated-annealing"
+name = { zh = "模拟退火", en = "Simulated Annealing" }
+items = [
+  { platform = "luogu", problem_key = "P2503", title = "[HAOI2006]均分数据", url = "https://www.luogu.com.cn/problem/P2503" },
+  { platform = "luogu", problem_key = "P3878", title = "[TJOI2010]分金币", url = "https://www.luogu.com.cn/problem/P3878" },
+  { platform = "luogu", problem_key = "P1337", title = "[JSOI2004]平衡点 / 吊打XXX", url = "https://www.luogu.com.cn/problem/P1337" },
+  { platform = "luogu", problem_key = "P5544", title = "[JSOI2016] 炸弹攻击1", url = "https://www.luogu.com.cn/problem/P5544" },
+]
+
+[[sections]]
+id = "fractional-prog"
+name = { zh = "0/1 分数规划", en = "0/1 Fractional Programming" }
+items = [
+  { platform = "luogu", problem_key = "P3199", title = "[HNOI2009]最小圈", url = "https://www.luogu.com.cn/problem/P3199" },
+  { platform = "luogu", problem_key = "P3288", title = "[SCOI2014]方伯伯运椰子", url = "https://www.luogu.com.cn/problem/P3288" },
+  { platform = "luogu", problem_key = "P4377", title = "[USACO18OPEN]Talent Show", url = "https://www.luogu.com.cn/problem/P4377" },
+  { platform = "luogu", problem_key = "P3705", title = "[SDOI2017]新生舞会", url = "https://www.luogu.com.cn/problem/P3705" },
+  { platform = "luogu", problem_key = "P4322", title = "[JSOI2016]最佳团体", url = "https://www.luogu.com.cn/problem/P4322" },
+]
+
+[[sections]]
+id = "cdq"
+name = { zh = "CDQ 分治", en = "CDQ Divide & Conquer" }
+items = [
+  { platform = "luogu", problem_key = "P3810", title = "【模板】三维偏序（陌上花开）", url = "https://www.luogu.com.cn/problem/P3810" },
+  { platform = "luogu", problem_key = "P2487", title = "[SDOI2011]拦截导弹", url = "https://www.luogu.com.cn/problem/P2487" },
+  { platform = "luogu", problem_key = "P3157", title = "[CQOI2011]动态逆序对", url = "https://www.luogu.com.cn/problem/P3157" },
+  { platform = "luogu", problem_key = "P4169", title = "[Violet]天使玩偶/SJY摆棋子", url = "https://www.luogu.com.cn/problem/P4169" },
+  { platform = "luogu", problem_key = "P3206", title = "[HNOI2010]城市建设", url = "https://www.luogu.com.cn/problem/P3206" },
+  { platform = "codeforces", problem_key = "1045G", title = "AI robots", url = "https://codeforces.com/problemset/problem/1045/G", rating = 2200 },
+  { platform = "codeforces", problem_key = "848C", title = "Goodbye Souvenir", url = "https://codeforces.com/problemset/problem/848/C", rating = 2600 },
+  { platform = "codeforces", problem_key = "1093E", title = "Intersection of Permutations", url = "https://codeforces.com/problemset/problem/1093/E", rating = 2400 },
+]
+
+[[sections]]
+id = "parallel-bsearch"
+name = { zh = "整体二分", en = "Parallel Binary Search" }
+items = [
+  { platform = "luogu", problem_key = "P1527", title = "[国家集训队]矩阵乘法", url = "https://www.luogu.com.cn/problem/P1527" },
+  { platform = "luogu", problem_key = "P3527", title = "[POI2011]MET-Meteors", url = "https://www.luogu.com.cn/problem/P3527" },
+  { platform = "luogu", problem_key = "P2617", title = "Dynamic Rankings", url = "https://www.luogu.com.cn/problem/P2617" },
+  { platform = "luogu", problem_key = "P4602", title = "[CTSC2018]混合果汁", url = "https://www.luogu.com.cn/problem/P4602" },
+  { platform = "codeforces", problem_key = "1706E", title = "Qpwoeirut and Vertices", url = "https://codeforces.com/problemset/problem/1706/E", rating = 2300 },
+]
+
+[[sections]]
+id = "mo"
+name = { zh = "莫队", en = "Mo's Algorithm" }
+items = [
+  { platform = "luogu", problem_key = "P2709", title = "小B的询问", url = "https://www.luogu.com.cn/problem/P2709" },
+  { platform = "luogu", problem_key = "P1494", title = "[国家集训队]小Z的袜子 /【模板】莫队", url = "https://www.luogu.com.cn/problem/P1494" },
+  { platform = "luogu", problem_key = "P3709", title = "大爷的字符串题", url = "https://www.luogu.com.cn/problem/P3709" },
+  { platform = "luogu", problem_key = "P4462", title = "[CQOI2018] 异或序列", url = "https://www.luogu.com.cn/problem/P4462" },
+  { platform = "luogu", problem_key = "P4396", title = "[AHOI2013] 作业", url = "https://www.luogu.com.cn/problem/P4396" },
+  { platform = "luogu", problem_key = "P1903", title = "[国家集训队]数颜色 / 维护队列 /【模板】带修莫队", url = "https://www.luogu.com.cn/problem/P1903" },
+  { platform = "luogu", problem_key = "P5906", title = "【模板】回滚莫队", url = "https://www.luogu.com.cn/problem/P5906" },
+  { platform = "codeforces", problem_key = "220B", title = "Little Elephant and Array", url = "https://codeforces.com/problemset/problem/220/B", rating = 1800 },
+  { platform = "codeforces", problem_key = "86D", title = "Powerful array", url = "https://codeforces.com/problemset/problem/86/D", rating = 2200 },
+  { platform = "codeforces", problem_key = "617E", title = "XOR and Favorite Number", url = "https://codeforces.com/problemset/problem/617/E", rating = 2200 },
+  { platform = "codeforces", problem_key = "375D", title = "Tree and Queries", url = "https://codeforces.com/problemset/problem/375/D", rating = 2400 },
+  { platform = "codeforces", problem_key = "1000F", title = "One Occurrence", url = "https://codeforces.com/problemset/problem/1000/F", rating = 2400 },
+  { platform = "codeforces", problem_key = "940F", title = "Machine Learning", url = "https://codeforces.com/problemset/problem/940/F", rating = 2600 },
+]
+
+[[sections]]
+id = "weird-problems"
+name = { zh = "奇怪的题目", en = "Unconventional Problems" }
+items = [
+  { platform = "luogu", problem_key = "P5285", title = "[十二省联考2019]骗分过样例", url = "https://www.luogu.com.cn/problem/P5285" },
+  { platform = "luogu", problem_key = "P5042", title = "[国家集训队]丢失的题面（ydc的题面）", url = "https://www.luogu.com.cn/problem/P5042" },
+  { platform = "luogu", problem_key = "P5246", title = "[集训队互测2016]消失的源代码", url = "https://www.luogu.com.cn/problem/P5246" },
+  { platform = "luogu", problem_key = "P1037", title = "[NOIP 2002 普及组] 产生数", url = "https://www.luogu.com.cn/problem/P1037" },
+  { platform = "codeforces", problem_key = "1807F", title = "Bouncy Ball", url = "https://codeforces.com/problemset/problem/1807/F", rating = 1700 },
+  { platform = "codeforces", problem_key = "1835B", title = "Lottery", url = "https://codeforces.com/problemset/problem/1835/B", rating = 2500 },
+  { platform = "codeforces", problem_key = "1575A", title = "Another Sorting Problem", url = "https://codeforces.com/problemset/problem/1575/A", rating = 1100 },
+]
+
+[[sections]]
+id = "output-only"
+name = { zh = "提交答案题", en = "Output-Only Problems" }
+items = [
+  { platform = "luogu", problem_key = "P3836", title = "Nowruz", url = "https://www.luogu.com.cn/problem/P3836" },
+  { platform = "luogu", problem_key = "P3782", title = "[WC2017]排序", url = "https://www.luogu.com.cn/problem/P3782" },
+  { platform = "luogu", problem_key = "P3614", title = "yyy棋 II", url = "https://www.luogu.com.cn/problem/P3614" },
+  { platform = "luogu", problem_key = "P3640", title = "[APIO2013]出题人", url = "https://www.luogu.com.cn/problem/P3640" },
+  { platform = "luogu", problem_key = "P5402", title = "[CTS2019]无处安放", url = "https://www.luogu.com.cn/problem/P5402" },
+]
+
+[[sections]]
+id = "interactive"
+name = { zh = "交互题", en = "Interactive Problems" }
+items = [
+  { platform = "luogu", problem_key = "P1733", title = "猜数（IO交互版）", url = "https://www.luogu.com.cn/problem/P1733" },
+  { platform = "luogu", problem_key = "P1947", title = "猜数", url = "https://www.luogu.com.cn/problem/P1947" },
+  { platform = "luogu", problem_key = "P5208", title = "[WC2019]I 君的商店", url = "https://www.luogu.com.cn/problem/P5208" },
+  { platform = "luogu", problem_key = "P5473", title = "[NOI2019]I 君的探险", url = "https://www.luogu.com.cn/problem/P5473" },
+  { platform = "luogu", problem_key = "P6541", title = "[WC2018]即时战略", url = "https://www.luogu.com.cn/problem/P6541" },
+  { platform = "luogu", problem_key = "P6558", title = "[APIO2017]考拉的游戏", url = "https://www.luogu.com.cn/problem/P6558" },
+  { platform = "codeforces", problem_key = "679A", title = "Bear and Prime 100", url = "https://codeforces.com/problemset/problem/679/A", rating = 1400 },
+  { platform = "codeforces", problem_key = "1167B", title = "Lost Numbers", url = "https://codeforces.com/problemset/problem/1167/B", rating = 1400 },
+  { platform = "codeforces", problem_key = "727C", title = "Guess the Array", url = "https://codeforces.com/problemset/problem/727/C", rating = 1400 },
+  { platform = "codeforces", problem_key = "1520F1", title = "Guess the K-th Zero (Easy version)", url = "https://codeforces.com/problemset/problem/1520/F1", rating = 1600 },
+  { platform = "codeforces", problem_key = "1797C", title = "Li Hua and Chess", url = "https://codeforces.com/problemset/problem/1797/C", rating = 1600 },
+  { platform = "codeforces", problem_key = "1934C", title = "Find a Mine", url = "https://codeforces.com/problemset/problem/1934/C", rating = 1700 },
+  { platform = "codeforces", problem_key = "1534D", title = "Lost Tree", url = "https://codeforces.com/problemset/problem/1534/D", rating = 1800 },
+  { platform = "codeforces", problem_key = "1479A", title = "Searching Local Minimum", url = "https://codeforces.com/problemset/problem/1479/A", rating = 1700 },
+]

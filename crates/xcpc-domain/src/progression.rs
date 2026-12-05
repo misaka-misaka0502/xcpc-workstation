@@ -1161,6 +1161,7 @@ pub fn validate_progression_config(
 
 pub use crate::progression_builtin::{
     builtin_default_achievements, builtin_default_skill_tree, builtin_sfoi_luogu_sheet,
+    builtin_skill_practice_sheet,
 };
 
 #[cfg(test)]

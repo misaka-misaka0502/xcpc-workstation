@@ -87,7 +87,7 @@ export function ProblemSheetsPane(props: {
   onJumpToSkillNode: (nodeId: string) => void;
   onToggleItemAc: (req: ToggleSheetItemAcRequest) => void;
   onIngestItem?: (item: ProblemSheetItemState) => void;
-  onOpenProblemEditorial?: (problemId: string) => void;
+  onOpenProblem?: (problemId: string) => void;
   onCreateSheet: (req: CreateSheetPayload) => Promise<boolean>;
   onAddSection: (sheetId: string, sec: UpsertSheetSectionPayload) => Promise<boolean>;
   onAddItem: (sheetId: string, sectionId: string, item: AddSheetItemPayload) => Promise<boolean>;
@@ -698,7 +698,7 @@ export function ProblemSheetsPane(props: {
                                         readOnly={props.readOnly}
                                         onToggleAc={() => toggleAc(item())}
                                         onOpenExternal={openExternal}
-                                        onOpenLibrary={props.onOpenProblemEditorial}
+                                        onOpenLibrary={props.onOpenProblem}
                                         onIngest={props.onIngestItem ? () => props.onIngestItem?.(item()) : undefined}
                                       />
                                     )}

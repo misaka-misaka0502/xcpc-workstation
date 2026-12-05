@@ -1586,6 +1586,8 @@ export const en: Record<MessageKey, string> = {
   "training.progression.nextGapProficiency": "{points} more points to {level}",
   "training.progression.nextGapRequired": "{count} more required problems to {level}",
   "training.progression.nextGapBoth": "{points} more points and {count} more required problems to {level}",
+  "training.progression.practiceTitle": "Skill Practice",
+  "training.progression.practiceEmpty": "No practice problems from this platform for this skill",
   "training.progression.boundSheetTitle": "Sheet Problems",
   "training.progression.openSheetSection": "Open Sheet Section",
   "training.progression.prereqsTitle": "Prerequisites",

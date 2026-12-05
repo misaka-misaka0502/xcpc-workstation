@@ -5,7 +5,7 @@
 
 import { computed, effect, signal, untracked, View } from "nsh";
 import { resolveLocalized, t } from "./i18n";
-import { Btn, Chevron, FOCUS_RING, IconBtn, tip, TruncText } from "./kit";
+import { Btn, Chevron, FOCUS_RING, IconBtn, Segmented, tip, TruncText } from "./kit";
 import { SpaceTabs, SubTabs } from "./layout";
 import { AppMenu, type MenuEntry } from "./Menu";
 import { syncOjWithWebSession } from "./ojWebSession";
@@ -59,6 +59,7 @@ import {
   type ProgressionSubTab,
   type SkillManualStatus,
   type SkillNodeState,
+  type SkillPracticePlatform,
   type ToggleSheetItemAcRequest,
   type TrainingProgression,
 } from "./training/progressionLogic";
@@ -186,6 +187,7 @@ export function TrainingView(props: TrainingViewProps) {
   const progressionError = signal<ProgressionLoadError | null>(null);
   const dismissedWarningKey = signal("");
   const progressionSubTab = signal<ProgressionSubTab>("skills");
+  const skillPracticePlatform = signal<SkillPracticePlatform>("luogu");
   const selectedPreset = signal<string | null>(null);
   const selectedDomainId = signal<string>("");
   const selectedNodeId = signal<string | null>(null);
@@ -822,6 +824,14 @@ export function TrainingView(props: TrainingViewProps) {
     applyDrilldown(drilldownFromSkillNode(node));
   };
 
+  const openProblemStatement = (problemId: string) => {
+    if (props.onOpenProblem) {
+      props.onOpenProblem(problemId, { initialTab: "statement" });
+    } else {
+      openStudio({ target: "problem", id: problemId, initialTab: "statement" });
+    }
+  };
+
   const openProblemEditorial = (problemId: string) => {
     if (props.onOpenProblem) {
       props.onOpenProblem(problemId, { initialTab: "editorial" });
@@ -988,41 +998,54 @@ export function TrainingView(props: TrainingViewProps) {
             value={progressionSubTab()}
             onChange={(sub) => progressionSubTab.set(sub)}
             trailing={
-              <If when={progressionSubTab() === "skills" && (progression()?.available_presets.length ?? 0) > 1}>
-                <AppMenu
-                  entries={presetMenuEntries()}
-                  align="end"
-                  minWidth={200}
-                  onSelect={(presetId) => {
-                    selectedPreset.set(presetId);
-                    selectedNodeId.set(null);
-                  }}
-                  trigger={
-                    <View
-                      testID="progression-preset-menu"
-                      class={`border border-border bg-card hover:bg-muted active:bg-accent ${FOCUS_RING}`}
-                      style={{
-                        height: CONTROL.md,
-                        maxWidth: isNarrowToolbar() ? 120 : 180,
-                        paddingLeft: SPACE[8],
-                        paddingRight: SPACE[8],
-                        borderRadius: RADIUS.sm,
-                        flexDirection: "row",
-                        alignItems: "center",
-                        gap: SPACE[6],
-                        ...colorTransition(),
+              <If when={progressionSubTab() === "skills"}>
+                <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE[8] }}>
+                  <Segmented<SkillPracticePlatform>
+                    size="sm"
+                    items={[
+                      { value: "luogu", label: zhEn("洛谷", "Luogu"), testID: "skill-practice-luogu" },
+                      { value: "codeforces", label: "CF", testID: "skill-practice-codeforces" },
+                    ]}
+                    value={skillPracticePlatform()}
+                    onChange={(platform) => skillPracticePlatform.set(platform)}
+                  />
+                  <If when={(progression()?.available_presets.length ?? 0) > 1}>
+                    <AppMenu
+                      entries={presetMenuEntries()}
+                      align="end"
+                      minWidth={200}
+                      onSelect={(presetId) => {
+                        selectedPreset.set(presetId);
+                        selectedNodeId.set(null);
                       }}
-                    >
-                      <TruncText
-                        style={[TYPE.caption, { flexShrink: 1, minWidth: 0, numberOfLines: 1, textOverflow: "ellipsis" }]}
-                        class="text-foreground"
-                      >
-                        {resolveLocalized(progression()?.active_preset_name) || progression()?.active_preset_id || ""}
-                      </TruncText>
-                      <Chevron />
-                    </View>
-                  }
-                />
+                      trigger={
+                        <View
+                          testID="progression-preset-menu"
+                          class={`border border-border bg-card hover:bg-muted active:bg-accent ${FOCUS_RING}`}
+                          style={{
+                            height: CONTROL.md,
+                            maxWidth: isNarrowToolbar() ? 120 : 180,
+                            paddingLeft: SPACE[8],
+                            paddingRight: SPACE[8],
+                            borderRadius: RADIUS.sm,
+                            flexDirection: "row",
+                            alignItems: "center",
+                            gap: SPACE[6],
+                            ...colorTransition(),
+                          }}
+                        >
+                          <TruncText
+                            style={[TYPE.caption, { flexShrink: 1, minWidth: 0, numberOfLines: 1, textOverflow: "ellipsis" }]}
+                            class="text-foreground"
+                          >
+                            {resolveLocalized(progression()?.active_preset_name) || progression()?.active_preset_id || ""}
+                          </TruncText>
+                          <Chevron />
+                        </View>
+                      }
+                    />
+                  </If>
+                </View>
               </If>
             }
           />
@@ -1046,6 +1069,7 @@ export function TrainingView(props: TrainingViewProps) {
           <If when={progressionSubTab() === "skills"}>
             <SkillTreePane
               progression={progression()}
+              practicePlatform={skillPracticePlatform()}
               selectedDomainId={selectedDomainId()}
               selectedNodeId={selectedNodeId()}
               readOnly={readOnly()}
@@ -1059,7 +1083,7 @@ export function TrainingView(props: TrainingViewProps) {
               onDrilldownNode={handleDrilldownSkillNode}
               onOpenSnippet={openSnippet}
               onOpenWiki={(target) => goInfoWiki(target)}
-              onOpenProblemEditorial={openProblemEditorial}
+              onOpenProblem={openProblemStatement}
             />
           </If>
           <If when={progressionSubTab() === "sheets"}>
@@ -1073,7 +1097,7 @@ export function TrainingView(props: TrainingViewProps) {
               onJumpToSkillNode={jumpToSkillNodeFromSheet}
               onToggleItemAc={handleToggleSheetItemAc}
               onIngestItem={handleIngestSheetItem}
-              onOpenProblemEditorial={openProblemEditorial}
+              onOpenProblem={openProblemStatement}
               onCreateSheet={handleCreateSheet}
               onAddSection={handleAddSheetSection}
               onAddItem={handleAddSheetItem}

@@ -26,6 +26,7 @@ Ships with the built-in `builtin:xcpc-default` **10-domain, 110-node** horizonta
 ### Recommendations & Manual Overrides
 
 - **Domain and node recommendations**: With no node selected, the inspector lists up to 3 concrete recommended problems (`recommended_problems`) for the current domain; selecting a node shows its prerequisites, linked sheet sections, verified snippets, and targeted practice problems.
+- **Practice by platform**. Use the **Luogu / CF** switch above the skill tree to filter topic exercises, domain recommendations, and recent solves. Topic exercises show their own solve counts. Existing sheet sections keep their proficiency requirements.
 - **Per-node and per-domain overrides**: Open the `⋯` menu on a node or domain inspector to mark a node as **Learning** or **Proficient**, use **Mark Domain Proficient** to batch-mark a domain, or **Reset to Auto** at any time.
 - **Zero-pollution atomic storage**: All manual overrides are written atomically to `<workspace>/training/skill-states.toml` with RFC 3339 `marked_at` timestamps and never modify `problem.toml`.
 
@@ -43,7 +44,7 @@ Problem Sheets unify three sources in ascending order of precedence:
 
 - **Strict solve counting**: The sheet sidebar, section headers, and overall progress always count **solved problems / total problems** (independent of skill-tree inference).
 - **Runtime AC derivation**: Per-problem AC status is derived at runtime from `oj_sync.db`, the workspace library, and `training/logs.jsonl` — personal progress is never written into `training/sheets/*.toml`.
-- **Streamlined practice loop**: Rows display native difficulty dots and labels from synced metadata. Clicking a row opens an existing workspace problem or ingests an external one in a single click, alongside one-click local AC toggling, external problem links, and bidirectional navigation between sheet sections and skill tree nodes.
+- **Streamlined practice loop**: Click a problem title to open its online statement or the local statement for a workspace-only problem. Click the plus beside a title to add the problem to the local library. Rows also show native difficulty and support toggling local AC.
 
 ---
 
