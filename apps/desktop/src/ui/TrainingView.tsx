@@ -1002,9 +1002,11 @@ export function TrainingView(props: TrainingViewProps) {
                 <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE[8] }}>
                   <Segmented<SkillPracticePlatform>
                     size="sm"
+                    autoWidth
                     items={[
                       { value: "luogu", label: zhEn("洛谷", "Luogu"), testID: "skill-practice-luogu" },
                       { value: "codeforces", label: "CF", testID: "skill-practice-codeforces" },
+                      { value: "atcoder", label: "AtCoder", testID: "skill-practice-atcoder" },
                     ]}
                     value={skillPracticePlatform()}
                     onChange={(platform) => skillPracticePlatform.set(platform)}

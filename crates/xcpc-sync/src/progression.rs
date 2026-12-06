@@ -815,7 +815,7 @@ pub fn compute_progression(
         None,
         None,
     );
-    let skill_recommendations = ["luogu", "codeforces"]
+    let skill_recommendations = ["luogu", "codeforces", "atcoder"]
         .into_iter()
         .map(|platform| {
             (

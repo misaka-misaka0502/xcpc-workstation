@@ -248,7 +248,7 @@ export interface AchievementSummary {
   latest_unlocked_id?: string | null;
 }
 
-export type SkillPracticePlatform = "luogu" | "codeforces";
+export type SkillPracticePlatform = "luogu" | "codeforces" | "atcoder";
 
 export interface TrainingProgression {
   active_preset_id: string;

@@ -26,7 +26,7 @@ Ships with the built-in `builtin:xcpc-default` **10-domain, 110-node** horizonta
 ### Recommendations & Manual Overrides
 
 - **Domain and node recommendations**: With no node selected, the inspector lists up to 3 concrete recommended problems (`recommended_problems`) for the current domain; selecting a node shows its prerequisites, linked sheet sections, verified snippets, and targeted practice problems.
-- **Practice by platform**. Use the **Luogu / CF** switch above the skill tree to filter topic exercises, domain recommendations, and recent solves. Topic exercises show their own solve counts. Existing sheet sections keep their proficiency requirements.
+- **Practice by platform**. Use the **Luogu / CF / AtCoder** switch above the skill tree to filter topic exercises, domain recommendations, and recent solves. Topic exercises show their own solve counts. Existing sheet sections keep their proficiency requirements.
 - **Per-node and per-domain overrides**: Open the `⋯` menu on a node or domain inspector to mark a node as **Learning** or **Proficient**, use **Mark Domain Proficient** to batch-mark a domain, or **Reset to Auto** at any time.
 - **Zero-pollution atomic storage**: All manual overrides are written atomically to `<workspace>/training/skill-states.toml` with RFC 3339 `marked_at` timestamps and never modify `problem.toml`.
 

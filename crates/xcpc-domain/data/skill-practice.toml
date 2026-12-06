@@ -6,7 +6,10 @@
 # CC BY-SA 4.0 + SATA: https://creativecommons.org/licenses/by-sa/4.0/
 # https://github.com/zTrix/sata-license
 # Codeforces: https://codeforces.com/problemset and https://codeforces.com/gym
-# Rating is omitted when an official difficulty is unavailable.
+# AtCoder: https://atcoder.jp/contests/archive
+# AtCoder estimates use AtCoder Problems, the same scale as the built-in integration.
+# https://kenkoooo.com/atcoder/
+# Rating is omitted when difficulty data is unavailable.
 
 id = "builtin:skill-practice"
 name = { zh = "技能树专项练习", en = "Skill Tree Practice" }
@@ -23,6 +26,14 @@ items = [
   { platform = "codeforces", problem_key = "282A", title = "Bit++", url = "https://codeforces.com/problemset/problem/282/A", rating = 800 },
   { platform = "codeforces", problem_key = "4A", title = "Watermelon", url = "https://codeforces.com/problemset/problem/4/A", rating = 800 },
   { platform = "codeforces", problem_key = "263A", title = "Beautiful Matrix", url = "https://codeforces.com/problemset/problem/263/A", rating = 800 },
+  { platform = "atcoder", problem_key = "practice_1", title = "Welcome to AtCoder", url = "https://atcoder.jp/contests/abs/tasks/practice_1" },
+  { platform = "atcoder", problem_key = "abc086_a", title = "Product", url = "https://atcoder.jp/contests/abc086/tasks/abc086_a", rating = -864 },
+  { platform = "atcoder", problem_key = "abc081_a", title = "Placing Marbles", url = "https://atcoder.jp/contests/abc081/tasks/abc081_a", rating = -418 },
+  { platform = "atcoder", problem_key = "abc087_a", title = "Buying Sweets", url = "https://atcoder.jp/contests/abc087/tasks/abc087_a", rating = -812 },
+  { platform = "atcoder", problem_key = "abc100_a", title = "Happy Birthday!", url = "https://atcoder.jp/contests/abc100/tasks/abc100_a", rating = -382 },
+  { platform = "atcoder", problem_key = "abc340_a", title = "Arithmetic Progression", url = "https://atcoder.jp/contests/abc340/tasks/abc340_a", rating = -1100 },
+  { platform = "atcoder", problem_key = "tessoku_book_bz", title = "A+B Problem", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bz" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_c", title = "Sum of N Integers", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_c" },
 ]
 
 [[sections]]
@@ -41,6 +52,14 @@ items = [
   { platform = "codeforces", problem_key = "110A", title = "Nearly Lucky Number", url = "https://codeforces.com/problemset/problem/110/A", rating = 800 },
   { platform = "codeforces", problem_key = "116A", title = "Tram", url = "https://codeforces.com/problemset/problem/116/A", rating = 800 },
   { platform = "codeforces", problem_key = "486A", title = "Calculating Function", url = "https://codeforces.com/problemset/problem/486/A", rating = 800 },
+  { platform = "atcoder", problem_key = "abc206_b", title = "Savings", url = "https://atcoder.jp/contests/abc206/tasks/abc206_b", rating = -946 },
+  { platform = "atcoder", problem_key = "abc136_b", title = "Uneven Numbers", url = "https://atcoder.jp/contests/abc136/tasks/abc136_b", rating = -267 },
+  { platform = "atcoder", problem_key = "abc083_b", title = "Some Sums", url = "https://atcoder.jp/contests/abc083/tasks/abc083_b", rating = 62 },
+  { platform = "atcoder", problem_key = "abc200_b", title = "200th ABC-200", url = "https://atcoder.jp/contests/abc200/tasks/abc200_b", rating = -804 },
+  { platform = "atcoder", problem_key = "abc210_b", title = "Bouzu Mekuri", url = "https://atcoder.jp/contests/abc210/tasks/abc210_b", rating = -756 },
+  { platform = "atcoder", problem_key = "abc238_b", title = "Pizza", url = "https://atcoder.jp/contests/abc238/tasks/abc238_b", rating = 88 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_g", title = "Number of Multiples 1", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_g" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_j", title = "Factorial", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_j" },
 ]
 
 [[sections]]
@@ -59,6 +78,16 @@ items = [
   { platform = "codeforces", problem_key = "1462A", title = "Favorite Sequence", url = "https://codeforces.com/problemset/problem/1462/A", rating = 800 },
   { platform = "codeforces", problem_key = "1201A", title = "Important Exam", url = "https://codeforces.com/problemset/problem/1201/A", rating = 900 },
   { platform = "codeforces", problem_key = "1551B1", title = "Wonderful Coloring - 1", url = "https://codeforces.com/problemset/problem/1551/B1", rating = 800 },
+  { platform = "atcoder", problem_key = "abc235_b", title = "Climbing Takahashi", url = "https://atcoder.jp/contests/abc235/tasks/abc235_b", rating = -806 },
+  { platform = "atcoder", problem_key = "abc113_b", title = "Palace", url = "https://atcoder.jp/contests/abc113/tasks/abc113_b", rating = 144 },
+  { platform = "atcoder", problem_key = "abc134_c", title = "Exception Handling", url = "https://atcoder.jp/contests/abc134/tasks/abc134_c", rating = -31 },
+  { platform = "atcoder", problem_key = "abc081_b", title = "Shift only", url = "https://atcoder.jp/contests/abc081/tasks/abc081_b", rating = -12 },
+  { platform = "atcoder", problem_key = "abc154_c", title = "Distinct or Not", url = "https://atcoder.jp/contests/abc154/tasks/abc154_c", rating = -333 },
+  { platform = "atcoder", problem_key = "abc157_b", title = "Bingo", url = "https://atcoder.jp/contests/abc157/tasks/abc157_b", rating = -128 },
+  { platform = "atcoder", problem_key = "abc166_b", title = "Trick or Treat", url = "https://atcoder.jp/contests/abc166/tasks/abc166_b", rating = -224 },
+  { platform = "atcoder", problem_key = "abc241_b", title = "Pasta", url = "https://atcoder.jp/contests/abc241/tasks/abc241_b", rating = -503 },
+  { platform = "atcoder", problem_key = "abc272_c", title = "Max Even", url = "https://atcoder.jp/contests/abc272/tasks/abc272_c", rating = 51 },
+  { platform = "atcoder", problem_key = "abc141_c", title = "Attack Survival", url = "https://atcoder.jp/contests/abc141/tasks/abc141_c", rating = -35 },
 ]
 
 [[sections]]
@@ -78,6 +107,15 @@ items = [
   { platform = "codeforces", problem_key = "118A", title = "String Task", url = "https://codeforces.com/problemset/problem/118/A", rating = 1000 },
   { platform = "codeforces", problem_key = "131A", title = "cAPS lOCK", url = "https://codeforces.com/problemset/problem/131/A", rating = 1000 },
   { platform = "codeforces", problem_key = "43A", title = "Football", url = "https://codeforces.com/problemset/problem/43/A", rating = 1000 },
+  { platform = "atcoder", problem_key = "abc268_b", title = "Prefix?", url = "https://atcoder.jp/contests/abc268/tasks/abc268_b", rating = -696 },
+  { platform = "atcoder", problem_key = "abc141_b", title = "Tap Dance", url = "https://atcoder.jp/contests/abc141/tasks/abc141_b", rating = -424 },
+  { platform = "atcoder", problem_key = "abc305_b", title = "ABCDEFG", url = "https://atcoder.jp/contests/abc305/tasks/abc305_b", rating = -749 },
+  { platform = "atcoder", problem_key = "abc219_b", title = "Maritozzo", url = "https://atcoder.jp/contests/abc219/tasks/abc219_b", rating = -842 },
+  { platform = "atcoder", problem_key = "abc122_b", title = "ATCoder", url = "https://atcoder.jp/contests/abc122/tasks/abc122_b", rating = -122 },
+  { platform = "atcoder", problem_key = "abc283_c", title = "Cash Register", url = "https://atcoder.jp/contests/abc283/tasks/abc283_c", rating = -207 },
+  { platform = "atcoder", problem_key = "abc349_b", title = "Commencement", url = "https://atcoder.jp/contests/abc349/tasks/abc349_b", rating = -202 },
+  { platform = "atcoder", problem_key = "abc247_b", title = "Unique Nicknames", url = "https://atcoder.jp/contests/abc247/tasks/abc247_b", rating = 127 },
+  { platform = "atcoder", problem_key = "arc065_a", title = "Daydream", url = "https://atcoder.jp/contests/abc049/tasks/arc065_a", rating = 930 },
 ]
 
 [[sections]]
@@ -90,6 +128,11 @@ items = [
   { platform = "luogu", problem_key = "P3612", title = "[USACO17JAN] Secret Cow Code S", url = "https://www.luogu.com.cn/problem/P3612", rating = 2 },
   { platform = "codeforces", problem_key = "1829D", title = "Gold Rush", url = "https://codeforces.com/problemset/problem/1829/D", rating = 1000 },
   { platform = "codeforces", problem_key = "1097B", title = "Petr and a Combination Lock", url = "https://codeforces.com/problemset/problem/1097/B", rating = 1200 },
+  { platform = "atcoder", problem_key = "abc247_c", title = "1 2 1 3 1 2 1", url = "https://atcoder.jp/contests/abc247/tasks/abc247_c", rating = 5 },
+  { platform = "atcoder", problem_key = "abc116_c", title = "Grand Garden", url = "https://atcoder.jp/contests/abc116/tasks/abc116_c", rating = 542 },
+  { platform = "atcoder", problem_key = "abc263_c", title = "Monotonically Increasing", url = "https://atcoder.jp/contests/abc263/tasks/abc263_c", rating = 282 },
+  { platform = "atcoder", problem_key = "abc357_c", title = "Sierpinski carpet", url = "https://atcoder.jp/contests/abc357/tasks/abc357_c", rating = 370 },
+  { platform = "atcoder", problem_key = "abc114_c", title = "755", url = "https://atcoder.jp/contests/abc114/tasks/abc114_c", rating = 1045 },
 ]
 
 [[sections]]
@@ -109,6 +152,16 @@ items = [
   { platform = "codeforces", problem_key = "352B", title = "Jeff and Periods", url = "https://codeforces.com/problemset/problem/352/B", rating = 1300 },
   { platform = "codeforces", problem_key = "1209B", title = "Koala and Lights", url = "https://codeforces.com/problemset/problem/1209/B", rating = 1300 },
   { platform = "codeforces", problem_key = "1256A", title = "Payment Without Change", url = "https://codeforces.com/problemset/problem/1256/A", rating = 1000 },
+  { platform = "atcoder", problem_key = "abc197_b", title = "Visibility", url = "https://atcoder.jp/contests/abc197/tasks/abc197_b", rating = -170 },
+  { platform = "atcoder", problem_key = "abc244_b", title = "Go Straight and Turn Right", url = "https://atcoder.jp/contests/abc244/tasks/abc244_b", rating = -637 },
+  { platform = "atcoder", problem_key = "abc136_c", title = "Build Stairs", url = "https://atcoder.jp/contests/abc136/tasks/abc136_c", rating = 295 },
+  { platform = "atcoder", problem_key = "abc265_c", title = "Belt Conveyor", url = "https://atcoder.jp/contests/abc265/tasks/abc265_c", rating = 146 },
+  { platform = "atcoder", problem_key = "abc300_b", title = "Same Map in the RPG World", url = "https://atcoder.jp/contests/abc300/tasks/abc300_b", rating = 350 },
+  { platform = "atcoder", problem_key = "abc341_c", title = "Takahashi Gets Lost", url = "https://atcoder.jp/contests/abc341/tasks/abc341_c", rating = 406 },
+  { platform = "atcoder", problem_key = "abc395_b", title = "Make Target", url = "https://atcoder.jp/contests/abc395/tasks/abc395_b", rating = -286 },
+  { platform = "atcoder", problem_key = "abc079_c", title = "Train Ticket", url = "https://atcoder.jp/contests/abc079/tasks/abc079_c", rating = 331 },
+  { platform = "atcoder", problem_key = "abc273_d", title = "LRUD Instructions", url = "https://atcoder.jp/contests/abc273/tasks/abc273_d", rating = 1119 },
+  { platform = "atcoder", problem_key = "abc359_c", title = "Tile Distance 2", url = "https://atcoder.jp/contests/abc359/tasks/abc359_c", rating = 828 },
 ]
 
 [[sections]]
@@ -130,6 +183,16 @@ items = [
   { platform = "codeforces", problem_key = "456A", title = "Laptops", url = "https://codeforces.com/problemset/problem/456/A", rating = 1100 },
   { platform = "codeforces", problem_key = "1154B", title = "Make Them Equal", url = "https://codeforces.com/problemset/problem/1154/B", rating = 1200 },
   { platform = "codeforces", problem_key = "1006C", title = "Three Parts of the Array", url = "https://codeforces.com/problemset/problem/1006/C", rating = 1200 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_aa", title = "Sorting", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_aa" },
+  { platform = "atcoder", problem_key = "abc213_b", title = "Booby Prize", url = "https://atcoder.jp/contests/abc213/tasks/abc213_b", rating = -692 },
+  { platform = "atcoder", problem_key = "abc142_c", title = "Go to School", url = "https://atcoder.jp/contests/abc142/tasks/abc142_c", rating = -90 },
+  { platform = "atcoder", problem_key = "abc088_b", title = "Card Game for Two", url = "https://atcoder.jp/contests/abc088/tasks/abc088_b", rating = -182 },
+  { platform = "atcoder", problem_key = "abc128_b", title = "Guidebook", url = "https://atcoder.jp/contests/abc128/tasks/abc128_b", rating = 347 },
+  { platform = "atcoder", problem_key = "abc082_b", title = "Two Anagrams", url = "https://atcoder.jp/contests/abc082/tasks/abc082_b", rating = 497 },
+  { platform = "atcoder", problem_key = "typical90_n", title = "We Used to Sing a Song Together（★3）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_n" },
+  { platform = "atcoder", problem_key = "abc228_c", title = "Final Day", url = "https://atcoder.jp/contests/abc228/tasks/abc228_c", rating = 149 },
+  { platform = "atcoder", problem_key = "abc042_b", title = "Iroha Loves Strings (ABC Edition)", url = "https://atcoder.jp/contests/abc042/tasks/abc042_b", rating = 616 },
+  { platform = "atcoder", problem_key = "abc321_b", title = "Cutoff", url = "https://atcoder.jp/contests/abc321/tasks/abc321_b", rating = 160 },
 ]
 
 [[sections]]
@@ -149,6 +212,16 @@ items = [
   { platform = "codeforces", problem_key = "812C", title = "Sagheer and Nubian Market", url = "https://codeforces.com/problemset/problem/812/C", rating = 1500 },
   { platform = "codeforces", problem_key = "371C", title = "Hamburgers", url = "https://codeforces.com/problemset/problem/371/C", rating = 1600 },
   { platform = "codeforces", problem_key = "1623C", title = "Balanced Stone Heaps", url = "https://codeforces.com/problemset/problem/1623/C", rating = 1600 },
+  { platform = "atcoder", problem_key = "tessoku_book_k", title = "Binary Search 1", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_k" },
+  { platform = "atcoder", problem_key = "tessoku_book_l", title = "Printer", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_l" },
+  { platform = "atcoder", problem_key = "abc231_c", title = "Counting 2", url = "https://atcoder.jp/contests/abc231/tasks/abc231_c", rating = 111 },
+  { platform = "atcoder", problem_key = "abc146_c", title = "Buy an Integer", url = "https://atcoder.jp/contests/abc146/tasks/abc146_c", rating = 741 },
+  { platform = "atcoder", problem_key = "typical90_a", title = "Yokan Party（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_a" },
+  { platform = "atcoder", problem_key = "typical90_g", title = "CP Classes（★3）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_g" },
+  { platform = "atcoder", problem_key = "abc364_d", title = "K-th Nearest", url = "https://atcoder.jp/contests/abc364/tasks/abc364_d", rating = 1136 },
+  { platform = "atcoder", problem_key = "abc023_d", title = "射撃王", url = "https://atcoder.jp/contests/abc023/tasks/abc023_d", rating = 1843 },
+  { platform = "atcoder", problem_key = "abc389_e", title = "Square Price", url = "https://atcoder.jp/contests/abc389/tasks/abc389_e", rating = 1897 },
+  { platform = "atcoder", problem_key = "abc174_e", title = "Logs", url = "https://atcoder.jp/contests/abc174/tasks/abc174_e", rating = 1227 },
 ]
 
 [[sections]]
@@ -163,6 +236,11 @@ items = [
   { platform = "codeforces", problem_key = "1385D", title = "a-Good String", url = "https://codeforces.com/problemset/problem/1385/D", rating = 1500 },
   { platform = "codeforces", problem_key = "448C", title = "Painting Fence", url = "https://codeforces.com/problemset/problem/448/C", rating = 1900 },
   { platform = "codeforces", problem_key = "768B", title = "Code For 1", url = "https://codeforces.com/problemset/problem/768/B", rating = 1600 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_aa", title = "Sorting", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_aa" },
+  { platform = "atcoder", problem_key = "abc357_c", title = "Sierpinski carpet", url = "https://atcoder.jp/contests/abc357/tasks/abc357_c", rating = 370 },
+  { platform = "atcoder", problem_key = "abc340_c", title = "Divide and Divide", url = "https://atcoder.jp/contests/abc340/tasks/abc340_c", rating = 528 },
+  { platform = "atcoder", problem_key = "abc321_e", title = "Complete Binary Tree", url = "https://atcoder.jp/contests/abc321/tasks/abc321_e", rating = 1627 },
+  { platform = "atcoder", problem_key = "abc350_f", title = "Transpose", url = "https://atcoder.jp/contests/abc350/tasks/abc350_f", rating = 1601 },
 ]
 
 [[sections]]
@@ -181,6 +259,16 @@ items = [
   { platform = "codeforces", problem_key = "1607D", title = "Blue-Red Permutation", url = "https://codeforces.com/problemset/problem/1607/D", rating = 1300 },
   { platform = "codeforces", problem_key = "230A", title = "Dragons", url = "https://codeforces.com/problemset/problem/230/A", rating = 1000 },
   { platform = "codeforces", problem_key = "1385C", title = "Make It Good", url = "https://codeforces.com/problemset/problem/1385/C", rating = 1200 },
+  { platform = "atcoder", problem_key = "abc121_c", title = "Energy Drink Collector", url = "https://atcoder.jp/contests/abc121/tasks/abc121_c", rating = 358 },
+  { platform = "atcoder", problem_key = "abc131_d", title = "Megalomania", url = "https://atcoder.jp/contests/abc131/tasks/abc131_d", rating = 588 },
+  { platform = "atcoder", problem_key = "typical90_av", title = "I will not drop out（★3）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_av" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_bn", title = "Interval Scheduling Problem", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_bn" },
+  { platform = "atcoder", problem_key = "abc103_d", title = "Islands War", url = "https://atcoder.jp/contests/abc103/tasks/abc103_d", rating = 1278 },
+  { platform = "atcoder", problem_key = "abc203_c", title = "Friends and Travel costs", url = "https://atcoder.jp/contests/abc203/tasks/abc203_c", rating = 54 },
+  { platform = "atcoder", problem_key = "arc064_a", title = "Boxes and Candies", url = "https://atcoder.jp/contests/abc048/tasks/arc064_a", rating = 1164 },
+  { platform = "atcoder", problem_key = "arc072_a", title = "Sequence", url = "https://atcoder.jp/contests/abc059/tasks/arc072_a", rating = 1409 },
+  { platform = "atcoder", problem_key = "abc229_c", title = "Cheese", url = "https://atcoder.jp/contests/abc229/tasks/abc229_c", rating = 45 },
+  { platform = "atcoder", problem_key = "typical90_f", title = "Smallest Subsequence（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_f" },
 ]
 
 [[sections]]
@@ -197,6 +285,14 @@ items = [
   { platform = "codeforces", problem_key = "1559C", title = "Mocha and Hiking", url = "https://codeforces.com/problemset/problem/1559/C", rating = 1200 },
   { platform = "codeforces", problem_key = "1427A", title = "Avoiding Zero", url = "https://codeforces.com/problemset/problem/1427/A", rating = 900 },
   { platform = "codeforces", problem_key = "1368B", title = "Codeforces Subsequences", url = "https://codeforces.com/problemset/problem/1368/B", rating = 1500 },
+  { platform = "atcoder", problem_key = "abc297_c", title = "PC on the Table", url = "https://atcoder.jp/contests/abc297/tasks/abc297_c", rating = -172 },
+  { platform = "atcoder", problem_key = "arc080_b", title = "Grid Coloring", url = "https://atcoder.jp/contests/abc069/tasks/arc080_b", rating = 852 },
+  { platform = "atcoder", problem_key = "tessoku_book_ao", title = "Tile Coloring", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ao" },
+  { platform = "atcoder", problem_key = "tessoku_book_fd", title = "Regular Graph", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_fd" },
+  { platform = "atcoder", problem_key = "agc032_a", title = "Limited Insertion", url = "https://atcoder.jp/contests/agc032/tasks/agc032_a", rating = 738 },
+  { platform = "atcoder", problem_key = "arc079_b", title = "Decrease (Contestant ver.)", url = "https://atcoder.jp/contests/abc068/tasks/arc079_b", rating = 1545 },
+  { platform = "atcoder", problem_key = "abc251_d", title = "At Most 3 (Contestant ver.)", url = "https://atcoder.jp/contests/abc251/tasks/abc251_d", rating = 1463 },
+  { platform = "atcoder", problem_key = "abc363_d", title = "Palindromic Number", url = "https://atcoder.jp/contests/abc363/tasks/abc363_d", rating = 975 },
 ]
 
 [[sections]]
@@ -213,6 +309,10 @@ items = [
   { platform = "luogu", problem_key = "P2437", title = "蜜蜂路线", url = "https://www.luogu.com.cn/problem/P2437" },
   { platform = "codeforces", problem_key = "1181B", title = "Split a Number", url = "https://codeforces.com/problemset/problem/1181/B", rating = 1500 },
   { platform = "codeforces", problem_key = "106431B", title = "Bigint", url = "https://codeforces.com/gym/106431/problem/B" },
+  { platform = "atcoder", problem_key = "abc059_b", title = "Comparison", url = "https://atcoder.jp/contests/abc059/tasks/abc059_b", rating = 158 },
+  { platform = "atcoder", problem_key = "abc169_b", title = "Multiplication 2", url = "https://atcoder.jp/contests/abc169/tasks/abc169_b", rating = 349 },
+  { platform = "atcoder", problem_key = "abc233_e", title = "Σ[k=0..10^100]floor(X／10^k)", url = "https://atcoder.jp/contests/abc233/tasks/abc233_e", rating = 969 },
+  { platform = "atcoder", problem_key = "abc379_e", title = "Sum of All Substrings", url = "https://atcoder.jp/contests/abc379/tasks/abc379_e", rating = 1246 },
 ]
 
 [[sections]]
@@ -234,6 +334,19 @@ items = [
   { platform = "codeforces", problem_key = "276C", title = "Little Girl and Maximum Sum", url = "https://codeforces.com/problemset/problem/276/C", rating = 1500 },
   { platform = "codeforces", problem_key = "1398C", title = "Good Subarrays", url = "https://codeforces.com/problemset/problem/1398/C", rating = 1600 },
   { platform = "codeforces", problem_key = "1807D", title = "Odd Queries", url = "https://codeforces.com/problemset/problem/1807/D", rating = 900 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_r", title = "Convenience Store 1", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_r" },
+  { platform = "atcoder", problem_key = "tessoku_book_g", title = "Event Attendance", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_g" },
+  { platform = "atcoder", problem_key = "tessoku_book_h", title = "Two Dimensional Sum", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_h" },
+  { platform = "atcoder", problem_key = "tessoku_book_i", title = "Winter in ALGO Kingdom", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_i" },
+  { platform = "atcoder", problem_key = "typical90_ab", title = "Cluttered Paper（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ab" },
+  { platform = "atcoder", problem_key = "typical90_bl", title = "Uplift（★3）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bl" },
+  { platform = "atcoder", problem_key = "abc122_c", title = "GeT AC", url = "https://atcoder.jp/contests/abc122/tasks/abc122_c", rating = 700 },
+  { platform = "atcoder", problem_key = "abc183_d", title = "Water Heater", url = "https://atcoder.jp/contests/abc183/tasks/abc183_d", rating = 662 },
+  { platform = "atcoder", problem_key = "abc188_d", title = "Snuke Prime", url = "https://atcoder.jp/contests/abc188/tasks/abc188_d", rating = 933 },
+  { platform = "atcoder", problem_key = "abc233_d", title = "Count Interval", url = "https://atcoder.jp/contests/abc233/tasks/abc233_d", rating = 726 },
+  { platform = "atcoder", problem_key = "abc265_d", title = "Iroha and Haiku (New ABC Edition)", url = "https://atcoder.jp/contests/abc265/tasks/abc265_d", rating = 727 },
+  { platform = "atcoder", problem_key = "abc267_c", title = "Index × A(Continuous ver.)", url = "https://atcoder.jp/contests/abc267/tasks/abc267_c", rating = 524 },
+  { platform = "atcoder", problem_key = "abc331_d", title = "Tile Pattern", url = "https://atcoder.jp/contests/abc331/tasks/abc331_d", rating = 1361 },
 ]
 
 [[sections]]
@@ -253,6 +366,15 @@ items = [
   { platform = "codeforces", problem_key = "1182B", title = "Plus from Picture", url = "https://codeforces.com/problemset/problem/1182/B", rating = 1300 },
   { platform = "codeforces", problem_key = "1249B1", title = "Books Exchange (easy version)", url = "https://codeforces.com/problemset/problem/1249/B1", rating = 1000 },
   { platform = "codeforces", problem_key = "2060C", title = "Game of Mathletes", url = "https://codeforces.com/problemset/problem/2060/C", rating = 900 },
+  { platform = "atcoder", problem_key = "abc114_c", title = "755", url = "https://atcoder.jp/contests/abc114/tasks/abc114_c", rating = 1045 },
+  { platform = "atcoder", problem_key = "abc204_c", title = "Tour", url = "https://atcoder.jp/contests/abc204/tasks/abc204_c", rating = 629 },
+  { platform = "atcoder", problem_key = "abc213_d", title = "Takahashi Tour", url = "https://atcoder.jp/contests/abc213/tasks/abc213_d", rating = 710 },
+  { platform = "atcoder", problem_key = "abc378_d", title = "Count Simple Paths", url = "https://atcoder.jp/contests/abc378/tasks/abc378_d", rating = 587 },
+  { platform = "atcoder", problem_key = "abc054_c", title = "One-stroke Path", url = "https://atcoder.jp/contests/abc054/tasks/abc054_c", rating = 1244 },
+  { platform = "atcoder", problem_key = "abc284_e", title = "Count Simple Paths", url = "https://atcoder.jp/contests/abc284/tasks/abc284_e", rating = 1043 },
+  { platform = "atcoder", problem_key = "abc138_d", title = "Ki", url = "https://atcoder.jp/contests/abc138/tasks/abc138_d", rating = 920 },
+  { platform = "atcoder", problem_key = "typical90_bt", title = "Loop Railway Plan（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bt" },
+  { platform = "atcoder", problem_key = "abc165_c", title = "Many Requirements", url = "https://atcoder.jp/contests/abc165/tasks/abc165_c", rating = 1136 },
 ]
 
 [[sections]]
@@ -270,6 +392,18 @@ items = [
   { platform = "codeforces", problem_key = "242C", title = "King's Path", url = "https://codeforces.com/problemset/problem/242/C", rating = 1800 },
   { platform = "codeforces", problem_key = "1272E", title = "Nearest Opposite Parity", url = "https://codeforces.com/problemset/problem/1272/E", rating = 1900 },
   { platform = "codeforces", problem_key = "796D", title = "Police Stations", url = "https://codeforces.com/problemset/problem/796/D", rating = 2100 },
+  { platform = "atcoder", problem_key = "abc007_3", title = "幅優先探索", url = "https://atcoder.jp/contests/abc007/tasks/abc007_3", rating = 1024 },
+  { platform = "atcoder", problem_key = "abc088_d", title = "Grid Repainting", url = "https://atcoder.jp/contests/abc088/tasks/abc088_d", rating = 999 },
+  { platform = "atcoder", problem_key = "abc168_d", title = ".. (Double Dots)", url = "https://atcoder.jp/contests/abc168/tasks/abc168_d", rating = 804 },
+  { platform = "atcoder", problem_key = "abc317_e", title = "Avoid Eye Contact", url = "https://atcoder.jp/contests/abc317/tasks/abc317_e", rating = 1085 },
+  { platform = "atcoder", problem_key = "abc383_c", title = "Humidifier 3", url = "https://atcoder.jp/contests/abc383/tasks/abc383_c", rating = 750 },
+  { platform = "atcoder", problem_key = "abc235_d", title = "Multiply and Rotate", url = "https://atcoder.jp/contests/abc235/tasks/abc235_d", rating = 862 },
+  { platform = "atcoder", problem_key = "abc224_d", title = "8 Puzzle on Graph", url = "https://atcoder.jp/contests/abc224/tasks/abc224_d", rating = 1376 },
+  { platform = "atcoder", problem_key = "abc339_d", title = "Synchronized Players", url = "https://atcoder.jp/contests/abc339/tasks/abc339_d", rating = 1276 },
+  { platform = "atcoder", problem_key = "abc211_d", title = "Number of Shortest paths", url = "https://atcoder.jp/contests/abc211/tasks/abc211_d", rating = 755 },
+  { platform = "atcoder", problem_key = "abc176_d", title = "Wizard in Maze", url = "https://atcoder.jp/contests/abc176/tasks/abc176_d", rating = 1248 },
+  { platform = "atcoder", problem_key = "abc246_e", title = "Bishop 2", url = "https://atcoder.jp/contests/abc246/tasks/abc246_e", rating = 1476 },
+  { platform = "atcoder", problem_key = "typical90_bb", title = "Takahashi Number（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bb" },
 ]
 
 [[sections]]
@@ -285,6 +419,12 @@ items = [
   { platform = "codeforces", problem_key = "711C", title = "Coloring Trees", url = "https://codeforces.com/problemset/problem/711/C", rating = 1700 },
   { platform = "codeforces", problem_key = "467C", title = "George and Job", url = "https://codeforces.com/problemset/problem/467/C", rating = 1700 },
   { platform = "codeforces", problem_key = "118D", title = "Caesar's Legions", url = "https://codeforces.com/problemset/problem/118/D", rating = 1700 },
+  { platform = "atcoder", problem_key = "abc340_c", title = "Divide and Divide", url = "https://atcoder.jp/contests/abc340/tasks/abc340_c", rating = 528 },
+  { platform = "atcoder", problem_key = "abc275_d", title = "Yet Another Recursive Function", url = "https://atcoder.jp/contests/abc275/tasks/abc275_d", rating = 606 },
+  { platform = "atcoder", problem_key = "abc037_d", title = "経路", url = "https://atcoder.jp/contests/abc037/tasks/abc037_d", rating = 1377 },
+  { platform = "atcoder", problem_key = "abc184_d", title = "increment of coins", url = "https://atcoder.jp/contests/abc184/tasks/abc184_d", rating = 1276 },
+  { platform = "atcoder", problem_key = "dp_j", title = "Sushi", url = "https://atcoder.jp/contests/dp/tasks/dp_j" },
+  { platform = "atcoder", problem_key = "abc350_e", title = "Toward 0", url = "https://atcoder.jp/contests/abc350/tasks/abc350_e", rating = 1385 },
 ]
 
 [[sections]]
@@ -296,6 +436,12 @@ items = [
   { platform = "luogu", problem_key = "P1120", title = "[CERC 1995] 小木棍", url = "https://www.luogu.com.cn/problem/P1120", rating = 5 },
   { platform = "luogu", problem_key = "P1074", title = "[NOIP 2009 提高组] 靶形数独", url = "https://www.luogu.com.cn/problem/P1074", rating = 5 },
   { platform = "luogu", problem_key = "P1312", title = "[NOIP 2011 提高组] Mayan 游戏", url = "https://www.luogu.com.cn/problem/P1312", rating = 5 },
+  { platform = "atcoder", problem_key = "abc196_d", title = "Hanjo", url = "https://atcoder.jp/contests/abc196/tasks/abc196_d", rating = 1277 },
+  { platform = "atcoder", problem_key = "abc236_d", title = "Dance", url = "https://atcoder.jp/contests/abc236/tasks/abc236_d", rating = 1190 },
+  { platform = "atcoder", problem_key = "abc198_d", title = "Send More Money", url = "https://atcoder.jp/contests/abc198/tasks/abc198_d", rating = 1224 },
+  { platform = "atcoder", problem_key = "abc345_d", title = "Tiling", url = "https://atcoder.jp/contests/abc345/tasks/abc345_d", rating = 1419 },
+  { platform = "atcoder", problem_key = "abc322_d", title = "Polyomino", url = "https://atcoder.jp/contests/abc322/tasks/abc322_d", rating = 1310 },
+  { platform = "atcoder", problem_key = "abc378_d", title = "Count Simple Paths", url = "https://atcoder.jp/contests/abc378/tasks/abc378_d", rating = 587 },
 ]
 
 [[sections]]
@@ -310,6 +456,12 @@ items = [
   { platform = "codeforces", problem_key = "525E", title = "Anya and Cubes", url = "https://codeforces.com/problemset/problem/525/E", rating = 2100 },
   { platform = "codeforces", problem_key = "1006F", title = "Xor-Paths", url = "https://codeforces.com/problemset/problem/1006/F", rating = 2100 },
   { platform = "codeforces", problem_key = "912E", title = "Prime Gift", url = "https://codeforces.com/problemset/problem/912/E", rating = 2400 },
+  { platform = "atcoder", problem_key = "tessoku_book_n", title = "Four Boxes", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_n" },
+  { platform = "atcoder", problem_key = "tessoku_book_cm", title = "Another Subset Sum", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_cm" },
+  { platform = "atcoder", problem_key = "typical90_ay", title = "Typical Shop（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ay" },
+  { platform = "atcoder", problem_key = "abc184_f", title = "Programming Contest", url = "https://atcoder.jp/contests/abc184/tasks/abc184_f", rating = 1423 },
+  { platform = "atcoder", problem_key = "abc271_f", title = "XOR on Grid Path", url = "https://atcoder.jp/contests/abc271/tasks/abc271_f", rating = 1669 },
+  { platform = "atcoder", problem_key = "abc326_f", title = "Robot Rotation", url = "https://atcoder.jp/contests/abc326/tasks/abc326_f", rating = 1870 },
 ]
 
 [[sections]]
@@ -318,6 +470,8 @@ name = { zh = "A*", en = "A* Search" }
 items = [
   { platform = "luogu", problem_key = "P1379", title = "八数码难题", url = "https://www.luogu.com.cn/problem/P1379", rating = 4 },
   { platform = "luogu", problem_key = "P5507", title = "机关", url = "https://www.luogu.com.cn/problem/P5507" },
+  # For A*, use the sum of the individual tiles' shortest distances to their targets.
+  { platform = "atcoder", problem_key = "abc224_d", title = "8 Puzzle on Graph", url = "https://atcoder.jp/contests/abc224/tasks/abc224_d", rating = 1376 },
 ]
 
 [[sections]]
@@ -329,6 +483,8 @@ items = [
   { platform = "luogu", problem_key = "UVA1343", title = "旋转游戏 The Rotation Game", url = "https://www.luogu.com.cn/problem/UVA1343" },
   { platform = "luogu", problem_key = "P2534", title = "[AHOI2012] 铁盘整理", url = "https://www.luogu.com.cn/problem/P2534", rating = 5 },
   { platform = "luogu", problem_key = "UVA10181", title = "15-Puzzle Problem", url = "https://www.luogu.com.cn/problem/UVA10181" },
+  # Use iterative deepening with a lower bound from the individual tiles' distances.
+  { platform = "atcoder", problem_key = "abc224_d", title = "8 Puzzle on Graph", url = "https://atcoder.jp/contests/abc224/tasks/abc224_d", rating = 1376 },
 ]
 
 [[sections]]
@@ -338,6 +494,8 @@ items = [
   { platform = "luogu", problem_key = "P1784", title = "数独", url = "https://www.luogu.com.cn/problem/P1784", rating = 3 },
   { platform = "luogu", problem_key = "P4929", title = "【模板】舞蹈链（DLX）", url = "https://www.luogu.com.cn/problem/P4929", rating = 7 },
   { platform = "luogu", problem_key = "P4205", title = "[NOI2005] 智慧珠游戏", url = "https://www.luogu.com.cn/problem/P4205", rating = 7 },
+  { platform = "atcoder", problem_key = "abc322_d", title = "Polyomino", url = "https://atcoder.jp/contests/abc322/tasks/abc322_d", rating = 1310 },
+  { platform = "atcoder", problem_key = "abc345_d", title = "Tiling", url = "https://atcoder.jp/contests/abc345/tasks/abc345_d", rating = 1419 },
 ]
 
 [[sections]]
@@ -357,6 +515,17 @@ items = [
   { platform = "codeforces", problem_key = "1513C", title = "Add One", url = "https://codeforces.com/problemset/problem/1513/C", rating = 1600 },
   { platform = "codeforces", problem_key = "1155D", title = "Beautiful Array", url = "https://codeforces.com/problemset/problem/1155/D", rating = 1900 },
   { platform = "codeforces", problem_key = "1526C1", title = "Potions (Easy Version)", url = "https://codeforces.com/problemset/problem/1526/C1", rating = 1500 },
+  { platform = "atcoder", problem_key = "dp_a", title = "Frog 1", url = "https://atcoder.jp/contests/dp/tasks/dp_a" },
+  { platform = "atcoder", problem_key = "dp_b", title = "Frog 2", url = "https://atcoder.jp/contests/dp/tasks/dp_b" },
+  { platform = "atcoder", problem_key = "dp_c", title = "Vacation", url = "https://atcoder.jp/contests/dp/tasks/dp_c" },
+  { platform = "atcoder", problem_key = "dp_h", title = "Grid 1", url = "https://atcoder.jp/contests/dp/tasks/dp_h" },
+  { platform = "atcoder", problem_key = "dp_f", title = "LCS", url = "https://atcoder.jp/contests/dp/tasks/dp_f" },
+  { platform = "atcoder", problem_key = "tessoku_book_q", title = "Dungeon 2", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_q" },
+  { platform = "atcoder", problem_key = "abc129_c", title = "Typical Stairs", url = "https://atcoder.jp/contests/abc129/tasks/abc129_c", rating = 796 },
+  { platform = "atcoder", problem_key = "abc185_e", title = "Sequence Matching", url = "https://atcoder.jp/contests/abc185/tasks/abc185_e", rating = 1468 },
+  { platform = "atcoder", problem_key = "abc267_d", title = "Index × A(Not Continuous ver.)", url = "https://atcoder.jp/contests/abc267/tasks/abc267_d", rating = 864 },
+  { platform = "atcoder", problem_key = "abc291_d", title = "Flip Cards", url = "https://atcoder.jp/contests/abc291/tasks/abc291_d", rating = 720 },
+  { platform = "atcoder", problem_key = "abc232_d", title = "Weak Takahashi", url = "https://atcoder.jp/contests/abc232/tasks/abc232_d", rating = 539 },
 ]
 
 [[sections]]
@@ -377,6 +546,17 @@ items = [
   { platform = "codeforces", problem_key = "837D", title = "Round Subset", url = "https://codeforces.com/problemset/problem/837/D", rating = 2100 },
   { platform = "codeforces", problem_key = "864E", title = "Fire", url = "https://codeforces.com/problemset/problem/864/E", rating = 2000 },
   { platform = "codeforces", problem_key = "1132E", title = "Knapsack", url = "https://codeforces.com/problemset/problem/1132/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "tessoku_book_r", title = "Subset Sum", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_r" },
+  { platform = "atcoder", problem_key = "dp_d", title = "Knapsack 1", url = "https://atcoder.jp/contests/dp/tasks/dp_d" },
+  { platform = "atcoder", problem_key = "dp_e", title = "Knapsack 2", url = "https://atcoder.jp/contests/dp/tasks/dp_e" },
+  { platform = "atcoder", problem_key = "abc286_d", title = "Money in Hand", url = "https://atcoder.jp/contests/abc286/tasks/abc286_d", rating = 607 },
+  { platform = "atcoder", problem_key = "abc271_d", title = "Flip and Adjust", url = "https://atcoder.jp/contests/abc271/tasks/abc271_d", rating = 886 },
+  { platform = "atcoder", problem_key = "abc219_d", title = "Strange Lunchbox", url = "https://atcoder.jp/contests/abc219/tasks/abc219_d", rating = 1085 },
+  { platform = "atcoder", problem_key = "abc015_4", title = "高橋くんの苦悩", url = "https://atcoder.jp/contests/abc015/tasks/abc015_4", rating = 1388 },
+  { platform = "atcoder", problem_key = "abc153_e", title = "Crested Ibis vs Monster", url = "https://atcoder.jp/contests/abc153/tasks/abc153_e", rating = 1015 },
+  { platform = "atcoder", problem_key = "abc204_d", title = "Cooking", url = "https://atcoder.jp/contests/abc204/tasks/abc204_d", rating = 832 },
+  { platform = "atcoder", problem_key = "typical90_bd", title = "Lucky Bag（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bd" },
+  { platform = "atcoder", problem_key = "abc322_e", title = "Product Development", url = "https://atcoder.jp/contests/abc322/tasks/abc322_e", rating = 1193 },
 ]
 
 [[sections]]
@@ -396,6 +576,12 @@ items = [
   { platform = "codeforces", problem_key = "1132F", title = "Clear the String", url = "https://codeforces.com/problemset/problem/1132/F", rating = 2000 },
   { platform = "codeforces", problem_key = "1312E", title = "Array Shrinking", url = "https://codeforces.com/problemset/problem/1312/E", rating = 2100 },
   { platform = "codeforces", problem_key = "149D", title = "Coloring Brackets", url = "https://codeforces.com/problemset/problem/149/D", rating = 1900 },
+  { platform = "atcoder", problem_key = "tessoku_book_u", title = "Block Game", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_u" },
+  { platform = "atcoder", problem_key = "dp_l", title = "Deque", url = "https://atcoder.jp/contests/dp/tasks/dp_l" },
+  { platform = "atcoder", problem_key = "dp_n", title = "Slimes", url = "https://atcoder.jp/contests/dp/tasks/dp_n" },
+  { platform = "atcoder", problem_key = "tdpc_iwi", title = "イウィ", url = "https://atcoder.jp/contests/tdpc/tasks/tdpc_iwi" },
+  { platform = "atcoder", problem_key = "abc217_f", title = "Make Pair", url = "https://atcoder.jp/contests/abc217/tasks/abc217_f", rating = 1954 },
+  { platform = "atcoder", problem_key = "abc400_f", title = "Happy Birthday! 3", url = "https://atcoder.jp/contests/abc400/tasks/abc400_f", rating = 2263 },
 ]
 
 [[sections]]
@@ -416,6 +602,13 @@ items = [
   { platform = "codeforces", problem_key = "1187E", title = "Tree Painting", url = "https://codeforces.com/problemset/problem/1187/E", rating = 2100 },
   { platform = "codeforces", problem_key = "743D", title = "Chloe and pleasant prizes", url = "https://codeforces.com/problemset/problem/743/D", rating = 1800 },
   { platform = "codeforces", problem_key = "161D", title = "Distance in Tree", url = "https://codeforces.com/problemset/problem/161/D", rating = 1800 },
+  { platform = "atcoder", problem_key = "abc036_d", title = "塗り絵", url = "https://atcoder.jp/contests/abc036/tasks/abc036_d", rating = 1602 },
+  { platform = "atcoder", problem_key = "dp_p", title = "Independent Set", url = "https://atcoder.jp/contests/dp/tasks/dp_p" },
+  { platform = "atcoder", problem_key = "dp_v", title = "Subtree", url = "https://atcoder.jp/contests/dp/tasks/dp_v" },
+  { platform = "atcoder", problem_key = "abc220_f", title = "Distance Sums 2", url = "https://atcoder.jp/contests/abc220/tasks/abc220_f", rating = 1304 },
+  { platform = "atcoder", problem_key = "abc259_f", title = "Select Edges", url = "https://atcoder.jp/contests/abc259/tasks/abc259_f", rating = 1961 },
+  { platform = "atcoder", problem_key = "abc248_f", title = "Keep Connect", url = "https://atcoder.jp/contests/abc248/tasks/abc248_f", rating = 1828 },
+  { platform = "atcoder", problem_key = "abc287_f", title = "Components", url = "https://atcoder.jp/contests/abc287/tasks/abc287_f", rating = 2034 },
 ]
 
 [[sections]]
@@ -438,6 +631,17 @@ items = [
   { platform = "codeforces", problem_key = "11D", title = "A Simple Task", url = "https://codeforces.com/problemset/problem/11/D", rating = 2200 },
   { platform = "codeforces", problem_key = "165E", title = "Compatible Numbers", url = "https://codeforces.com/problemset/problem/165/E", rating = 2200 },
   { platform = "codeforces", problem_key = "1215E", title = "Marbles", url = "https://codeforces.com/problemset/problem/1215/E", rating = 2200 },
+  { platform = "atcoder", problem_key = "tessoku_book_w", title = "All Free", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_w" },
+  { platform = "atcoder", problem_key = "dp_o", title = "Matching", url = "https://atcoder.jp/contests/dp/tasks/dp_o" },
+  { platform = "atcoder", problem_key = "dp_u", title = "Grouping", url = "https://atcoder.jp/contests/dp/tasks/dp_u" },
+  { platform = "atcoder", problem_key = "abc318_d", title = "General Weighted Max Matching", url = "https://atcoder.jp/contests/abc318/tasks/abc318_d", rating = 1017 },
+  { platform = "atcoder", problem_key = "abc180_e", title = "Traveling Salesman among Aerial Cities", url = "https://atcoder.jp/contests/abc180/tasks/abc180_e", rating = 1256 },
+  { platform = "atcoder", problem_key = "abc041_d", title = "徒競走", url = "https://atcoder.jp/contests/abc041/tasks/abc041_d", rating = 1670 },
+  { platform = "atcoder", problem_key = "abc199_e", title = "Permutation", url = "https://atcoder.jp/contests/abc199/tasks/abc199_e", rating = 1814 },
+  { platform = "atcoder", problem_key = "abc215_e", title = "Chain Contestant", url = "https://atcoder.jp/contests/abc215/tasks/abc215_e", rating = 1413 },
+  { platform = "atcoder", problem_key = "abc301_e", title = "Pac-Takahashi", url = "https://atcoder.jp/contests/abc301/tasks/abc301_e", rating = 1673 },
+  { platform = "atcoder", problem_key = "abc332_e", title = "Lucky bag", url = "https://atcoder.jp/contests/abc332/tasks/abc332_e", rating = 1883 },
+  { platform = "atcoder", problem_key = "typical90_as", title = "Simple Grouping（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_as" },
 ]
 
 [[sections]]
@@ -451,6 +655,14 @@ items = [
   { platform = "codeforces", problem_key = "1516D", title = "Cut", url = "https://codeforces.com/problemset/problem/1516/D", rating = 2100 },
   { platform = "codeforces", problem_key = "1142B", title = "Lynyrd Skynyrd", url = "https://codeforces.com/problemset/problem/1142/B", rating = 2000 },
   { platform = "codeforces", problem_key = "1175E", title = "Minimal Segment Cover", url = "https://codeforces.com/problemset/problem/1175/E", rating = 2200 },
+  { platform = "atcoder", problem_key = "tessoku_book_be", title = "Doubling", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_be" },
+  { platform = "atcoder", problem_key = "tessoku_book_ed", title = "Calculator", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ed" },
+  { platform = "atcoder", problem_key = "typical90_bf", title = "Original Calculator（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bf" },
+  { platform = "atcoder", problem_key = "abc241_e", title = "Putting Candies", url = "https://atcoder.jp/contests/abc241/tasks/abc241_e", rating = 1248 },
+  { platform = "atcoder", problem_key = "abc258_e", title = "Packing Potatoes", url = "https://atcoder.jp/contests/abc258/tasks/abc258_e", rating = 1545 },
+  { platform = "atcoder", problem_key = "abc377_e", title = "Permute K times 2", url = "https://atcoder.jp/contests/abc377/tasks/abc377_e", rating = 1685 },
+  { platform = "atcoder", problem_key = "typical90_e", title = "Restricted Digits（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_e" },
+  { platform = "atcoder", problem_key = "abc167_d", title = "Teleporter", url = "https://atcoder.jp/contests/abc167/tasks/abc167_d", rating = 754 },
 ]
 
 [[sections]]
@@ -464,6 +676,12 @@ items = [
   { platform = "codeforces", problem_key = "777E", title = "Hanoi Factory", url = "https://codeforces.com/problemset/problem/777/E", rating = 2000 },
   { platform = "codeforces", problem_key = "833B", title = "The Bakery", url = "https://codeforces.com/problemset/problem/833/B", rating = 2200 },
   { platform = "codeforces", problem_key = "1304F2", title = "Animal Observation (hard version)", url = "https://codeforces.com/problemset/problem/1304/F2", rating = 2400 },
+  { platform = "atcoder", problem_key = "abc339_e", title = "Smooth Subsequence", url = "https://atcoder.jp/contests/abc339/tasks/abc339_e", rating = 1109 },
+  { platform = "atcoder", problem_key = "dp_q", title = "Flowers", url = "https://atcoder.jp/contests/dp/tasks/dp_q" },
+  { platform = "atcoder", problem_key = "abc179_d", title = "Leaping Tak", url = "https://atcoder.jp/contests/abc179/tasks/abc179_d", rating = 1251 },
+  { platform = "atcoder", problem_key = "abc353_g", title = "Merchant Takahashi", url = "https://atcoder.jp/contests/abc353/tasks/abc353_g", rating = 1765 },
+  { platform = "atcoder", problem_key = "dp_w", title = "Intervals", url = "https://atcoder.jp/contests/dp/tasks/dp_w" },
+  { platform = "atcoder", problem_key = "abc373_f", title = "Knapsack with Diminishing Values", url = "https://atcoder.jp/contests/abc373/tasks/abc373_f", rating = 2018 },
 ]
 
 [[sections]]
@@ -481,6 +699,9 @@ items = [
   { platform = "codeforces", problem_key = "1077F2", title = "Pictures with Kittens (hard version)", url = "https://codeforces.com/problemset/problem/1077/F2", rating = 2100 },
   { platform = "codeforces", problem_key = "372C", title = "Watching Fireworks is Fun", url = "https://codeforces.com/problemset/problem/372/C", rating = 2100 },
   { platform = "codeforces", problem_key = "939F", title = "Cutlet", url = "https://codeforces.com/problemset/problem/939/F", rating = 2400 },
+  { platform = "atcoder", problem_key = "typical90_ak", title = "Don't Leave the Spice（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ak" },
+  { platform = "atcoder", problem_key = "tessoku_book_ee", title = "Jumping", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ee" },
+  { platform = "atcoder", problem_key = "abc334_f", title = "Christmas Present 2", url = "https://atcoder.jp/contests/abc334/tasks/abc334_f", rating = 1813 },
 ]
 
 [[sections]]
@@ -497,6 +718,9 @@ items = [
   { platform = "codeforces", problem_key = "1083E", title = "The Fair Nut and Rectangles", url = "https://codeforces.com/problemset/problem/1083/E", rating = 2400 },
   { platform = "codeforces", problem_key = "660F", title = "Bear and Bowling 4", url = "https://codeforces.com/problemset/problem/660/F", rating = 2500 },
   { platform = "codeforces", problem_key = "631E", title = "Product Sum", url = "https://codeforces.com/problemset/problem/631/E", rating = 2600 },
+  { platform = "atcoder", problem_key = "dp_z", title = "Frog 3", url = "https://atcoder.jp/contests/dp/tasks/dp_z" },
+  { platform = "atcoder", problem_key = "abc289_g", title = "Shopping in AtCoder store", url = "https://atcoder.jp/contests/abc289/tasks/abc289_g", rating = 2109 },
+  { platform = "atcoder", problem_key = "abc228_h", title = "Histogram", url = "https://atcoder.jp/contests/abc228/tasks/abc228_h", rating = 2729 },
 ]
 
 [[sections]]
@@ -512,6 +736,8 @@ items = [
   { platform = "codeforces", problem_key = "868F", title = "Yet Another Minimization Problem", url = "https://codeforces.com/problemset/problem/868/F", rating = 2500 },
   { platform = "codeforces", problem_key = "1527E", title = "Partition Game", url = "https://codeforces.com/problemset/problem/1527/E", rating = 2500 },
   { platform = "codeforces", problem_key = "1101F", title = "Trucks and Cities", url = "https://codeforces.com/problemset/problem/1101/F", rating = 2400 },
+  { platform = "atcoder", problem_key = "dp_n", title = "Slimes", url = "https://atcoder.jp/contests/dp/tasks/dp_n" },
+  { platform = "atcoder", problem_key = "awc0134_d", title = "Shopping Plan", url = "https://atcoder.jp/contests/awc0134/tasks/awc0134_d" },
 ]
 
 [[sections]]
@@ -530,6 +756,16 @@ items = [
   { platform = "codeforces", problem_key = "1073E", title = "Segment Sum", url = "https://codeforces.com/problemset/problem/1073/E", rating = 2300 },
   { platform = "codeforces", problem_key = "1245F", title = "Daniel and Spring Cleaning", url = "https://codeforces.com/problemset/problem/1245/F", rating = 2300 },
   { platform = "codeforces", problem_key = "55D", title = "Beautiful numbers", url = "https://codeforces.com/problemset/problem/55/D", rating = 2500 },
+  { platform = "atcoder", problem_key = "abc387_c", title = "Snake Numbers", url = "https://atcoder.jp/contests/abc387/tasks/abc387_c", rating = 1249 },
+  { platform = "atcoder", problem_key = "abc154_e", title = "Almost Everywhere Zero", url = "https://atcoder.jp/contests/abc154/tasks/abc154_e", rating = 1298 },
+  { platform = "atcoder", problem_key = "abc029_d", title = "1", url = "https://atcoder.jp/contests/abc029/tasks/abc029_d", rating = 1393 },
+  { platform = "atcoder", problem_key = "dp_s", title = "Digit Sum", url = "https://atcoder.jp/contests/dp/tasks/dp_s" },
+  { platform = "atcoder", problem_key = "tdpc_number", title = "数", url = "https://atcoder.jp/contests/tdpc/tasks/tdpc_number" },
+  { platform = "atcoder", problem_key = "abc336_e", title = "Digit Sum Divisible", url = "https://atcoder.jp/contests/abc336/tasks/abc336_e", rating = 1538 },
+  { platform = "atcoder", problem_key = "abc007_4", title = "禁止された数字", url = "https://atcoder.jp/contests/abc007/tasks/abc007_4", rating = 1718 },
+  { platform = "atcoder", problem_key = "abc208_e", title = "Digit Products", url = "https://atcoder.jp/contests/abc208/tasks/abc208_e", rating = 2024 },
+  { platform = "atcoder", problem_key = "abc235_f", title = "Variety of Digits", url = "https://atcoder.jp/contests/abc235/tasks/abc235_f", rating = 2129 },
+  { platform = "atcoder", problem_key = "abc129_e", title = "Sum Equals Xor", url = "https://atcoder.jp/contests/abc129/tasks/abc129_e", rating = 1547 },
 ]
 
 [[sections]]
@@ -542,6 +778,10 @@ items = [
   { platform = "luogu", problem_key = "P5347", title = "【XR-1】俄罗斯方块", url = "https://www.luogu.com.cn/problem/P5347" },
   { platform = "codeforces", problem_key = "100124G", title = "Domino Covering", url = "https://codeforces.com/gym/100124/problem/G" },
   { platform = "codeforces", problem_key = "903F", title = "Clear The Matrix", url = "https://codeforces.com/problemset/problem/903/F", rating = 2200 },
+  { platform = "atcoder", problem_key = "tdpc_grid", title = "マス目", url = "https://atcoder.jp/contests/tdpc/tasks/tdpc_grid" },
+  { platform = "atcoder", problem_key = "abc204_f", title = "Hanjo 2", url = "https://atcoder.jp/contests/abc204/tasks/abc204_f", rating = 2044 },
+  { platform = "atcoder", problem_key = "abc379_g", title = "Count Grid 3-coloring", url = "https://atcoder.jp/contests/abc379/tasks/abc379_g", rating = 2304 },
+  { platform = "atcoder", problem_key = "typical90_w", title = "Avoid War（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_w" },
 ]
 
 [[sections]]
@@ -557,6 +797,12 @@ items = [
   { platform = "codeforces", problem_key = "514C", title = "Watto and Mechanism", url = "https://codeforces.com/problemset/problem/514/C", rating = 2000 },
   { platform = "codeforces", problem_key = "1968G1", title = "Division + LCP (easy version)", url = "https://codeforces.com/problemset/problem/1968/G1", rating = 1900 },
   { platform = "codeforces", problem_key = "1326D2", title = "Prefix-Suffix Palindrome (Hard version)", url = "https://codeforces.com/problemset/problem/1326/D2", rating = 1800 },
+  { platform = "atcoder", problem_key = "tessoku_book_bd", title = "String Hash", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bd" },
+  { platform = "atcoder", problem_key = "tessoku_book_ec", title = "Palindrome Queries", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ec" },
+  { platform = "atcoder", problem_key = "abc141_e", title = "Who Says a Pun?", url = "https://atcoder.jp/contests/abc141/tasks/abc141_e", rating = 1459 },
+  { platform = "atcoder", problem_key = "abc284_f", title = "ABCBAC", url = "https://atcoder.jp/contests/abc284/tasks/abc284_f", rating = 1575 },
+  { platform = "atcoder", problem_key = "typical90_au", title = "Monochromatic Diagonal（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_au" },
+  { platform = "atcoder", problem_key = "abc150_f", title = "Xor Shift", url = "https://atcoder.jp/contests/abc150/tasks/abc150_f", rating = 2281 },
 ]
 
 [[sections]]
@@ -575,6 +821,11 @@ items = [
   { platform = "codeforces", problem_key = "432D", title = "Prefixes and Suffixes", url = "https://codeforces.com/problemset/problem/432/D", rating = 2000 },
   { platform = "codeforces", problem_key = "1200E", title = "Compress Words", url = "https://codeforces.com/problemset/problem/1200/E", rating = 2000 },
   { platform = "codeforces", problem_key = "7D", title = "Palindrome Degree", url = "https://codeforces.com/problemset/problem/7/D", rating = 2200 },
+  { platform = "atcoder", problem_key = "abc284_f", title = "ABCBAC", url = "https://atcoder.jp/contests/abc284/tasks/abc284_f", rating = 1575 },
+  { platform = "atcoder", problem_key = "abc398_f", title = "ABCBA", url = "https://atcoder.jp/contests/abc398/tasks/abc398_f", rating = 1033 },
+  { platform = "atcoder", problem_key = "abc257_g", title = "Prefix Concatenation", url = "https://atcoder.jp/contests/abc257/tasks/abc257_g", rating = 2078 },
+  { platform = "atcoder", problem_key = "abc150_f", title = "Xor Shift", url = "https://atcoder.jp/contests/abc150/tasks/abc150_f", rating = 2281 },
+  { platform = "atcoder", problem_key = "typical90_au", title = "Monochromatic Diagonal（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_au" },
 ]
 
 [[sections]]
@@ -587,6 +838,8 @@ items = [
   { platform = "luogu", problem_key = "P1659", title = "[国家集训队]拉拉队排练", url = "https://www.luogu.com.cn/problem/P1659" },
   { platform = "codeforces", problem_key = "1326D2", title = "Prefix-Suffix Palindrome (Hard version)", url = "https://codeforces.com/problemset/problem/1326/D2", rating = 1800 },
   { platform = "codeforces", problem_key = "17E", title = "Palisection", url = "https://codeforces.com/problemset/problem/17/E", rating = 2900 },
+  { platform = "atcoder", problem_key = "abc320_b", title = "Longest Palindrome", url = "https://atcoder.jp/contests/abc320/tasks/abc320_b", rating = -225 },
+  { platform = "atcoder", problem_key = "abc398_f", title = "ABCBA", url = "https://atcoder.jp/contests/abc398/tasks/abc398_f", rating = 1033 },
 ]
 
 [[sections]]
@@ -605,6 +858,10 @@ items = [
   { platform = "codeforces", problem_key = "817E", title = "Choosing The Commander", url = "https://codeforces.com/problemset/problem/817/E", rating = 2000 },
   { platform = "codeforces", problem_key = "665E", title = "Beautiful Subarrays", url = "https://codeforces.com/problemset/problem/665/E", rating = 2100 },
   { platform = "codeforces", problem_key = "633C", title = "Spy Syndrome 2", url = "https://codeforces.com/problemset/problem/633/C", rating = 1900 },
+  { platform = "atcoder", problem_key = "abc287_e", title = "Karuta", url = "https://atcoder.jp/contests/abc287/tasks/abc287_e", rating = 1093 },
+  { platform = "atcoder", problem_key = "abc353_e", title = "Yet Another Sigma Problem", url = "https://atcoder.jp/contests/abc353/tasks/abc353_e", rating = 1217 },
+  { platform = "atcoder", problem_key = "abc403_e", title = "Forbidden Prefix", url = "https://atcoder.jp/contests/abc403/tasks/abc403_e", rating = 1447 },
+  { platform = "atcoder", problem_key = "abc377_g", title = "Edit to Match", url = "https://atcoder.jp/contests/abc377/tasks/abc377_g", rating = 1782 },
 ]
 
 [[sections]]
@@ -620,6 +877,10 @@ items = [
   { platform = "codeforces", problem_key = "963D", title = "Frequency of String", url = "https://codeforces.com/problemset/problem/963/D", rating = 2500 },
   { platform = "codeforces", problem_key = "1437G", title = "Death DBMS", url = "https://codeforces.com/problemset/problem/1437/G", rating = 2600 },
   { platform = "codeforces", problem_key = "86C", title = "Genetic engineering", url = "https://codeforces.com/problemset/problem/86/C", rating = 2500 },
+  { platform = "atcoder", problem_key = "awc0183_c", title = "Detection of Similar Tags", url = "https://atcoder.jp/contests/awc0183/tasks/awc0183_c" },
+  { platform = "atcoder", problem_key = "abc305_g", title = "Banned Substrings", url = "https://atcoder.jp/contests/abc305/tasks/abc305_g", rating = 1989 },
+  { platform = "atcoder", problem_key = "abc362_g", title = "Count Substring Query", url = "https://atcoder.jp/contests/abc362/tasks/abc362_g", rating = 1625 },
+  { platform = "atcoder", problem_key = "arc141_f", title = "Well-defined Abbreviation", url = "https://atcoder.jp/contests/arc141/tasks/arc141_f", rating = 4134 },
 ]
 
 [[sections]]
@@ -632,6 +893,8 @@ items = [
   { platform = "luogu", problem_key = "P4762", title = "[CERC2014]Virus synthesis", url = "https://www.luogu.com.cn/problem/P4762" },
   { platform = "codeforces", problem_key = "932G", title = "Palindrome Partition", url = "https://codeforces.com/problemset/problem/932/G", rating = 2900 },
   { platform = "codeforces", problem_key = "17E", title = "Palisection", url = "https://codeforces.com/problemset/problem/17/E", rating = 2900 },
+  # The state after the final append is the longest palindromic suffix in the eertree.
+  { platform = "atcoder", problem_key = "abc398_f", title = "ABCBA", url = "https://atcoder.jp/contests/abc398/tasks/abc398_f", rating = 1033 },
 ]
 
 [[sections]]
@@ -648,6 +911,12 @@ items = [
   { platform = "codeforces", problem_key = "873F", title = "Forbidden Indices", url = "https://codeforces.com/problemset/problem/873/F", rating = 2400 },
   { platform = "codeforces", problem_key = "204E", title = "Little Elephant and Strings", url = "https://codeforces.com/problemset/problem/204/E", rating = 2800 },
   { platform = "codeforces", problem_key = "235C", title = "Cyclical Quest", url = "https://codeforces.com/problemset/problem/235/C", rating = 2700 },
+  { platform = "atcoder", problem_key = "practice2_i", title = "Number of Substrings", url = "https://atcoder.jp/contests/practice2/tasks/practice2_i" },
+  { platform = "atcoder", problem_key = "abc362_g", title = "Count Substring Query", url = "https://atcoder.jp/contests/abc362/tasks/abc362_g", rating = 1625 },
+  { platform = "atcoder", problem_key = "abc141_e", title = "Who Says a Pun?", url = "https://atcoder.jp/contests/abc141/tasks/abc141_e", rating = 1459 },
+  { platform = "atcoder", problem_key = "abc213_f", title = "Common Prefixes", url = "https://atcoder.jp/contests/abc213/tasks/abc213_f", rating = 2215 },
+  { platform = "atcoder", problem_key = "abc272_f", title = "Two Strings", url = "https://atcoder.jp/contests/abc272/tasks/abc272_f", rating = 2238 },
+  { platform = "atcoder", problem_key = "abc280_h", title = "Substring Sort", url = "https://atcoder.jp/contests/abc280/tasks/abc280_h", rating = 3307 },
 ]
 
 [[sections]]
@@ -665,6 +934,9 @@ items = [
   { platform = "codeforces", problem_key = "873F", title = "Forbidden Indices", url = "https://codeforces.com/problemset/problem/873/F", rating = 2400 },
   { platform = "codeforces", problem_key = "235C", title = "Cyclical Quest", url = "https://codeforces.com/problemset/problem/235/C", rating = 2700 },
   { platform = "codeforces", problem_key = "128B", title = "String", url = "https://codeforces.com/problemset/problem/128/B", rating = 2100 },
+  { platform = "atcoder", problem_key = "practice2_i", title = "Number of Substrings", url = "https://atcoder.jp/contests/practice2/tasks/practice2_i" },
+  { platform = "atcoder", problem_key = "abc362_g", title = "Count Substring Query", url = "https://atcoder.jp/contests/abc362/tasks/abc362_g", rating = 1625 },
+  { platform = "atcoder", problem_key = "abc213_f", title = "Common Prefixes", url = "https://atcoder.jp/contests/abc213/tasks/abc213_f", rating = 2215 },
 ]
 
 [[sections]]
@@ -683,6 +955,15 @@ items = [
   { platform = "codeforces", problem_key = "1742G", title = "Orray", url = "https://codeforces.com/problemset/problem/1742/G", rating = 1500 },
   { platform = "codeforces", problem_key = "276D", title = "Little Girl and Maximum XOR", url = "https://codeforces.com/problemset/problem/276/D", rating = 1700 },
   { platform = "codeforces", problem_key = "1325D", title = "Ehab the Xorcist", url = "https://codeforces.com/problemset/problem/1325/D", rating = 1700 },
+  { platform = "atcoder", problem_key = "tessoku_book_d", title = "Binary Representation 1", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_d" },
+  { platform = "atcoder", problem_key = "tessoku_book_cc", title = "Binary Representation 2", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_cc" },
+  { platform = "atcoder", problem_key = "abc014_2", title = "価格の合計", url = "https://atcoder.jp/contests/abc014/tasks/abc014_2", rating = 604 },
+  { platform = "atcoder", problem_key = "abc197_c", title = "ORXOR", url = "https://atcoder.jp/contests/abc197/tasks/abc197_c", rating = 809 },
+  { platform = "atcoder", problem_key = "abc128_c", title = "Switches", url = "https://atcoder.jp/contests/abc128/tasks/abc128_c", rating = 805 },
+  { platform = "atcoder", problem_key = "abc301_d", title = "Bitmask", url = "https://atcoder.jp/contests/abc301/tasks/abc301_d", rating = 885 },
+  { platform = "atcoder", problem_key = "abc356_d", title = "Masked Popcount", url = "https://atcoder.jp/contests/abc356/tasks/abc356_d", rating = 886 },
+  { platform = "atcoder", problem_key = "abc365_e", title = "Xor Sigma Problem", url = "https://atcoder.jp/contests/abc365/tasks/abc365_e", rating = 1102 },
+  { platform = "atcoder", problem_key = "typical90_cb", title = "Let's Share Bit（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_cb" },
 ]
 
 [[sections]]
@@ -702,6 +983,17 @@ items = [
   { platform = "codeforces", problem_key = "546D", title = "Soldier and Number Game", url = "https://codeforces.com/problemset/problem/546/D", rating = 1700 },
   { platform = "codeforces", problem_key = "1228C", title = "Primes and Multiplication", url = "https://codeforces.com/problemset/problem/1228/C", rating = 1700 },
   { platform = "codeforces", problem_key = "385C", title = "Bear and Prime Numbers", url = "https://codeforces.com/problemset/problem/385/C", rating = 1700 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_l", title = "Primality Test", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_l" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_n", title = "Factorization", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_n" },
+  { platform = "atcoder", problem_key = "tessoku_book_cy", title = "Output Prime Numbers", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_cy" },
+  { platform = "atcoder", problem_key = "arc067_a", title = "Factors of Factorial", url = "https://atcoder.jp/contests/abc052/tasks/arc067_a", rating = 967 },
+  { platform = "atcoder", problem_key = "abc239_d", title = "Prime Sum Game", url = "https://atcoder.jp/contests/abc239/tasks/abc239_d", rating = 215 },
+  { platform = "atcoder", problem_key = "abc250_d", title = "250-like Number", url = "https://atcoder.jp/contests/abc250/tasks/abc250_d", rating = 797 },
+  { platform = "atcoder", problem_key = "abc280_d", title = "Factorial and Multiple", url = "https://atcoder.jp/contests/abc280/tasks/abc280_d", rating = 880 },
+  { platform = "atcoder", problem_key = "abc284_d", title = "Happy New Year 2023", url = "https://atcoder.jp/contests/abc284/tasks/abc284_d", rating = 658 },
+  { platform = "atcoder", problem_key = "abc300_d", title = "AABCC", url = "https://atcoder.jp/contests/abc300/tasks/abc300_d", rating = 908 },
+  { platform = "atcoder", problem_key = "abc114_d", title = "756", url = "https://atcoder.jp/contests/abc114/tasks/abc114_d", rating = 1337 },
+  { platform = "atcoder", problem_key = "abc342_d", title = "Square Pair", url = "https://atcoder.jp/contests/abc342/tasks/abc342_d", rating = 944 },
 ]
 
 [[sections]]
@@ -722,6 +1014,17 @@ items = [
   { platform = "codeforces", problem_key = "992B", title = "Nastya Studies Informatics", url = "https://codeforces.com/problemset/problem/992/B", rating = 1600 },
   { platform = "codeforces", problem_key = "1010C", title = "Border", url = "https://codeforces.com/problemset/problem/1010/C", rating = 1800 },
   { platform = "codeforces", problem_key = "803C", title = "Maximal GCD", url = "https://codeforces.com/problemset/problem/803/C", rating = 1900 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_p", title = "Greatest Common Divisor of N Integers", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_p" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_q", title = "Least Common Multiple of N Integers", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_q" },
+  { platform = "atcoder", problem_key = "typical90_v", title = "Cubic Cake（★2）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_v" },
+  { platform = "atcoder", problem_key = "typical90_al", title = "Large LCM（★3）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_al" },
+  { platform = "atcoder", problem_key = "abc109_c", title = "Skip", url = "https://atcoder.jp/contests/abc109/tasks/abc109_c", rating = 542 },
+  { platform = "atcoder", problem_key = "abc070_c", title = "Multiple Clocks", url = "https://atcoder.jp/contests/abc070/tasks/abc070_c", rating = 697 },
+  { platform = "atcoder", problem_key = "abc162_c", title = "Sum of gcd of Tuples (Easy)", url = "https://atcoder.jp/contests/abc162/tasks/abc162_c", rating = 34 },
+  { platform = "atcoder", problem_key = "abc125_c", title = "GCD on Blackboard", url = "https://atcoder.jp/contests/abc125/tasks/abc125_c", rating = 1197 },
+  { platform = "atcoder", problem_key = "abc136_e", title = "Max GCD", url = "https://atcoder.jp/contests/abc136/tasks/abc136_e", rating = 1670 },
+  { platform = "atcoder", problem_key = "abc186_e", title = "Throne", url = "https://atcoder.jp/contests/abc186/tasks/abc186_e", rating = 1461 },
+  { platform = "atcoder", problem_key = "abc254_f", title = "Rectangle GCD", url = "https://atcoder.jp/contests/abc254/tasks/abc254_f", rating = 1764 },
 ]
 
 [[sections]]
@@ -735,6 +1038,8 @@ items = [
   { platform = "codeforces", problem_key = "1295D", title = "Same GCDs", url = "https://codeforces.com/problemset/problem/1295/D", rating = 1800 },
   { platform = "codeforces", problem_key = "776E", title = "The Holmes Children", url = "https://codeforces.com/problemset/problem/776/E", rating = 2100 },
   { platform = "codeforces", problem_key = "906D", title = "Power Tower", url = "https://codeforces.com/problemset/problem/906/D", rating = 2700 },
+  { platform = "atcoder", problem_key = "abc212_g", title = "Power Pair", url = "https://atcoder.jp/contests/abc212/tasks/abc212_g", rating = 2150 },
+  { platform = "atcoder", problem_key = "abc206_e", title = "Divide Both", url = "https://atcoder.jp/contests/abc206/tasks/abc206_e", rating = 1745 },
 ]
 
 [[sections]]
@@ -752,6 +1057,12 @@ items = [
   { platform = "codeforces", problem_key = "300C", title = "Beautiful Numbers", url = "https://codeforces.com/problemset/problem/300/C", rating = 1800 },
   { platform = "codeforces", problem_key = "869C", title = "The Intriguing Obsession", url = "https://codeforces.com/problemset/problem/869/C", rating = 1800 },
   { platform = "codeforces", problem_key = "1091D", title = "New Year and the Permutation Concatenation", url = "https://codeforces.com/problemset/problem/1091/D", rating = 1700 },
+  { platform = "atcoder", problem_key = "abc186_e", title = "Throne", url = "https://atcoder.jp/contests/abc186/tasks/abc186_e", rating = 1461 },
+  { platform = "atcoder", problem_key = "abc280_e", title = "Critical Hit", url = "https://atcoder.jp/contests/abc280/tasks/abc280_e", rating = 1251 },
+  { platform = "atcoder", problem_key = "abc360_e", title = "Random Swaps of Balls", url = "https://atcoder.jp/contests/abc360/tasks/abc360_e", rating = 1249 },
+  { platform = "atcoder", problem_key = "abc156_d", title = "Bouquet", url = "https://atcoder.jp/contests/abc156/tasks/abc156_d", rating = 1014 },
+  { platform = "atcoder", problem_key = "abc167_e", title = "Colorful Blocks", url = "https://atcoder.jp/contests/abc167/tasks/abc167_e", rating = 1442 },
+  { platform = "atcoder", problem_key = "abc358_e", title = "Alphabet Tiles", url = "https://atcoder.jp/contests/abc358/tasks/abc358_e", rating = 1397 },
 ]
 
 [[sections]]
@@ -764,6 +1075,9 @@ items = [
   { platform = "luogu", problem_key = "P5345", title = "【XR-1】快乐肥宅", url = "https://www.luogu.com.cn/problem/P5345" },
   { platform = "codeforces", problem_key = "1500B", title = "Two chandeliers", url = "https://codeforces.com/problemset/problem/1500/B", rating = 2200 },
   { platform = "codeforces", problem_key = "982E", title = "Billiard", url = "https://codeforces.com/problemset/problem/982/E", rating = 2600 },
+  { platform = "atcoder", problem_key = "acl1_b", title = "Sum is Multiple", url = "https://atcoder.jp/contests/acl1/tasks/acl1_b", rating = 1785 },
+  { platform = "atcoder", problem_key = "abc193_e", title = "Oversleeping", url = "https://atcoder.jp/contests/abc193/tasks/abc193_e", rating = 1948 },
+  { platform = "atcoder", problem_key = "abc286_f", title = "Guess The Number 2", url = "https://atcoder.jp/contests/abc286/tasks/abc286_f", rating = 1841 },
 ]
 
 [[sections]]
@@ -775,6 +1089,8 @@ items = [
   { platform = "luogu", problem_key = "P2485", title = "[SDOI2011]计算器", url = "https://www.luogu.com.cn/problem/P2485" },
   { platform = "luogu", problem_key = "P3306", title = "[SDOI2013]随机数生成器", url = "https://www.luogu.com.cn/problem/P3306" },
   { platform = "luogu", problem_key = "P5491", title = "【模板】二次剩余", url = "https://www.luogu.com.cn/problem/P5491" },
+  { platform = "atcoder", problem_key = "abc222_g", title = "222", url = "https://atcoder.jp/contests/abc222/tasks/abc222_g", rating = 2242 },
+  { platform = "atcoder", problem_key = "abc270_g", title = "Sequence in mod P", url = "https://atcoder.jp/contests/abc270/tasks/abc270_g", rating = 2220 },
 ]
 
 [[sections]]
@@ -793,6 +1109,17 @@ items = [
   { platform = "codeforces", problem_key = "1194D", title = "1-2-K Game", url = "https://codeforces.com/problemset/problem/1194/D", rating = 1700 },
   { platform = "codeforces", problem_key = "1396B", title = "Stoned Game", url = "https://codeforces.com/problemset/problem/1396/B", rating = 1800 },
   { platform = "codeforces", problem_key = "451D", title = "Count Good Substrings", url = "https://codeforces.com/problemset/problem/451/D", rating = 2000 },
+  { platform = "atcoder", problem_key = "tessoku_book_af", title = "Game 1", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_af" },
+  { platform = "atcoder", problem_key = "tessoku_book_ag", title = "Game 2", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ag" },
+  { platform = "atcoder", problem_key = "tessoku_book_de", title = "Game 5", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_de" },
+  { platform = "atcoder", problem_key = "tessoku_book_df", title = "Game 6", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_df" },
+  { platform = "atcoder", problem_key = "dp_k", title = "Stones", url = "https://atcoder.jp/contests/dp/tasks/dp_k" },
+  { platform = "atcoder", problem_key = "abc027_c", title = "倍々ゲーム", url = "https://atcoder.jp/contests/abc027/tasks/abc027_c", rating = 1539 },
+  { platform = "atcoder", problem_key = "arc085_b", title = "ABS", url = "https://atcoder.jp/contests/abc078/tasks/arc085_b", rating = 1550 },
+  { platform = "atcoder", problem_key = "abc201_d", title = "Game in Momotetsu World", url = "https://atcoder.jp/contests/abc201/tasks/abc201_d", rating = 1317 },
+  { platform = "atcoder", problem_key = "abc354_e", title = "Remove Pairs", url = "https://atcoder.jp/contests/abc354/tasks/abc354_e", rating = 1223 },
+  { platform = "atcoder", problem_key = "abc368_f", title = "Dividing Game", url = "https://atcoder.jp/contests/abc368/tasks/abc368_f", rating = 1180 },
+  { platform = "atcoder", problem_key = "typical90_ae", title = "VS AtCoder（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ae" },
 ]
 
 [[sections]]
@@ -812,6 +1139,17 @@ items = [
   { platform = "codeforces", problem_key = "626D", title = "Jerry's Protest", url = "https://codeforces.com/problemset/problem/626/D", rating = 1800 },
   { platform = "codeforces", problem_key = "540D", title = "Bad Luck Island", url = "https://codeforces.com/problemset/problem/540/D", rating = 1900 },
   { platform = "codeforces", problem_key = "1265E", title = "Beautiful Mirrors", url = "https://codeforces.com/problemset/problem/1265/E", rating = 2100 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_w", title = "Dice Expectation", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_w" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_z", title = "Coin Gacha", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_z" },
+  { platform = "atcoder", problem_key = "abc126_c", title = "Dice and Coin", url = "https://atcoder.jp/contests/abc126/tasks/abc126_c", rating = 638 },
+  { platform = "atcoder", problem_key = "abc154_d", title = "Dice in Line", url = "https://atcoder.jp/contests/abc154/tasks/abc154_d", rating = 485 },
+  { platform = "atcoder", problem_key = "abc184_d", title = "increment of coins", url = "https://atcoder.jp/contests/abc184/tasks/abc184_d", rating = 1276 },
+  { platform = "atcoder", problem_key = "dp_i", title = "Coins", url = "https://atcoder.jp/contests/dp/tasks/dp_i" },
+  { platform = "atcoder", problem_key = "dp_j", title = "Sushi", url = "https://atcoder.jp/contests/dp/tasks/dp_j" },
+  { platform = "atcoder", problem_key = "abc263_e", title = "Sugoroku 3", url = "https://atcoder.jp/contests/abc263/tasks/abc263_e", rating = 1659 },
+  { platform = "atcoder", problem_key = "abc350_e", title = "Toward 0", url = "https://atcoder.jp/contests/abc350/tasks/abc350_e", rating = 1385 },
+  { platform = "atcoder", problem_key = "abc323_e", title = "Playlist", url = "https://atcoder.jp/contests/abc323/tasks/abc323_e", rating = 1279 },
+  { platform = "atcoder", problem_key = "abc382_e", title = "Expansion Packs", url = "https://atcoder.jp/contests/abc382/tasks/abc382_e", rating = 1671 },
 ]
 
 [[sections]]
@@ -831,6 +1169,17 @@ items = [
   { platform = "codeforces", problem_key = "869C", title = "The Intriguing Obsession", url = "https://codeforces.com/problemset/problem/869/C", rating = 1800 },
   { platform = "codeforces", problem_key = "1622D", title = "Shuffle", url = "https://codeforces.com/problemset/problem/1622/D", rating = 2000 },
   { platform = "codeforces", problem_key = "559C", title = "Gerald and Giant Chess", url = "https://codeforces.com/problemset/problem/559/C", rating = 2200 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_u", title = "Combination Easy", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_u" },
+  { platform = "atcoder", problem_key = "tessoku_book_ad", title = "Combination", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ad" },
+  { platform = "atcoder", problem_key = "abc034_c", title = "経路", url = "https://atcoder.jp/contests/abc034/tasks/abc034_c", rating = 1440 },
+  { platform = "atcoder", problem_key = "arc076_a", title = "Reconciled?", url = "https://atcoder.jp/contests/abc065/tasks/arc076_a", rating = 684 },
+  { platform = "atcoder", problem_key = "abc132_d", title = "Blue and Red Balls", url = "https://atcoder.jp/contests/abc132/tasks/abc132_d", rating = 1167 },
+  { platform = "atcoder", problem_key = "abc156_d", title = "Bouquet", url = "https://atcoder.jp/contests/abc156/tasks/abc156_d", rating = 1014 },
+  { platform = "atcoder", problem_key = "abc110_d", title = "Factorization", url = "https://atcoder.jp/contests/abc110/tasks/abc110_d", rating = 1695 },
+  { platform = "atcoder", problem_key = "abc167_e", title = "Colorful Blocks", url = "https://atcoder.jp/contests/abc167/tasks/abc167_e", rating = 1442 },
+  { platform = "atcoder", problem_key = "abc202_d", title = "aab aba baa", url = "https://atcoder.jp/contests/abc202/tasks/abc202_d", rating = 966 },
+  { platform = "atcoder", problem_key = "abc262_e", title = "Red and Blue Graph", url = "https://atcoder.jp/contests/abc262/tasks/abc262_e", rating = 1719 },
+  { platform = "atcoder", problem_key = "abc358_e", title = "Alphabet Tiles", url = "https://atcoder.jp/contests/abc358/tasks/abc358_e", rating = 1397 },
 ]
 
 [[sections]]
@@ -845,6 +1194,9 @@ items = [
   { platform = "luogu", problem_key = "P5408", title = "第一类斯特林数·行", url = "https://www.luogu.com.cn/problem/P5408" },
   { platform = "codeforces", problem_key = "1264D1", title = "Beautiful Bracket Sequence (easy version)", url = "https://codeforces.com/problemset/problem/1264/D1", rating = 2600 },
   { platform = "codeforces", problem_key = "1830C", title = "Hyperregular Bracket Strings", url = "https://codeforces.com/problemset/problem/1830/C", rating = 2400 },
+  { platform = "atcoder", problem_key = "abc205_e", title = "White and Black Balls", url = "https://atcoder.jp/contests/abc205/tasks/abc205_e", rating = 2025 },
+  { platform = "atcoder", problem_key = "abc312_d", title = "Count Bracket Sequences", url = "https://atcoder.jp/contests/abc312/tasks/abc312_d", rating = 964 },
+  { platform = "atcoder", problem_key = "arc145_c", title = "Split and Maximize", url = "https://atcoder.jp/contests/arc145/tasks/arc145_c", rating = 1697 },
 ]
 
 [[sections]]
@@ -860,6 +1212,14 @@ items = [
   { platform = "codeforces", problem_key = "803F", title = "Coprime Subsequences", url = "https://codeforces.com/problemset/problem/803/F", rating = 2000 },
   { platform = "codeforces", problem_key = "451E", title = "Devu and Flowers", url = "https://codeforces.com/problemset/problem/451/E", rating = 2300 },
   { platform = "codeforces", problem_key = "840C", title = "On the Bench", url = "https://codeforces.com/problemset/problem/840/C", rating = 2500 },
+  { platform = "atcoder", problem_key = "abc131_c", title = "Anti-Division", url = "https://atcoder.jp/contests/abc131/tasks/abc131_c", rating = 518 },
+  { platform = "atcoder", problem_key = "abc178_c", title = "Ubiquity", url = "https://atcoder.jp/contests/abc178/tasks/abc178_c", rating = 653 },
+  { platform = "atcoder", problem_key = "abc253_d", title = "FizzBuzz Sum Hard", url = "https://atcoder.jp/contests/abc253/tasks/abc253_d", rating = 520 },
+  { platform = "atcoder", problem_key = "abc172_e", title = "NEQ", url = "https://atcoder.jp/contests/abc172/tasks/abc172_e", rating = 1880 },
+  { platform = "atcoder", problem_key = "abc246_f", title = "typewriter", url = "https://atcoder.jp/contests/abc246/tasks/abc246_f", rating = 1677 },
+  { platform = "atcoder", problem_key = "abc162_e", title = "Sum of gcd of Tuples (Hard)", url = "https://atcoder.jp/contests/abc162/tasks/abc162_e", rating = 1662 },
+  { platform = "atcoder", problem_key = "dp_y", title = "Grid 2", url = "https://atcoder.jp/contests/dp/tasks/dp_y" },
+  { platform = "atcoder", problem_key = "abc297_f", title = "Minimum Bounding Box 2", url = "https://atcoder.jp/contests/abc297/tasks/abc297_f", rating = 1990 },
 ]
 
 [[sections]]
@@ -879,6 +1239,14 @@ items = [
   { platform = "codeforces", problem_key = "1117D", title = "Magic Gems", url = "https://codeforces.com/problemset/problem/1117/D", rating = 2100 },
   { platform = "codeforces", problem_key = "954F", title = "Runner's Problem", url = "https://codeforces.com/problemset/problem/954/F", rating = 2100 },
   { platform = "codeforces", problem_key = "1182E", title = "Product Oriented Recurrence", url = "https://codeforces.com/problemset/problem/1182/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_at", title = "Fibonacci Hard (mod 1000000000)", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_at" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_au", title = "Recurrence Formula 1", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_au" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_av", title = "Recurrence Formula 2", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_av" },
+  { platform = "atcoder", problem_key = "dp_r", title = "Walk", url = "https://atcoder.jp/contests/dp/tasks/dp_r" },
+  { platform = "atcoder", problem_key = "abc009_4", title = "漸化式", url = "https://atcoder.jp/contests/abc009/tasks/abc009_4", rating = 2213 },
+  { platform = "atcoder", problem_key = "abc293_e", title = "Geometric Progression", url = "https://atcoder.jp/contests/abc293/tasks/abc293_e", rating = 1453 },
+  { platform = "atcoder", problem_key = "abc129_f", title = "Takahashi's Basics in Education and Learning", url = "https://atcoder.jp/contests/abc129/tasks/abc129_f", rating = 2621 },
+  { platform = "atcoder", problem_key = "abc204_f", title = "Hanjo 2", url = "https://atcoder.jp/contests/abc204/tasks/abc204_f", rating = 2044 },
 ]
 
 [[sections]]
@@ -891,6 +1259,10 @@ items = [
   { platform = "luogu", problem_key = "P4035", title = "[JSOI2008]球形空间产生器", url = "https://www.luogu.com.cn/problem/P4035" },
   { platform = "luogu", problem_key = "P5516", title = "[MtOI2019]小铃的烦恼", url = "https://www.luogu.com.cn/problem/P5516" },
   { platform = "codeforces", problem_key = "24D", title = "Broken robot", url = "https://codeforces.com/problemset/problem/24/D", rating = 2400 },
+  { platform = "atcoder", problem_key = "typical90_be", title = "Flip Flap（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_be" },
+  { platform = "atcoder", problem_key = "abc366_g", title = "XOR Neighbors", url = "https://atcoder.jp/contests/abc366/tasks/abc366_g", rating = 2409 },
+  { platform = "atcoder", problem_key = "abc249_g", title = "Xor Cards", url = "https://atcoder.jp/contests/abc249/tasks/abc249_g", rating = 2756 },
+  { platform = "atcoder", problem_key = "abc141_f", title = "Xor Sum 3", url = "https://atcoder.jp/contests/abc141/tasks/abc141_f", rating = 2342 },
 ]
 
 [[sections]]
@@ -906,6 +1278,10 @@ items = [
   { platform = "codeforces", problem_key = "1101G", title = "(Zero XOR Subset)-less", url = "https://codeforces.com/problemset/problem/1101/G", rating = 2300 },
   { platform = "codeforces", problem_key = "959F", title = "Mahmoud and Ehab and yet another xor task", url = "https://codeforces.com/problemset/problem/959/F", rating = 2400 },
   { platform = "codeforces", problem_key = "1100F", title = "Ivan and Burgers", url = "https://codeforces.com/problemset/problem/1100/F", rating = 2500 },
+  { platform = "atcoder", problem_key = "abc141_f", title = "Xor Sum 3", url = "https://atcoder.jp/contests/abc141/tasks/abc141_f", rating = 2342 },
+  { platform = "atcoder", problem_key = "abc249_g", title = "Xor Cards", url = "https://atcoder.jp/contests/abc249/tasks/abc249_g", rating = 2756 },
+  { platform = "atcoder", problem_key = "abc223_h", title = "Xor Query", url = "https://atcoder.jp/contests/abc223/tasks/abc223_h", rating = 2771 },
+  { platform = "atcoder", problem_key = "abc283_g", title = "Partial Xor Enumeration", url = "https://atcoder.jp/contests/abc283/tasks/abc283_g", rating = 2173 },
 ]
 
 [[sections]]
@@ -924,6 +1300,12 @@ items = [
   { platform = "codeforces", problem_key = "1096G", title = "Lucky Tickets", url = "https://codeforces.com/problemset/problem/1096/G", rating = 2400 },
   { platform = "codeforces", problem_key = "528D", title = "Fuzzy Search", url = "https://codeforces.com/problemset/problem/528/D", rating = 2500 },
   { platform = "codeforces", problem_key = "1251F", title = "Red-White Fence", url = "https://codeforces.com/problemset/problem/1251/F", rating = 2500 },
+  { platform = "atcoder", problem_key = "practice2_f", title = "Convolution", url = "https://atcoder.jp/contests/practice2/tasks/practice2_f" },
+  { platform = "atcoder", problem_key = "abc196_f", title = "Substring 2", url = "https://atcoder.jp/contests/abc196/tasks/abc196_f", rating = 2274 },
+  { platform = "atcoder", problem_key = "abc392_g", title = "Fine Triplets", url = "https://atcoder.jp/contests/abc392/tasks/abc392_g", rating = 1817 },
+  { platform = "atcoder", problem_key = "abc291_g", title = "OR Sum", url = "https://atcoder.jp/contests/abc291/tasks/abc291_g", rating = 2176 },
+  { platform = "atcoder", problem_key = "abc315_h", title = "Typical Convolution Problem", url = "https://atcoder.jp/contests/abc315/tasks/abc315_h", rating = 2807 },
+  { platform = "atcoder", problem_key = "typical90_bm", title = "RGB Balls 2（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bm" },
 ]
 
 [[sections]]
@@ -943,6 +1325,11 @@ items = [
   { platform = "codeforces", problem_key = "547C", title = "Mike and Foam", url = "https://codeforces.com/problemset/problem/547/C", rating = 2300 },
   { platform = "codeforces", problem_key = "1139D", title = "Steps to One", url = "https://codeforces.com/problemset/problem/1139/D", rating = 2300 },
   { platform = "codeforces", problem_key = "1043F", title = "Make It One", url = "https://codeforces.com/problemset/problem/1043/F", rating = 2500 },
+  { platform = "atcoder", problem_key = "abc162_e", title = "Sum of gcd of Tuples (Hard)", url = "https://atcoder.jp/contests/abc162/tasks/abc162_e", rating = 1662 },
+  { platform = "atcoder", problem_key = "abc206_e", title = "Divide Both", url = "https://atcoder.jp/contests/abc206/tasks/abc206_e", rating = 1745 },
+  { platform = "atcoder", problem_key = "abc230_g", title = "GCD Permutation", url = "https://atcoder.jp/contests/abc230/tasks/abc230_g", rating = 2516 },
+  { platform = "atcoder", problem_key = "arc123_e", title = "Training", url = "https://atcoder.jp/contests/arc123/tasks/arc123_e", rating = 2828 },
+  { platform = "atcoder", problem_key = "abc248_g", title = "GCD cost on the tree", url = "https://atcoder.jp/contests/abc248/tasks/abc248_g", rating = 2514 },
 ]
 
 [[sections]]
@@ -956,6 +1343,12 @@ items = [
   { platform = "codeforces", problem_key = "1499D", title = "The Number of Pairs", url = "https://codeforces.com/problemset/problem/1499/D", rating = 2100 },
   { platform = "codeforces", problem_key = "776E", title = "The Holmes Children", url = "https://codeforces.com/problemset/problem/776/E", rating = 2100 },
   { platform = "codeforces", problem_key = "757E", title = "Bash Plays with Functions", url = "https://codeforces.com/problemset/problem/757/E", rating = 2500 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_bt", title = "Primes in an Interval", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_bt" },
+  { platform = "atcoder", problem_key = "abc084_d", title = "2017-like Number", url = "https://atcoder.jp/contests/abc084/tasks/abc084_d", rating = 980 },
+  { platform = "atcoder", problem_key = "abc177_e", title = "Coprime", url = "https://atcoder.jp/contests/abc177/tasks/abc177_e", rating = 1057 },
+  { platform = "atcoder", problem_key = "abc215_d", title = "Coprime 2", url = "https://atcoder.jp/contests/abc215/tasks/abc215_d", rating = 736 },
+  { platform = "atcoder", problem_key = "typical90_ad", title = "K Factors（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ad" },
+  { platform = "atcoder", problem_key = "abc230_g", title = "GCD Permutation", url = "https://atcoder.jp/contests/abc230/tasks/abc230_g", rating = 2516 },
 ]
 
 [[sections]]
@@ -964,6 +1357,7 @@ name = { zh = "线性规划", en = "Linear Programming" }
 items = [
   { platform = "luogu", problem_key = "P3980", title = "[NOI2008]志愿者招募", url = "https://www.luogu.com.cn/problem/P3980" },
   { platform = "luogu", problem_key = "P4232", title = "无意识之外的捉迷藏", url = "https://www.luogu.com.cn/problem/P4232" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_bf", title = "Linear Programming", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_bf" },
 ]
 
 [[sections]]
@@ -979,6 +1373,9 @@ items = [
   { platform = "codeforces", problem_key = "578C", title = "Weakness and Poorness", url = "https://codeforces.com/problemset/problem/578/C", rating = 2000 },
   { platform = "codeforces", problem_key = "250D", title = "Building Bridge", url = "https://codeforces.com/problemset/problem/250/D", rating = 1900 },
   { platform = "codeforces", problem_key = "106E", title = "Space Rescuers", url = "https://codeforces.com/problemset/problem/106/E", rating = 2100 },
+  { platform = "atcoder", problem_key = "abc279_d", title = "Freefall", url = "https://atcoder.jp/contests/abc279/tasks/abc279_d", rating = 766 },
+  { platform = "atcoder", problem_key = "arc054_b", title = "ムーアの法則", url = "https://atcoder.jp/contests/arc054/tasks/arc054_b", rating = 1269 },
+  { platform = "atcoder", problem_key = "abc130_f", title = "Minimum Bounding Box", url = "https://atcoder.jp/contests/abc130/tasks/abc130_f", rating = 2240 },
 ]
 
 [[sections]]
@@ -988,6 +1385,10 @@ items = [
   { platform = "luogu", problem_key = "P4525", title = "【模板】自适应辛普森法1", url = "https://www.luogu.com.cn/problem/P4525" },
   { platform = "luogu", problem_key = "P4526", title = "【模板】自适应辛普森法2", url = "https://www.luogu.com.cn/problem/P4526" },
   { platform = "luogu", problem_key = "P3779", title = "[SDOI2017]龙与地下城", url = "https://www.luogu.com.cn/problem/P3779" },
+  # Start with quadratic cone cross-sections, then integrate circular slices in Venn Diagram.
+  # For Venn Diagram, split at the intersection of the two upper arcs and search the center distance.
+  { platform = "atcoder", problem_key = "arc052_b", title = "円錐", url = "https://atcoder.jp/contests/arc052/tasks/arc052_b", rating = 1278 },
+  { platform = "atcoder", problem_key = "icpc2013autumn_h", title = "Venn Diagram", url = "https://atcoder.jp/contests/jag2013autumn/tasks/icpc2013autumn_h" },
 ]
 
 [[sections]]
@@ -998,6 +1399,8 @@ items = [
   { platform = "luogu", problem_key = "P1446", title = "[HNOI2008]Cards", url = "https://www.luogu.com.cn/problem/P1446" },
   { platform = "luogu", problem_key = "P2561", title = "[AHOI2002]黑白瓷砖", url = "https://www.luogu.com.cn/problem/P2561" },
   { platform = "luogu", problem_key = "P4128", title = "[SHOI2006]有色图", url = "https://www.luogu.com.cn/problem/P4128" },
+  { platform = "atcoder", problem_key = "abc198_f", title = "Cube", url = "https://atcoder.jp/contests/abc198/tasks/abc198_f", rating = 2769 },
+  { platform = "atcoder", problem_key = "abc284_h", title = "Count Unlabeled Graphs", url = "https://atcoder.jp/contests/abc284/tasks/abc284_h", rating = 3125 },
 ]
 
 [[sections]]
@@ -1008,6 +1411,8 @@ items = [
   { platform = "luogu", problem_key = "P1160", title = "队列安排", url = "https://www.luogu.com.cn/problem/P1160" },
   { platform = "codeforces", problem_key = "1154E", title = "Two Teams", url = "https://codeforces.com/problemset/problem/1154/E", rating = 1800 },
   { platform = "codeforces", problem_key = "899E", title = "Segments Removal", url = "https://codeforces.com/problemset/problem/899/E", rating = 2000 },
+  { platform = "atcoder", problem_key = "abc237_d", title = "LR insertion", url = "https://atcoder.jp/contests/abc237/tasks/abc237_d", rating = 544 },
+  { platform = "atcoder", problem_key = "abc344_e", title = "Insert or Erase", url = "https://atcoder.jp/contests/abc344/tasks/abc344_e", rating = 973 },
 ]
 
 [[sections]]
@@ -1029,6 +1434,17 @@ items = [
   { platform = "codeforces", problem_key = "547B", title = "Mike and Feet", url = "https://codeforces.com/problemset/problem/547/B", rating = 1900 },
   { platform = "codeforces", problem_key = "817D", title = "Imbalanced Array", url = "https://codeforces.com/problemset/problem/817/D", rating = 1900 },
   { platform = "codeforces", problem_key = "1313C2", title = "Skyscrapers (hard version)", url = "https://codeforces.com/problemset/problem/1313/C2", rating = 1900 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_bp", title = "Parentheses Check", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_bp" },
+  { platform = "atcoder", problem_key = "tessoku_book_ay", title = "Stack", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ay" },
+  { platform = "atcoder", problem_key = "tessoku_book_dx", title = "Bracket", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_dx" },
+  { platform = "atcoder", problem_key = "abc043_b", title = "Unhappy Hacking (ABC Edit)", url = "https://atcoder.jp/contests/abc043/tasks/abc043_b", rating = 512 },
+  { platform = "atcoder", problem_key = "abc120_c", title = "Unification", url = "https://atcoder.jp/contests/abc120/tasks/abc120_c", rating = 372 },
+  { platform = "atcoder", problem_key = "abc240_d", title = "Strange Balls", url = "https://atcoder.jp/contests/abc240/tasks/abc240_d", rating = 570 },
+  { platform = "atcoder", problem_key = "abc307_d", title = "Mismatched Parentheses", url = "https://atcoder.jp/contests/abc307/tasks/abc307_d", rating = 666 },
+  { platform = "atcoder", problem_key = "abc328_d", title = "Take ABC", url = "https://atcoder.jp/contests/abc328/tasks/abc328_d", rating = 555 },
+  { platform = "atcoder", problem_key = "abc350_f", title = "Transpose", url = "https://atcoder.jp/contests/abc350/tasks/abc350_f", rating = 1601 },
+  { platform = "atcoder", problem_key = "tessoku_book_bh", title = "Stock Price", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bh" },
+  { platform = "atcoder", problem_key = "abc359_e", title = "Water Tank", url = "https://atcoder.jp/contests/abc359/tasks/abc359_e", rating = 1275 },
 ]
 
 [[sections]]
@@ -1042,6 +1458,14 @@ items = [
   { platform = "luogu", problem_key = "P2032", title = "扫描", url = "https://www.luogu.com.cn/problem/P2032" },
   { platform = "codeforces", problem_key = "450A", title = "Jzzhu and Children", url = "https://codeforces.com/problemset/problem/450/A", rating = 1000 },
   { platform = "codeforces", problem_key = "1179A", title = "Valeriy and Deque", url = "https://codeforces.com/problemset/problem/1179/A", rating = 1500 },
+  { platform = "atcoder", problem_key = "tessoku_book_az", title = "Queue", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_az" },
+  { platform = "atcoder", problem_key = "tessoku_book_dy", title = "Ball Simulation", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_dy" },
+  { platform = "atcoder", problem_key = "typical90_bi", title = "Deck（★2）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bi" },
+  { platform = "atcoder", problem_key = "abc158_d", title = "String Formation", url = "https://atcoder.jp/contests/abc158/tasks/abc158_d", rating = 610 },
+  { platform = "atcoder", problem_key = "abc247_d", title = "Cylinder", url = "https://atcoder.jp/contests/abc247/tasks/abc247_d", rating = 468 },
+  { platform = "atcoder", problem_key = "abc298_d", title = "Writing a Numeral", url = "https://atcoder.jp/contests/abc298/tasks/abc298_d", rating = 882 },
+  { platform = "atcoder", problem_key = "abc389_c", title = "Snake Queue", url = "https://atcoder.jp/contests/abc389/tasks/abc389_c", rating = 220 },
+  { platform = "atcoder", problem_key = "abc413_c", title = "Large Queue", url = "https://atcoder.jp/contests/abc413/tasks/abc413_c", rating = 177 },
 ]
 
 [[sections]]
@@ -1063,6 +1487,17 @@ items = [
   { platform = "codeforces", problem_key = "500B", title = "New Year Permutation", url = "https://codeforces.com/problemset/problem/500/B", rating = 1600 },
   { platform = "codeforces", problem_key = "1213G", title = "Path Queries", url = "https://codeforces.com/problemset/problem/1213/G", rating = 1800 },
   { platform = "codeforces", problem_key = "25D", title = "Roads not only in Berland", url = "https://codeforces.com/problemset/problem/25/D", rating = 1900 },
+  { platform = "atcoder", problem_key = "practice2_a", title = "Disjoint Set Union", url = "https://atcoder.jp/contests/practice2/tasks/practice2_a" },
+  { platform = "atcoder", problem_key = "tessoku_book_bn", title = "Connect Query", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bn" },
+  { platform = "atcoder", problem_key = "typical90_l", title = "Red Painting（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_l" },
+  { platform = "atcoder", problem_key = "abc177_d", title = "Friends", url = "https://atcoder.jp/contests/abc177/tasks/abc177_d", rating = 732 },
+  { platform = "atcoder", problem_key = "abc157_d", title = "Friend Suggestions", url = "https://atcoder.jp/contests/abc157/tasks/abc157_d", rating = 1208 },
+  { platform = "atcoder", problem_key = "abc206_d", title = "KAIBUNsyo", url = "https://atcoder.jp/contests/abc206/tasks/abc206_d", rating = 879 },
+  { platform = "atcoder", problem_key = "abc120_d", title = "Decayed Bridges", url = "https://atcoder.jp/contests/abc120/tasks/abc120_d", rating = 1355 },
+  { platform = "atcoder", problem_key = "abc183_f", title = "Confluence", url = "https://atcoder.jp/contests/abc183/tasks/abc183_f", rating = 1586 },
+  { platform = "atcoder", problem_key = "abc264_e", title = "Blackout 2", url = "https://atcoder.jp/contests/abc264/tasks/abc264_e", rating = 1229 },
+  { platform = "atcoder", problem_key = "abc304_e", title = "Good Graph", url = "https://atcoder.jp/contests/abc304/tasks/abc304_e", rating = 971 },
+  { platform = "atcoder", problem_key = "abc328_f", title = "Good Set Query", url = "https://atcoder.jp/contests/abc328/tasks/abc328_f", rating = 1477 },
 ]
 
 [[sections]]
@@ -1082,6 +1517,15 @@ items = [
   { platform = "codeforces", problem_key = "1413D", title = "Shurikens", url = "https://codeforces.com/problemset/problem/1413/D", rating = 1700 },
   { platform = "codeforces", problem_key = "978G", title = "Petya's Exams", url = "https://codeforces.com/problemset/problem/978/G", rating = 1700 },
   { platform = "codeforces", problem_key = "1374E1", title = "Reading Books (easy version)", url = "https://codeforces.com/problemset/problem/1374/E1", rating = 1600 },
+  { platform = "atcoder", problem_key = "tessoku_book_ba", title = "Priority Queue", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ba" },
+  { platform = "atcoder", problem_key = "abc141_d", title = "Powerful Discount Tickets", url = "https://atcoder.jp/contests/abc141/tasks/abc141_d", rating = 823 },
+  { platform = "atcoder", problem_key = "abc212_d", title = "Querying Multiset", url = "https://atcoder.jp/contests/abc212/tasks/abc212_d", rating = 775 },
+  { platform = "atcoder", problem_key = "abc217_e", title = "Sorting Queries", url = "https://atcoder.jp/contests/abc217/tasks/abc217_e", rating = 986 },
+  { platform = "atcoder", problem_key = "abc234_d", title = "Prefix K-th Max", url = "https://atcoder.jp/contests/abc234/tasks/abc234_d", rating = 503 },
+  { platform = "atcoder", problem_key = "abc294_d", title = "Bank", url = "https://atcoder.jp/contests/abc294/tasks/abc294_d", rating = 385 },
+  { platform = "atcoder", problem_key = "abc306_e", title = "Best Performances", url = "https://atcoder.jp/contests/abc306/tasks/abc306_e", rating = 1268 },
+  { platform = "atcoder", problem_key = "abc376_e", title = "Max × Sum", url = "https://atcoder.jp/contests/abc376/tasks/abc376_e", rating = 1063 },
+  { platform = "atcoder", problem_key = "abc281_e", title = "Least Elements", url = "https://atcoder.jp/contests/abc281/tasks/abc281_e", rating = 1334 },
 ]
 
 [[sections]]
@@ -1096,6 +1540,9 @@ items = [
   { platform = "codeforces", problem_key = "1548B", title = "Integers Have Friends", url = "https://codeforces.com/problemset/problem/1548/B", rating = 1800 },
   { platform = "codeforces", problem_key = "514D", title = "R2D2 and Droid Army", url = "https://codeforces.com/problemset/problem/514/D", rating = 2000 },
   { platform = "codeforces", problem_key = "475D", title = "CGCDSSQ", url = "https://codeforces.com/problemset/problem/475/D", rating = 2000 },
+  { platform = "atcoder", problem_key = "abc125_c", title = "GCD on Blackboard", url = "https://atcoder.jp/contests/abc125/tasks/abc125_c", rating = 1197 },
+  { platform = "atcoder", problem_key = "abc282_f", title = "Union of Two Sets", url = "https://atcoder.jp/contests/abc282/tasks/abc282_f", rating = 1734 },
+  { platform = "atcoder", problem_key = "abc379_f", title = "Buildings 2", url = "https://atcoder.jp/contests/abc379/tasks/abc379_f", rating = 1659 },
 ]
 
 [[sections]]
@@ -1116,6 +1563,16 @@ items = [
   { platform = "codeforces", problem_key = "597C", title = "Subsequences", url = "https://codeforces.com/problemset/problem/597/C", rating = 1900 },
   { platform = "codeforces", problem_key = "1354D", title = "Multiset", url = "https://codeforces.com/problemset/problem/1354/D", rating = 1900 },
   { platform = "codeforces", problem_key = "961E", title = "Tufurama", url = "https://codeforces.com/problemset/problem/961/E", rating = 1900 },
+  { platform = "atcoder", problem_key = "practice2_b", title = "Fenwick Tree", url = "https://atcoder.jp/contests/practice2/tasks/practice2_b" },
+  { platform = "atcoder", problem_key = "tessoku_book_ef", title = "Number of Inversions", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ef" },
+  { platform = "atcoder", problem_key = "abc185_f", title = "Range Xor Query", url = "https://atcoder.jp/contests/abc185/tasks/abc185_f", rating = 1053 },
+  { platform = "atcoder", problem_key = "abc190_f", title = "Shift and Inversions", url = "https://atcoder.jp/contests/abc190/tasks/abc190_f", rating = 1321 },
+  { platform = "atcoder", problem_key = "abc221_e", title = "LEQ", url = "https://atcoder.jp/contests/abc221/tasks/abc221_e", rating = 1515 },
+  { platform = "atcoder", problem_key = "abc231_f", title = "Jealous Two", url = "https://atcoder.jp/contests/abc231/tasks/abc231_f", rating = 1580 },
+  { platform = "atcoder", problem_key = "abc256_f", title = "Cumulative Cumulative Cumulative Sum", url = "https://atcoder.jp/contests/abc256/tasks/abc256_f", rating = 2067 },
+  { platform = "atcoder", problem_key = "abc276_f", title = "Double Chance", url = "https://atcoder.jp/contests/abc276/tasks/abc276_f", rating = 1562 },
+  { platform = "atcoder", problem_key = "abc378_e", title = "Mod Sigma Problem", url = "https://atcoder.jp/contests/abc378/tasks/abc378_e", rating = 1406 },
+  { platform = "atcoder", problem_key = "typical90_q", title = "Crossing Segments（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_q" },
 ]
 
 [[sections]]
@@ -1137,6 +1594,18 @@ items = [
   { platform = "codeforces", problem_key = "438D", title = "The Child and Sequence", url = "https://codeforces.com/problemset/problem/438/D", rating = 2300 },
   { platform = "codeforces", problem_key = "474F", title = "Ant colony", url = "https://codeforces.com/problemset/problem/474/F", rating = 2100 },
   { platform = "codeforces", problem_key = "915E", title = "Physical Education Lessons", url = "https://codeforces.com/problemset/problem/915/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "practice2_j", title = "Segment Tree", url = "https://atcoder.jp/contests/practice2/tasks/practice2_j" },
+  { platform = "atcoder", problem_key = "practice2_k", title = "Range Affine Range Sum", url = "https://atcoder.jp/contests/practice2/tasks/practice2_k" },
+  { platform = "atcoder", problem_key = "practice2_l", title = "Lazy Segment Tree", url = "https://atcoder.jp/contests/practice2/tasks/practice2_l" },
+  { platform = "atcoder", problem_key = "typical90_ac", title = "Long Bricks（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ac" },
+  { platform = "atcoder", problem_key = "abc223_f", title = "Parenthesis Checking", url = "https://atcoder.jp/contests/abc223/tasks/abc223_f", rating = 1641 },
+  { platform = "atcoder", problem_key = "abc254_f", title = "Rectangle GCD", url = "https://atcoder.jp/contests/abc254/tasks/abc254_f", rating = 1764 },
+  { platform = "atcoder", problem_key = "abc285_f", title = "Substring of Sorted String", url = "https://atcoder.jp/contests/abc285/tasks/abc285_f", rating = 1876 },
+  { platform = "atcoder", problem_key = "abc327_f", title = "Apples", url = "https://atcoder.jp/contests/abc327/tasks/abc327_f", rating = 1624 },
+  { platform = "atcoder", problem_key = "abc332_f", title = "Random Update Query", url = "https://atcoder.jp/contests/abc332/tasks/abc332_f", rating = 1786 },
+  { platform = "atcoder", problem_key = "abc340_e", title = "Mancala 2", url = "https://atcoder.jp/contests/abc340/tasks/abc340_e", rating = 1157 },
+  { platform = "atcoder", problem_key = "abc357_f", title = "Two Sequence Queries", url = "https://atcoder.jp/contests/abc357/tasks/abc357_f", rating = 1793 },
+  { platform = "atcoder", problem_key = "abc382_f", title = "Falling Bars", url = "https://atcoder.jp/contests/abc382/tasks/abc382_f", rating = 1443 },
 ]
 
 [[sections]]
@@ -1154,6 +1623,11 @@ items = [
   { platform = "codeforces", problem_key = "551E", title = "GukiZ and GukiZiana", url = "https://codeforces.com/problemset/problem/551/E", rating = 2500 },
   { platform = "codeforces", problem_key = "13E", title = "Holes", url = "https://codeforces.com/problemset/problem/13/E", rating = 2700 },
   { platform = "codeforces", problem_key = "455D", title = "Serega and Fun", url = "https://codeforces.com/problemset/problem/455/D", rating = 2700 },
+  { platform = "atcoder", problem_key = "abc335_f", title = "Hop Sugoroku", url = "https://atcoder.jp/contests/abc335/tasks/abc335_f", rating = 1690 },
+  { platform = "atcoder", problem_key = "typical90_ce", title = "Colorful Graph（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ce" },
+  { platform = "atcoder", problem_key = "abc219_g", title = "Propagation", url = "https://atcoder.jp/contests/abc219/tasks/abc219_g", rating = 2287 },
+  { platform = "atcoder", problem_key = "abc342_g", title = "Retroactive Range Chmax", url = "https://atcoder.jp/contests/abc342/tasks/abc342_g", rating = 2107 },
+  { platform = "atcoder", problem_key = "abc405_f", title = "Chord Crossing", url = "https://atcoder.jp/contests/abc405/tasks/abc405_f", rating = 1588 },
 ]
 
 [[sections]]
@@ -1165,6 +1639,7 @@ items = [
   { platform = "luogu", problem_key = "P2713", title = "罗马游戏", url = "https://www.luogu.com.cn/problem/P2713" },
   { platform = "luogu", problem_key = "P1552", title = "[APIO2012]派遣", url = "https://www.luogu.com.cn/problem/P1552" },
   { platform = "luogu", problem_key = "P3261", title = "[JLOI2015]城池攻占", url = "https://www.luogu.com.cn/problem/P3261" },
+  { platform = "atcoder", problem_key = "abc246_g", title = "Game on Tree 3", url = "https://atcoder.jp/contests/abc246/tasks/abc246_g", rating = 2313 },
 ]
 
 [[sections]]
@@ -1181,6 +1656,7 @@ items = [
   { platform = "codeforces", problem_key = "786C", title = "Till I Collapse", url = "https://codeforces.com/problemset/problem/786/C", rating = 2400 },
   { platform = "codeforces", problem_key = "484E", title = "Sign on Fence", url = "https://codeforces.com/problemset/problem/484/E", rating = 2500 },
   { platform = "codeforces", problem_key = "1422F", title = "Boring Queries", url = "https://codeforces.com/problemset/problem/1422/F", rating = 2700 },
+  { platform = "atcoder", problem_key = "abc324_g", title = "Generate Arrays", url = "https://atcoder.jp/contests/abc324/tasks/abc324_g", rating = 2501 },
 ]
 
 [[sections]]
@@ -1196,6 +1672,12 @@ items = [
   { platform = "codeforces", problem_key = "863D", title = "Yet Another Array Queries Problem", url = "https://codeforces.com/problemset/problem/863/D", rating = 1800 },
   { platform = "codeforces", problem_key = "85D", title = "Sum of Medians", url = "https://codeforces.com/problemset/problem/85/D", rating = 2300 },
   { platform = "codeforces", problem_key = "702F", title = "T-Shirts", url = "https://codeforces.com/problemset/problem/702/F", rating = 2800 },
+  { platform = "atcoder", problem_key = "tessoku_book_bc", title = "Set", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bc" },
+  { platform = "atcoder", problem_key = "abc253_c", title = "Max - Min Query", url = "https://atcoder.jp/contests/abc253/tasks/abc253_c", rating = 518 },
+  { platform = "atcoder", problem_key = "abc241_d", title = "Sequence Query", url = "https://atcoder.jp/contests/abc241/tasks/abc241_d", rating = 1177 },
+  { platform = "atcoder", problem_key = "abc356_f", title = "Distance Component Size Query", url = "https://atcoder.jp/contests/abc356/tasks/abc356_f", rating = 2152 },
+  { platform = "atcoder", problem_key = "abc281_e", title = "Least Elements", url = "https://atcoder.jp/contests/abc281/tasks/abc281_e", rating = 1334 },
+  { platform = "atcoder", problem_key = "arc033_3", title = "データ構造", url = "https://atcoder.jp/contests/arc033/tasks/arc033_3", rating = 1641 },
 ]
 
 [[sections]]
@@ -1211,6 +1693,9 @@ items = [
   { platform = "codeforces", problem_key = "343D", title = "Water Tree", url = "https://codeforces.com/problemset/problem/343/D", rating = 2100 },
   { platform = "codeforces", problem_key = "593D", title = "Happy Tree Party", url = "https://codeforces.com/problemset/problem/593/D", rating = 2400 },
   { platform = "codeforces", problem_key = "916E", title = "Jamie and Tree", url = "https://codeforces.com/problemset/problem/916/E", rating = 2400 },
+  { platform = "atcoder", problem_key = "abc014_4", title = "閉路", url = "https://atcoder.jp/contests/abc014/tasks/abc014_4", rating = 1856 },
+  { platform = "atcoder", problem_key = "abc294_g", title = "Distance Queries on a Tree", url = "https://atcoder.jp/contests/abc294/tasks/abc294_g", rating = 1702 },
+  { platform = "atcoder", problem_key = "abc133_f", title = "Colorful Tree", url = "https://atcoder.jp/contests/abc133/tasks/abc133_f", rating = 2330 },
 ]
 
 [[sections]]
@@ -1224,6 +1709,8 @@ items = [
   { platform = "luogu", problem_key = "P3242", title = "[HNOI2015]接水果", url = "https://www.luogu.com.cn/problem/P3242" },
   { platform = "codeforces", problem_key = "869E", title = "The Untended Antiquity", url = "https://codeforces.com/problemset/problem/869/E", rating = 2400 },
   { platform = "codeforces", problem_key = "1093E", title = "Intersection of Permutations", url = "https://codeforces.com/problemset/problem/1093/E", rating = 2400 },
+  { platform = "atcoder", problem_key = "abc342_g", title = "Retroactive Range Chmax", url = "https://atcoder.jp/contests/abc342/tasks/abc342_g", rating = 2107 },
+  { platform = "atcoder", problem_key = "abc211_f", title = "Rectilinear Polygons", url = "https://atcoder.jp/contests/abc211/tasks/abc211_f", rating = 2350 },
 ]
 
 [[sections]]
@@ -1237,6 +1724,8 @@ items = [
   { platform = "luogu", problem_key = "P2387", title = "[NOI2014]魔法森林", url = "https://www.luogu.com.cn/problem/P2387" },
   { platform = "codeforces", problem_key = "603E", title = "Pastoral Oddities", url = "https://codeforces.com/problemset/problem/603/E", rating = 3000 },
   { platform = "codeforces", problem_key = "487E", title = "Tourists", url = "https://codeforces.com/problemset/problem/487/E", rating = 3200 },
+  { platform = "atcoder", problem_key = "abc350_g", title = "Mediator", url = "https://atcoder.jp/contests/abc350/tasks/abc350_g", rating = 2058 },
+  { platform = "atcoder", problem_key = "awc0200_n", title = "Currency Conversion Network", url = "https://atcoder.jp/contests/awc0200/tasks/awc0200_n" },
 ]
 
 [[sections]]
@@ -1251,6 +1740,8 @@ items = [
   { platform = "codeforces", problem_key = "707D", title = "Persistent Bookcase", url = "https://codeforces.com/problemset/problem/707/D", rating = 2200 },
   { platform = "codeforces", problem_key = "893F", title = "Subtree Minimum Query", url = "https://codeforces.com/problemset/problem/893/F", rating = 2300 },
   { platform = "codeforces", problem_key = "837G", title = "Functions On The Segments", url = "https://codeforces.com/problemset/problem/837/G", rating = 2500 },
+  { platform = "atcoder", problem_key = "abc273_e", title = "Notebook", url = "https://atcoder.jp/contests/abc273/tasks/abc273_e", rating = 1624 },
+  { platform = "atcoder", problem_key = "abc324_g", title = "Generate Arrays", url = "https://atcoder.jp/contests/abc324/tasks/abc324_g", rating = 2501 },
 ]
 
 [[sections]]
@@ -1261,6 +1752,7 @@ items = [
   { platform = "luogu", problem_key = "P2093", title = "[国家集训队]JZPFAR", url = "https://www.luogu.com.cn/problem/P2093" },
   { platform = "luogu", problem_key = "P4148", title = "简单题", url = "https://www.luogu.com.cn/problem/P4148" },
   { platform = "luogu", problem_key = "P2479", title = "[SDOI2010]捉迷藏", url = "https://www.luogu.com.cn/problem/P2479" },
+  { platform = "atcoder", problem_key = "abc234_h", title = "Enumerate Pairs", url = "https://atcoder.jp/contests/abc234/tasks/abc234_h", rating = 2505 },
 ]
 
 [[sections]]
@@ -1276,6 +1768,9 @@ items = [
   { platform = "codeforces", problem_key = "1638E", title = "Colorful Operations", url = "https://codeforces.com/problemset/problem/1638/E", rating = 2400 },
   { platform = "codeforces", problem_key = "915E", title = "Physical Education Lessons", url = "https://codeforces.com/problemset/problem/915/E", rating = 2300 },
   { platform = "codeforces", problem_key = "558E", title = "A Simple Task", url = "https://codeforces.com/problemset/problem/558/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "abc380_e", title = "1D Bucket Tool", url = "https://atcoder.jp/contests/abc380/tasks/abc380_e", rating = 1230 },
+  { platform = "atcoder", problem_key = "abc255_h", title = "Range Harvest Query", url = "https://atcoder.jp/contests/abc255/tasks/abc255_h", rating = 2430 },
+  { platform = "atcoder", problem_key = "typical90_ac", title = "Long Bricks（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ac" },
 ]
 
 [[sections]]
@@ -1292,6 +1787,15 @@ items = [
   { platform = "codeforces", problem_key = "977E", title = "Cyclic Components", url = "https://codeforces.com/problemset/problem/977/E", rating = 1500 },
   { platform = "codeforces", problem_key = "1176E", title = "Cover it!", url = "https://codeforces.com/problemset/problem/1176/E", rating = 1700 },
   { platform = "codeforces", problem_key = "1037D", title = "Valid BFS?", url = "https://codeforces.com/problemset/problem/1037/D", rating = 1700 },
+  { platform = "atcoder", problem_key = "tessoku_book_bi", title = "Adjacent Vertices", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bi" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_am", title = "Is It Connected?", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_am" },
+  { platform = "atcoder", problem_key = "abc284_c", title = "Count Connected Components", url = "https://atcoder.jp/contests/abc284/tasks/abc284_c", rating = 108 },
+  { platform = "atcoder", problem_key = "abc292_d", title = "Unicyclic Components", url = "https://atcoder.jp/contests/abc292/tasks/abc292_d", rating = 579 },
+  { platform = "atcoder", problem_key = "abc311_c", title = "Find it!", url = "https://atcoder.jp/contests/abc311/tasks/abc311_c", rating = 448 },
+  { platform = "atcoder", problem_key = "abc204_c", title = "Tour", url = "https://atcoder.jp/contests/abc204/tasks/abc204_c", rating = 629 },
+  { platform = "atcoder", problem_key = "typical90_bz", title = "Easy Graph Problem（★2）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_bz" },
+  { platform = "atcoder", problem_key = "abc277_c", title = "Ladder Takahashi", url = "https://atcoder.jp/contests/abc277/tasks/abc277_c", rating = 540 },
+  { platform = "atcoder", problem_key = "abc251_f", title = "Two Spanning Trees", url = "https://atcoder.jp/contests/abc251/tasks/abc251_f", rating = 1703 },
 ]
 
 [[sections]]
@@ -1312,6 +1816,18 @@ items = [
   { platform = "codeforces", problem_key = "59E", title = "Shortest Path", url = "https://codeforces.com/problemset/problem/59/E", rating = 2000 },
   { platform = "codeforces", problem_key = "938D", title = "Buy a Ticket", url = "https://codeforces.com/problemset/problem/938/D", rating = 2000 },
   { platform = "codeforces", problem_key = "567E", title = "President and Roads", url = "https://codeforces.com/problemset/problem/567/E", rating = 2200 },
+  { platform = "atcoder", problem_key = "tessoku_book_bl", title = "Shortest Path 2", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bl" },
+  { platform = "atcoder", problem_key = "tessoku_book_ek", title = "Shortest Path with Restoration", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_ek" },
+  { platform = "atcoder", problem_key = "typical90_m", title = "Passing（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_m" },
+  { platform = "atcoder", problem_key = "abc079_d", title = "Wall", url = "https://atcoder.jp/contests/abc079/tasks/abc079_d", rating = 949 },
+  { platform = "atcoder", problem_key = "abc012_4", title = "バスと避けられない運命", url = "https://atcoder.jp/contests/abc012/tasks/abc012_4", rating = 1166 },
+  { platform = "atcoder", problem_key = "abc340_d", title = "Super Takahashi Bros.", url = "https://atcoder.jp/contests/abc340/tasks/abc340_d", rating = 784 },
+  { platform = "atcoder", problem_key = "abc362_d", title = "Shortest Path 3", url = "https://atcoder.jp/contests/abc362/tasks/abc362_d", rating = 634 },
+  { platform = "atcoder", problem_key = "abc191_e", title = "Come Back Quickly", url = "https://atcoder.jp/contests/abc191/tasks/abc191_e", rating = 1323 },
+  { platform = "atcoder", problem_key = "abc208_d", title = "Shortest Path Queries 2", url = "https://atcoder.jp/contests/abc208/tasks/abc208_d", rating = 1190 },
+  { platform = "atcoder", problem_key = "abc237_e", title = "Skiing", url = "https://atcoder.jp/contests/abc237/tasks/abc237_e", rating = 1208 },
+  { platform = "atcoder", problem_key = "abc252_e", title = "Road Reduction", url = "https://atcoder.jp/contests/abc252/tasks/abc252_e", rating = 1294 },
+  { platform = "atcoder", problem_key = "abc204_e", title = "Rush Hour 2", url = "https://atcoder.jp/contests/abc204/tasks/abc204_e", rating = 1710 },
 ]
 
 [[sections]]
@@ -1326,6 +1842,9 @@ items = [
   { platform = "luogu", problem_key = "P5018", title = "对称二叉树", url = "https://www.luogu.com.cn/problem/P5018" },
   { platform = "codeforces", problem_key = "797D", title = "Broken BST", url = "https://codeforces.com/problemset/problem/797/D", rating = 2100 },
   { platform = "codeforces", problem_key = "1535D", title = "Playoff Tournament", url = "https://codeforces.com/problemset/problem/1535/D", rating = 1800 },
+  { platform = "atcoder", problem_key = "abc243_d", title = "Moves on Binary Tree", url = "https://atcoder.jp/contests/abc243/tasks/abc243_d", rating = 758 },
+  { platform = "atcoder", problem_key = "abc321_e", title = "Complete Binary Tree", url = "https://atcoder.jp/contests/abc321/tasks/abc321_e", rating = 1627 },
+  { platform = "atcoder", problem_key = "abc255_f", title = "Pre-order and In-order", url = "https://atcoder.jp/contests/abc255/tasks/abc255_f", rating = 1797 },
 ]
 
 [[sections]]
@@ -1340,6 +1859,10 @@ items = [
   { platform = "codeforces", problem_key = "1083A", title = "The Fair Nut and the Best Path", url = "https://codeforces.com/problemset/problem/1083/A", rating = 1800 },
   { platform = "codeforces", problem_key = "1294F", title = "Three Paths on a Tree", url = "https://codeforces.com/problemset/problem/1294/F", rating = 2000 },
   { platform = "codeforces", problem_key = "592D", title = "Super M", url = "https://codeforces.com/problemset/problem/592/D", rating = 2200 },
+  { platform = "atcoder", problem_key = "typical90_c", title = "Longest Circular Road（★4）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_c" },
+  { platform = "atcoder", problem_key = "abc361_e", title = "Tree and Hamilton Path 2", url = "https://atcoder.jp/contests/abc361/tasks/abc361_e", rating = 1213 },
+  { platform = "atcoder", problem_key = "abc221_f", title = "Diameter set", url = "https://atcoder.jp/contests/abc221/tasks/abc221_f", rating = 2093 },
+  { platform = "atcoder", problem_key = "abc267_f", title = "Exactly K Steps", url = "https://atcoder.jp/contests/abc267/tasks/abc267_f", rating = 1939 },
 ]
 
 [[sections]]
@@ -1355,6 +1878,9 @@ items = [
   { platform = "codeforces", problem_key = "1304E", title = "1-Trees and Queries", url = "https://codeforces.com/problemset/problem/1304/E", rating = 2000 },
   { platform = "codeforces", problem_key = "519E", title = "A and B and Lecture Rooms", url = "https://codeforces.com/problemset/problem/519/E", rating = 2100 },
   { platform = "codeforces", problem_key = "1062E", title = "Company", url = "https://codeforces.com/problemset/problem/1062/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "abc014_4", title = "閉路", url = "https://atcoder.jp/contests/abc014/tasks/abc014_4", rating = 1856 },
+  { platform = "atcoder", problem_key = "abc294_g", title = "Distance Queries on a Tree", url = "https://atcoder.jp/contests/abc294/tasks/abc294_g", rating = 1702 },
+  { platform = "atcoder", problem_key = "abc133_f", title = "Colorful Tree", url = "https://atcoder.jp/contests/abc133/tasks/abc133_f", rating = 2330 },
 ]
 
 [[sections]]
@@ -1371,6 +1897,15 @@ items = [
   { platform = "codeforces", problem_key = "1245D", title = "Shichikuji and Power Grid", url = "https://codeforces.com/problemset/problem/1245/D", rating = 1900 },
   { platform = "codeforces", problem_key = "1513D", title = "GCD and MST", url = "https://codeforces.com/problemset/problem/1513/D", rating = 2000 },
   { platform = "codeforces", problem_key = "1108F", title = "MST Unification", url = "https://codeforces.com/problemset/problem/1108/F", rating = 2100 },
+  { platform = "atcoder", problem_key = "tessoku_book_bo", title = "MST (Minimum Spanning Tree)", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bo" },
+  { platform = "atcoder", problem_key = "tessoku_book_en", title = "Max MST", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_en" },
+  { platform = "atcoder", problem_key = "typical90_aw", title = "Flip Digits 2（★6）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_aw" },
+  { platform = "atcoder", problem_key = "arc076_b", title = "Built?", url = "https://atcoder.jp/contests/abc065/tasks/arc076_b", rating = 1615 },
+  { platform = "atcoder", problem_key = "abc214_d", title = "Sum of Maximum Weights", url = "https://atcoder.jp/contests/abc214/tasks/abc214_d", rating = 1341 },
+  { platform = "atcoder", problem_key = "abc235_e", title = "MST + 1", url = "https://atcoder.jp/contests/abc235/tasks/abc235_e", rating = 1304 },
+  { platform = "atcoder", problem_key = "abc270_f", title = "Transportation", url = "https://atcoder.jp/contests/abc270/tasks/abc270_f", rating = 1834 },
+  { platform = "atcoder", problem_key = "abc282_e", title = "Choose Two and Eat One", url = "https://atcoder.jp/contests/abc282/tasks/abc282_e", rating = 1604 },
+  { platform = "atcoder", problem_key = "abc355_f", title = "MST Query", url = "https://atcoder.jp/contests/abc355/tasks/abc355_f", rating = 1924 },
 ]
 
 [[sections]]
@@ -1389,6 +1924,12 @@ items = [
   { platform = "codeforces", problem_key = "1572A", title = "Book", url = "https://codeforces.com/problemset/problem/1572/A", rating = 1800 },
   { platform = "codeforces", problem_key = "1385E", title = "Directing Edges", url = "https://codeforces.com/problemset/problem/1385/E", rating = 2000 },
   { platform = "codeforces", problem_key = "825E", title = "Minimal Labels", url = "https://codeforces.com/problemset/problem/825/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "abc223_d", title = "Restricted Permutation", url = "https://atcoder.jp/contests/abc223/tasks/abc223_d", rating = 1069 },
+  { platform = "atcoder", problem_key = "abc291_e", title = "Find Permutation", url = "https://atcoder.jp/contests/abc291/tasks/abc291_e", rating = 1069 },
+  { platform = "atcoder", problem_key = "abc315_e", title = "Prerequisites", url = "https://atcoder.jp/contests/abc315/tasks/abc315_e", rating = 921 },
+  { platform = "atcoder", problem_key = "abc285_d", title = "Change Usernames", url = "https://atcoder.jp/contests/abc285/tasks/abc285_d", rating = 663 },
+  { platform = "atcoder", problem_key = "abc216_d", title = "Pair of Balls", url = "https://atcoder.jp/contests/abc216/tasks/abc216_d", rating = 1039 },
+  { platform = "atcoder", problem_key = "dp_g", title = "Longest Path", url = "https://atcoder.jp/contests/dp/tasks/dp_g" },
 ]
 
 [[sections]]
@@ -1400,6 +1941,11 @@ items = [
   { platform = "luogu", problem_key = "P1250", title = "种树", url = "https://www.luogu.com.cn/problem/P1250" },
   { platform = "luogu", problem_key = "P3275", title = "[SCOI2011]糖果", url = "https://www.luogu.com.cn/problem/P3275" },
   { platform = "luogu", problem_key = "P2294", title = "[HNOI2005]狡猾的商人", url = "https://www.luogu.com.cn/problem/P2294" },
+  { platform = "atcoder", problem_key = "abc373_d", title = "Hidden Weights", url = "https://atcoder.jp/contests/abc373/tasks/abc373_d", rating = 765 },
+  { platform = "atcoder", problem_key = "arc090_b", title = "People on a Line", url = "https://atcoder.jp/contests/abc087/tasks/arc090_b", rating = 1452 },
+  { platform = "atcoder", problem_key = "abc328_f", title = "Good Set Query", url = "https://atcoder.jp/contests/abc328/tasks/abc328_f", rating = 1477 },
+  { platform = "atcoder", problem_key = "abc216_g", title = "01Sequence", url = "https://atcoder.jp/contests/abc216/tasks/abc216_g", rating = 1963 },
+  { platform = "atcoder", problem_key = "abc404_g", title = "Specified Range Sums", url = "https://atcoder.jp/contests/abc404/tasks/abc404_g", rating = 1894 },
 ]
 
 [[sections]]
@@ -1418,6 +1964,13 @@ items = [
   { platform = "codeforces", problem_key = "999E", title = "Reachability from the Capital", url = "https://codeforces.com/problemset/problem/999/E", rating = 2000 },
   { platform = "codeforces", problem_key = "1547G", title = "How Many Paths?", url = "https://codeforces.com/problemset/problem/1547/G", rating = 2100 },
   { platform = "codeforces", problem_key = "894E", title = "Ralph and Mushrooms", url = "https://codeforces.com/problemset/problem/894/E", rating = 2100 },
+  { platform = "atcoder", problem_key = "practice2_g", title = "SCC", url = "https://atcoder.jp/contests/practice2/tasks/practice2_g" },
+  { platform = "atcoder", problem_key = "typical90_u", title = "Come Back in One Piece（★5）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_u" },
+  { platform = "atcoder", problem_key = "abc245_f", title = "Endless Walk", url = "https://atcoder.jp/contests/abc245/tasks/abc245_f", rating = 1451 },
+  { platform = "atcoder", problem_key = "abc296_e", title = "Transition Game", url = "https://atcoder.jp/contests/abc296/tasks/abc296_e", rating = 1285 },
+  { platform = "atcoder", problem_key = "abc357_e", title = "Reachability in Functional Graph", url = "https://atcoder.jp/contests/abc357/tasks/abc357_e", rating = 1295 },
+  { platform = "atcoder", problem_key = "abc285_d", title = "Change Usernames", url = "https://atcoder.jp/contests/abc285/tasks/abc285_d", rating = 663 },
+  { platform = "atcoder", problem_key = "abc256_e", title = "Takahashi's Anguish", url = "https://atcoder.jp/contests/abc256/tasks/abc256_e", rating = 1224 },
 ]
 
 [[sections]]
@@ -1435,6 +1988,13 @@ items = [
   { platform = "codeforces", problem_key = "1702E", title = "Split Into Two Sets", url = "https://codeforces.com/problemset/problem/1702/E", rating = 1600 },
   { platform = "codeforces", problem_key = "489B", title = "BerSU Ball", url = "https://codeforces.com/problemset/problem/489/B", rating = 1200 },
   { platform = "codeforces", problem_key = "1423B", title = "Valuable Paper", url = "https://codeforces.com/problemset/problem/1423/B", rating = 1900 },
+  { platform = "atcoder", problem_key = "math_and_algorithm_ao", title = "Bipartite Graph", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_ao" },
+  { platform = "atcoder", problem_key = "tessoku_book_bq", title = "Bipartite Matching", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bq" },
+  { platform = "atcoder", problem_key = "abc327_d", title = "Good Tuple Problem", url = "https://atcoder.jp/contests/abc327/tasks/abc327_d", rating = 709 },
+  { platform = "atcoder", problem_key = "abc282_d", title = "Make Bipartite 2", url = "https://atcoder.jp/contests/abc282/tasks/abc282_d", rating = 1154 },
+  { platform = "atcoder", problem_key = "arc092_a", title = "2D Plane 2N Points", url = "https://atcoder.jp/contests/abc091/tasks/arc092_a", rating = 1268 },
+  { platform = "atcoder", problem_key = "typical90_by", title = "Planes on a 2D Plane（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_by" },
+  { platform = "atcoder", problem_key = "abc373_g", title = "No Cross Matching", url = "https://atcoder.jp/contests/abc373/tasks/abc373_g", rating = 2377 },
 ]
 
 [[sections]]
@@ -1452,6 +2012,12 @@ items = [
   { platform = "codeforces", problem_key = "498C", title = "Array and Operations", url = "https://codeforces.com/problemset/problem/498/C", rating = 2100 },
   { platform = "codeforces", problem_key = "653D", title = "Delivery Bears", url = "https://codeforces.com/problemset/problem/653/D", rating = 2200 },
   { platform = "codeforces", problem_key = "808F", title = "Card Game", url = "https://codeforces.com/problemset/problem/808/F", rating = 2400 },
+  { platform = "atcoder", problem_key = "practice2_d", title = "Maxflow", url = "https://atcoder.jp/contests/practice2/tasks/practice2_d" },
+  { platform = "atcoder", problem_key = "tessoku_book_bp", title = "Maximum Flow", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bp" },
+  { platform = "atcoder", problem_key = "tessoku_book_bq", title = "Bipartite Matching", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_bq" },
+  { platform = "atcoder", problem_key = "typical90_by", title = "Planes on a 2D Plane（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_by" },
+  { platform = "atcoder", problem_key = "abc401_g", title = "Push Simultaneously", url = "https://atcoder.jp/contests/abc401/tasks/abc401_g", rating = 2022 },
+  { platform = "atcoder", problem_key = "abc205_f", title = "Grid and Tokens", url = "https://atcoder.jp/contests/abc205/tasks/abc205_f", rating = 2088 },
 ]
 
 [[sections]]
@@ -1467,6 +2033,12 @@ items = [
   { platform = "codeforces", problem_key = "311E", title = "Biologist", url = "https://codeforces.com/problemset/problem/311/E", rating = 2300 },
   { platform = "codeforces", problem_key = "1082G", title = "Petya and Graph", url = "https://codeforces.com/problemset/problem/1082/G", rating = 2400 },
   { platform = "codeforces", problem_key = "1473F", title = "Strange Set", url = "https://codeforces.com/problemset/problem/1473/F", rating = 2700 },
+  { platform = "atcoder", problem_key = "typical90_an", title = "Get More Money（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_an" },
+  { platform = "atcoder", problem_key = "abc193_f", title = "Zebraness", url = "https://atcoder.jp/contests/abc193/tasks/abc193_f", rating = 2475 },
+  { platform = "atcoder", problem_key = "abc225_g", title = "X", url = "https://atcoder.jp/contests/abc225/tasks/abc225_g", rating = 2566 },
+  { platform = "atcoder", problem_key = "abc259_g", title = "Grid Card Game", url = "https://atcoder.jp/contests/abc259/tasks/abc259_g", rating = 2428 },
+  { platform = "atcoder", problem_key = "arc085_a", title = "HSI", url = "https://atcoder.jp/contests/arc085/tasks/arc085_a", rating = 752 },
+  { platform = "atcoder", problem_key = "abc401_g", title = "Push Simultaneously", url = "https://atcoder.jp/contests/abc401/tasks/abc401_g", rating = 2022 },
 ]
 
 [[sections]]
@@ -1482,6 +2054,11 @@ items = [
   { platform = "codeforces", problem_key = "237E", title = "Build String", url = "https://codeforces.com/problemset/problem/237/E", rating = 2000 },
   { platform = "codeforces", problem_key = "863F", title = "Almost Permutation", url = "https://codeforces.com/problemset/problem/863/F", rating = 2200 },
   { platform = "codeforces", problem_key = "277E", title = "Binary Tree on Plane", url = "https://codeforces.com/problemset/problem/277/E", rating = 2400 },
+  { platform = "atcoder", problem_key = "practice2_e", title = "MinCostFlow", url = "https://atcoder.jp/contests/practice2/tasks/practice2_e" },
+  { platform = "atcoder", problem_key = "acl1_c", title = "Moving Pieces", url = "https://atcoder.jp/contests/acl1/tasks/acl1_c", rating = 1983 },
+  { platform = "atcoder", problem_key = "abc247_g", title = "Dream Team", url = "https://atcoder.jp/contests/abc247/tasks/abc247_g", rating = 2159 },
+  { platform = "atcoder", problem_key = "arc137_e", title = "Bakery", url = "https://atcoder.jp/contests/arc137/tasks/arc137_e", rating = 3034 },
+  { platform = "atcoder", problem_key = "abc486_g", title = "Automaton Testing", url = "https://atcoder.jp/contests/abc486/tasks/abc486_g", rating = 2573 },
 ]
 
 [[sections]]
@@ -1494,6 +2071,8 @@ items = [
   { platform = "luogu", problem_key = "P4043", title = "[AHOI2014/JSOI2014]支线剧情", url = "https://www.luogu.com.cn/problem/P4043" },
   { platform = "codeforces", problem_key = "1009G", title = "Allowed Letters", url = "https://codeforces.com/problemset/problem/1009/G", rating = 2400 },
   { platform = "codeforces", problem_key = "704D", title = "Captain America", url = "https://codeforces.com/problemset/problem/704/D", rating = 3100 },
+  { platform = "atcoder", problem_key = "abc285_g", title = "Tatami", url = "https://atcoder.jp/contests/abc285/tasks/abc285_g", rating = 2566 },
+  { platform = "atcoder", problem_key = "arc137_e", title = "Bakery", url = "https://atcoder.jp/contests/arc137/tasks/arc137_e", rating = 3034 },
 ]
 
 [[sections]]
@@ -1510,6 +2089,9 @@ items = [
   { platform = "codeforces", problem_key = "1635E", title = "Cars", url = "https://codeforces.com/problemset/problem/1635/E", rating = 2200 },
   { platform = "codeforces", problem_key = "875E", title = "Delivery Club", url = "https://codeforces.com/problemset/problem/875/E", rating = 2600 },
   { platform = "codeforces", problem_key = "1215F", title = "Radio Stations", url = "https://codeforces.com/problemset/problem/1215/F", rating = 2700 },
+  { platform = "atcoder", problem_key = "practice2_h", title = "Two SAT", url = "https://atcoder.jp/contests/practice2/tasks/practice2_h" },
+  { platform = "atcoder", problem_key = "abc210_f", title = "Coprime Solitaire", url = "https://atcoder.jp/contests/abc210/tasks/abc210_f", rating = 2632 },
+  { platform = "atcoder", problem_key = "abc396_g", title = "Flip Row or Col", url = "https://atcoder.jp/contests/abc396/tasks/abc396_g", rating = 2195 },
 ]
 
 [[sections]]
@@ -1525,6 +2107,8 @@ items = [
   { platform = "codeforces", problem_key = "342E", title = "Xenia and Tree", url = "https://codeforces.com/problemset/problem/342/E", rating = 2400 },
   { platform = "codeforces", problem_key = "914E", title = "Palindromes in a Tree", url = "https://codeforces.com/problemset/problem/914/E", rating = 2400 },
   { platform = "codeforces", problem_key = "293E", title = "Close Vertices", url = "https://codeforces.com/problemset/problem/293/E", rating = 2700 },
+  { platform = "atcoder", problem_key = "abc291_h", title = "Balanced Tree", url = "https://atcoder.jp/contests/abc291/tasks/abc291_h", rating = 2097 },
+  { platform = "atcoder", problem_key = "abc362_f", title = "Perfect Matching on a Tree", url = "https://atcoder.jp/contests/abc362/tasks/abc362_f", rating = 2186 },
 ]
 
 [[sections]]
@@ -1537,6 +2121,9 @@ items = [
   { platform = "luogu", problem_key = "P5439", title = "【XR-2】永恒", url = "https://www.luogu.com.cn/problem/P5439" },
   { platform = "codeforces", problem_key = "613D", title = "Kingdom and its Cities", url = "https://codeforces.com/problemset/problem/613/D", rating = 2800 },
   { platform = "codeforces", problem_key = "809E", title = "Surprise me!", url = "https://codeforces.com/problemset/problem/809/E", rating = 3100 },
+  { platform = "atcoder", problem_key = "typical90_ai", title = "Preserve Connectivity（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ai" },
+  { platform = "atcoder", problem_key = "abc340_g", title = "Leaf Color", url = "https://atcoder.jp/contests/abc340/tasks/abc340_g", rating = 2401 },
+  { platform = "atcoder", problem_key = "abc359_g", title = "Sum of Tree Distance", url = "https://atcoder.jp/contests/abc359/tasks/abc359_g", rating = 2099 },
 ]
 
 [[sections]]
@@ -1548,6 +2135,8 @@ items = [
   { platform = "luogu", problem_key = "P3317", title = "[SDOI2014]重建", url = "https://www.luogu.com.cn/problem/P3317" },
   { platform = "luogu", problem_key = "P6178", title = "〖模板〗Matrix-Tree 定理", url = "https://www.luogu.com.cn/problem/P6178" },
   { platform = "codeforces", problem_key = "156D", title = "Clues", url = "https://codeforces.com/problemset/problem/156/D", rating = 2500 },
+  { platform = "atcoder", problem_key = "jsc2021_g", title = "Spanning Tree", url = "https://atcoder.jp/contests/jsc2021/tasks/jsc2021_g", rating = 2451 },
+  { platform = "atcoder", problem_key = "agc060_f", title = "Spanning Trees of Interval Graph", url = "https://atcoder.jp/contests/agc060/tasks/agc060_f" },
 ]
 
 [[sections]]
@@ -1561,6 +2150,10 @@ items = [
   { platform = "codeforces", problem_key = "166B", title = "Polygons", url = "https://codeforces.com/problemset/problem/166/B", rating = 2100 },
   { platform = "codeforces", problem_key = "605C", title = "Freelancer's Dreams", url = "https://codeforces.com/problemset/problem/605/C", rating = 2400 },
   { platform = "codeforces", problem_key = "70D", title = "Professor's task", url = "https://codeforces.com/problemset/problem/70/D", rating = 2700 },
+  { platform = "atcoder", problem_key = "abc266_c", title = "Convex Quadrilateral", url = "https://atcoder.jp/contests/abc266/tasks/abc266_c", rating = 516 },
+  { platform = "atcoder", problem_key = "abc296_g", title = "Polygon and Points", url = "https://atcoder.jp/contests/abc296/tasks/abc296_g", rating = 2241 },
+  { platform = "atcoder", problem_key = "typical90_ao", title = "Piles in AtCoder Farm（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ao" },
+  { platform = "atcoder", problem_key = "math_and_algorithm_bu", title = "Polygon and Point", url = "https://atcoder.jp/contests/math-and-algorithm/tasks/math_and_algorithm_bu" },
 ]
 
 [[sections]]
@@ -1572,6 +2165,7 @@ items = [
   { platform = "luogu", problem_key = "P4166", title = "[SCOI2007] 最大土地面积", url = "https://www.luogu.com.cn/problem/P4166" },
   { platform = "luogu", problem_key = "P3187", title = "[HNOI2007]最小矩形覆盖", url = "https://www.luogu.com.cn/problem/P3187" },
   { platform = "codeforces", problem_key = "1578F", title = "Framing Pictures", url = "https://codeforces.com/problemset/problem/1578/F", rating = 2900 },
+  { platform = "atcoder", problem_key = "abc250_f", title = "One Fourth", url = "https://atcoder.jp/contests/abc250/tasks/abc250_f", rating = 2044 },
 ]
 
 [[sections]]
@@ -1584,6 +2178,7 @@ items = [
   { platform = "luogu", problem_key = "P3297", title = "[SDOI2013]逃考", url = "https://www.luogu.com.cn/problem/P3297" },
   { platform = "codeforces", problem_key = "104736H", title = "Health in Hazard", url = "https://codeforces.com/gym/104736/problem/H" },
   { platform = "codeforces", problem_key = "103202A", title = "The Grand Tournament", url = "https://codeforces.com/gym/103202/problem/A" },
+  { platform = "atcoder", problem_key = "scpc2026_div1_e", title = "I Wanna be The Prism", url = "https://atcoder.jp/contests/scpc2026-div1/tasks/scpc2026_div1_e" },
 ]
 
 [[sections]]
@@ -1594,6 +2189,10 @@ items = [
   { platform = "luogu", problem_key = "P3878", title = "[TJOI2010]分金币", url = "https://www.luogu.com.cn/problem/P3878" },
   { platform = "luogu", problem_key = "P1337", title = "[JSOI2004]平衡点 / 吊打XXX", url = "https://www.luogu.com.cn/problem/P1337" },
   { platform = "luogu", problem_key = "P5544", title = "[JSOI2016] 炸弹攻击1", url = "https://www.luogu.com.cn/problem/P5544" },
+  { platform = "atcoder", problem_key = "tessoku_book_at", title = "Heuristic 1", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_at" },
+  { platform = "atcoder", problem_key = "tessoku_book_aw", title = "Heuristic 2", url = "https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_aw" },
+  { platform = "atcoder", problem_key = "ahc001_a", title = "AtCoder Ad", url = "https://atcoder.jp/contests/ahc001/tasks/ahc001_a" },
+  { platform = "atcoder", problem_key = "intro_heuristics_a", title = "AtCoder Contest Scheduling", url = "https://atcoder.jp/contests/intro-heuristics/tasks/intro_heuristics_a" },
 ]
 
 [[sections]]
@@ -1605,6 +2204,8 @@ items = [
   { platform = "luogu", problem_key = "P4377", title = "[USACO18OPEN]Talent Show", url = "https://www.luogu.com.cn/problem/P4377" },
   { platform = "luogu", problem_key = "P3705", title = "[SDOI2017]新生舞会", url = "https://www.luogu.com.cn/problem/P3705" },
   { platform = "luogu", problem_key = "P4322", title = "[JSOI2016]最佳团体", url = "https://www.luogu.com.cn/problem/P4322" },
+  { platform = "atcoder", problem_key = "abc034_d", title = "食塩水", url = "https://atcoder.jp/contests/abc034/tasks/abc034_d", rating = 1549 },
+  { platform = "atcoder", problem_key = "abc324_f", title = "Beautiful Path", url = "https://atcoder.jp/contests/abc324/tasks/abc324_f", rating = 1815 },
 ]
 
 [[sections]]
@@ -1619,6 +2220,8 @@ items = [
   { platform = "codeforces", problem_key = "1045G", title = "AI robots", url = "https://codeforces.com/problemset/problem/1045/G", rating = 2200 },
   { platform = "codeforces", problem_key = "848C", title = "Goodbye Souvenir", url = "https://codeforces.com/problemset/problem/848/C", rating = 2600 },
   { platform = "codeforces", problem_key = "1093E", title = "Intersection of Permutations", url = "https://codeforces.com/problemset/problem/1093/E", rating = 2400 },
+  { platform = "atcoder", problem_key = "abc231_f", title = "Jealous Two", url = "https://atcoder.jp/contests/abc231/tasks/abc231_f", rating = 1580 },
+  { platform = "atcoder", problem_key = "abc309_f", title = "Box in Box", url = "https://atcoder.jp/contests/abc309/tasks/abc309_f", rating = 1619 },
 ]
 
 [[sections]]
@@ -1630,6 +2233,9 @@ items = [
   { platform = "luogu", problem_key = "P2617", title = "Dynamic Rankings", url = "https://www.luogu.com.cn/problem/P2617" },
   { platform = "luogu", problem_key = "P4602", title = "[CTSC2018]混合果汁", url = "https://www.luogu.com.cn/problem/P4602" },
   { platform = "codeforces", problem_key = "1706E", title = "Qpwoeirut and Vertices", url = "https://codeforces.com/problemset/problem/1706/E", rating = 2300 },
+  { platform = "atcoder", problem_key = "agc002_d", title = "Stamp Rally", url = "https://atcoder.jp/contests/agc002/tasks/agc002_d", rating = 2514 },
+  { platform = "atcoder", problem_key = "abc394_g", title = "Dense Buildings", url = "https://atcoder.jp/contests/abc394/tasks/abc394_g", rating = 2031 },
+  { platform = "atcoder", problem_key = "abc233_h", title = "Manhattan Christmas Tree", url = "https://atcoder.jp/contests/abc233/tasks/abc233_h", rating = 2530 },
 ]
 
 [[sections]]
@@ -1649,6 +2255,9 @@ items = [
   { platform = "codeforces", problem_key = "375D", title = "Tree and Queries", url = "https://codeforces.com/problemset/problem/375/D", rating = 2400 },
   { platform = "codeforces", problem_key = "1000F", title = "One Occurrence", url = "https://codeforces.com/problemset/problem/1000/F", rating = 2400 },
   { platform = "codeforces", problem_key = "940F", title = "Machine Learning", url = "https://codeforces.com/problemset/problem/940/F", rating = 2600 },
+  { platform = "atcoder", problem_key = "abc242_g", title = "Range Pairing Query", url = "https://atcoder.jp/contests/abc242/tasks/abc242_g", rating = 1828 },
+  { platform = "atcoder", problem_key = "abc293_g", title = "Triple Index", url = "https://atcoder.jp/contests/abc293/tasks/abc293_g", rating = 1753 },
+  { platform = "atcoder", problem_key = "abc384_g", title = "Abs Sum", url = "https://atcoder.jp/contests/abc384/tasks/abc384_g", rating = 2343 },
 ]
 
 [[sections]]
@@ -1662,6 +2271,11 @@ items = [
   { platform = "codeforces", problem_key = "1807F", title = "Bouncy Ball", url = "https://codeforces.com/problemset/problem/1807/F", rating = 1700 },
   { platform = "codeforces", problem_key = "1835B", title = "Lottery", url = "https://codeforces.com/problemset/problem/1835/B", rating = 2500 },
   { platform = "codeforces", problem_key = "1575A", title = "Another Sorting Problem", url = "https://codeforces.com/problemset/problem/1575/A", rating = 1100 },
+  { platform = "atcoder", problem_key = "abc353_d", title = "Another Sigma Problem", url = "https://atcoder.jp/contests/abc353/tasks/abc353_d", rating = 844 },
+  { platform = "atcoder", problem_key = "abc398_d", title = "Bonfire", url = "https://atcoder.jp/contests/abc398/tasks/abc398_d", rating = 746 },
+  { platform = "atcoder", problem_key = "abc421_d", title = "RLE Moving", url = "https://atcoder.jp/contests/abc421/tasks/abc421_d", rating = 1321 },
+  { platform = "atcoder", problem_key = "abc232_d", title = "Weak Takahashi", url = "https://atcoder.jp/contests/abc232/tasks/abc232_d", rating = 539 },
+  { platform = "atcoder", problem_key = "abc390_d", title = "Stone XOR", url = "https://atcoder.jp/contests/abc390/tasks/abc390_d", rating = 1607 },
 ]
 
 [[sections]]
@@ -1673,6 +2287,8 @@ items = [
   { platform = "luogu", problem_key = "P3614", title = "yyy棋 II", url = "https://www.luogu.com.cn/problem/P3614" },
   { platform = "luogu", problem_key = "P3640", title = "[APIO2013]出题人", url = "https://www.luogu.com.cn/problem/P3640" },
   { platform = "luogu", problem_key = "P5402", title = "[CTS2019]无处安放", url = "https://www.luogu.com.cn/problem/P5402" },
+  { platform = "atcoder", problem_key = "pakencamp_2020_day1_j", title = "Output-only", url = "https://atcoder.jp/contests/pakencamp-2020-day1/tasks/pakencamp_2020_day1_j" },
+  { platform = "atcoder", problem_key = "pakencamp_2022_day3_e", title = "Output-only", url = "https://atcoder.jp/contests/pakencamp-2022-day3/tasks/pakencamp_2022_day3_e" },
 ]
 
 [[sections]]
@@ -1693,4 +2309,12 @@ items = [
   { platform = "codeforces", problem_key = "1934C", title = "Find a Mine", url = "https://codeforces.com/problemset/problem/1934/C", rating = 1700 },
   { platform = "codeforces", problem_key = "1534D", title = "Lost Tree", url = "https://codeforces.com/problemset/problem/1534/D", rating = 1800 },
   { platform = "codeforces", problem_key = "1479A", title = "Searching Local Minimum", url = "https://codeforces.com/problemset/problem/1479/A", rating = 1700 },
+  { platform = "atcoder", problem_key = "abc019_4", title = "高橋くんと木の直径", url = "https://atcoder.jp/contests/abc019/tasks/abc019_4", rating = 1378 },
+  { platform = "atcoder", problem_key = "abc269_e", title = "Last Rook", url = "https://atcoder.jp/contests/abc269/tasks/abc269_e", rating = 1030 },
+  { platform = "atcoder", problem_key = "abc299_d", title = "Find by Query", url = "https://atcoder.jp/contests/abc299/tasks/abc299_d", rating = 684 },
+  { platform = "atcoder", problem_key = "abc305_f", title = "Dungeon Explore", url = "https://atcoder.jp/contests/abc305/tasks/abc305_f", rating = 1420 },
+  { platform = "atcoder", problem_key = "abc337_e", title = "Bad Juice", url = "https://atcoder.jp/contests/abc337/tasks/abc337_e", rating = 1155 },
+  { platform = "atcoder", problem_key = "abc286_f", title = "Guess The Number 2", url = "https://atcoder.jp/contests/abc286/tasks/abc286_f", rating = 1841 },
+  { platform = "atcoder", problem_key = "abc355_e", title = "Guess the Sum", url = "https://atcoder.jp/contests/abc355/tasks/abc355_e", rating = 2299 },
+  { platform = "atcoder", problem_key = "typical90_ba", title = "Discrete Dowsing（★7）", url = "https://atcoder.jp/contests/typical90/tasks/typical90_ba" },
 ]
