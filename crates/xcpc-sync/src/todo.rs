@@ -394,3 +394,128 @@ pub fn list_todo(ws: &Workspace, dir: &Path) -> Result<Vec<TodoItem>> {
         })
         .collect()
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use tempfile::TempDir;
+    use xcpc_domain::{TrainingLogEntry, TrainingLogStatus};
+    use xcpc_plugin::OjSubmission;
+    use xcpc_storage::{Workspace, init_workspace};
+
+    fn row(status: &str, id: &str) -> OjSubmission {
+        OjSubmission {
+            submission_id: id.into(),
+            handle: "test".into(),
+            contest_id: None,
+            problem_index: None,
+            problem_key: "1999A".into(),
+            problem_title: "Example".into(),
+            problem_url: Some("https://codeforces.com/contest/1999/problem/A".into()),
+            raw_rating: Some(1200.0),
+            normalized_rating: None,
+            tags: vec![],
+            verdict: status.into(),
+            language: None,
+            submitted_at: 1,
+        }
+    }
+
+    #[test]
+    fn queue_derives_status_and_removal_preserves_history() {
+        let tmp = TempDir::new().unwrap();
+        let workspace_dir = tmp.path().join("workspace");
+        std::fs::create_dir(&workspace_dir).unwrap();
+        init_workspace(&workspace_dir).unwrap();
+        let ws = Workspace::open(&workspace_dir, false).unwrap();
+        let data = tmp.path().join("data");
+        let mut db = SyncDb::open(&data).unwrap();
+        let url = "https://codeforces.com/problemset/problem/1999/A";
+
+        for url in [url, "https://codeforces.com/contest/1999/problem/A"] {
+            update_todo(
+                &ws,
+                &data,
+                TodoChange::Add {
+                    problem_id: None,
+                    title: None,
+                    url: Some(url.into()),
+                },
+            )
+            .unwrap();
+        }
+        let list = list_todo(&ws, &data).unwrap();
+        assert_eq!(list.len(), 1);
+        assert!(matches!(list[0].status, TodoStatus::Pending));
+
+        let source = ProblemSource {
+            platform: "codeforces".into(),
+            id: "1999A".into(),
+            url: Some(url.into()),
+            difficulty: None,
+        };
+        ws.append_training_log(&TrainingLogEntry::for_problem(
+            "2026-01-01T00:00:00Z",
+            None,
+            Some(source),
+            TrainingLogStatus::Attempted,
+        ))
+        .unwrap();
+        assert!(matches!(
+            list_todo(&ws, &data).unwrap()[0].status,
+            TodoStatus::Attempted
+        ));
+
+        db.upsert_submissions("codeforces", &[row("WA", "1")], "2026-01-01T00:00:00Z")
+            .unwrap();
+        assert!(matches!(
+            list_todo(&ws, &data).unwrap()[0].status,
+            TodoStatus::Failed
+        ));
+        db.upsert_submissions("codeforces", &[row("AC", "2")], "2026-01-01T00:00:00Z")
+            .unwrap();
+        let list = list_todo(&ws, &data).unwrap();
+        assert!(matches!(list[0].status, TodoStatus::Ac));
+        update_todo(
+            &ws,
+            &data,
+            TodoChange::Remove {
+                id: list[0].id.clone(),
+            },
+        )
+        .unwrap();
+        assert!(list_todo(&ws, &data).unwrap().is_empty());
+        assert_eq!(ws.read_training_logs().unwrap().len(), 1);
+        assert_eq!(db.list_submissions(None).unwrap().len(), 2);
+    }
+
+    #[test]
+    fn queue_is_workspace_scoped_and_read_only() {
+        let tmp = TempDir::new().unwrap();
+        init_workspace(tmp.path()).unwrap();
+        let ws = Workspace::open(tmp.path(), false).unwrap();
+        let data = TempDir::new().unwrap();
+        update_todo(
+            &ws,
+            data.path(),
+            TodoChange::Add {
+                problem_id: None,
+                title: Some("Practice".into()),
+                url: None,
+            },
+        )
+        .unwrap();
+        let readonly = Workspace::open(tmp.path(), true).unwrap();
+        assert_eq!(list_todo(&readonly, data.path()).unwrap().len(), 1);
+        assert!(
+            update_todo(
+                &readonly,
+                data.path(),
+                TodoChange::Remove {
+                    id: "title:practice".into(),
+                }
+            )
+            .is_err()
+        );
+    }
+}
