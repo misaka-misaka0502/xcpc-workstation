@@ -1,5 +1,5 @@
 // Training space shell (Phase 4B+ / Phase 6D §8.4):
-// 52pt `SpaceTabs` (Phase 9D G-1) with underline tabs (Overview | Contests | Submissions | Editorials) on the left,
+// 52pt `SpaceTabs` (Phase 9D G-1) with underline tabs (Overview | Progression | Contests | Submissions | Editorials | To Do) on the left,
 // Overview-only time-range pill Segmented, spinning Sync IconBtn (last-synced in tooltip only),
 // and primary Manual Log ("记一题") button on the right.
 
@@ -66,6 +66,7 @@ import {
 import { ProgressionErrorState, ProgressionWarningBar } from "./training/ProgressionNotice";
 import { SkillTreePane } from "./training/SkillTreePane";
 import { SubmissionsTab } from "./training/SubmissionsTab";
+import { TodoTab } from "./training/TodoTab";
 import {
   DEFAULT_EDITORIAL_FILTER,
   registerPlatformDisplayNames,
@@ -876,6 +877,7 @@ export function TrainingView(props: TrainingViewProps) {
     { value: "contests" as const, label: t("training.tab.contests"), testID: "training-tab-contests" },
     { value: "submissions" as const, label: t("training.tab.submissions"), testID: "training-tab-submissions" },
     { value: "editorials" as const, label: t("training.tab.editorials"), testID: "training-tab-editorials" },
+    { value: "todo" as const, label: t("training.tab.todo"), testID: "training-tab-todo" },
   ]);
 
   const progressionSubItems = computed(() => [
@@ -1154,6 +1156,9 @@ export function TrainingView(props: TrainingViewProps) {
             onOpenProblem={props.onOpenProblem}
             onOpenManualLog={() => manualLogOpen.set(true)}
           />
+        </If>
+        <If when={tab() === "todo"}>
+          <TodoTab active={props.active} reloadKey={reloadTick()} onOpenProblem={openProblemStatement} />
         </If>
       </View>
 

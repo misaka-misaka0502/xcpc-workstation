@@ -1300,6 +1300,16 @@ impl AppController {
         self.state.training_achievements_mark_seen()
     }
 
+    /// Lists the active workspace's planned problems and their current status.
+    pub fn training_todo(&self) -> JsonReportResultJs {
+        self.state.training_todo()
+    }
+
+    /// Adds or removes a planned problem in the active workspace.
+    pub fn training_todo_update(&self, request: String) -> ActionResult {
+        self.state.training_todo_update(&request)
+    }
+
     /// Lists all active problem sheets (built-in, plugin, and workspace) as JSON.
     pub fn list_problem_sheets(&self) -> JsonReportResultJs {
         self.state.list_problem_sheets()

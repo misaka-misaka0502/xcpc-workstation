@@ -7,6 +7,7 @@ pub mod ingest;
 pub mod progression;
 pub mod scheduler;
 pub mod sheets;
+pub mod todo;
 
 use std::path::PathBuf;
 use std::time::{SystemTime, UNIX_EPOCH};

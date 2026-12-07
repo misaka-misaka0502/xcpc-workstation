@@ -4,7 +4,7 @@ import { activeThemePalette } from "../theme";
 
 
 export type TimeWindow = "30d" | "90d" | "year" | "all";
-export type TrainingTab = "overview" | "progression" | "contests" | "submissions" | "editorials";
+export type TrainingTab = "overview" | "progression" | "contests" | "submissions" | "editorials" | "todo";
 export type ManualLogStatus = "ac" | "upsolved" | "attempted" | "todo";
 
 export interface EditorialSourceItem {

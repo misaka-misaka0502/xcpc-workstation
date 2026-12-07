@@ -4,13 +4,13 @@ title: Dashboard Views & Manual Logging
 
 # Dashboard Views & Manual Logging
 
-Switching to the **Training** space in the desktop app presents five sub-views in the top toolbar — **Overview**, **Progression**, **Contests**, **Submissions**, and **Editorials** — alongside quick **Sync** and **Log Problem** actions. All core metrics and logging workflows are also exposed via the `xcpc training` CLI and MCP tools.
+Switching to the **Training** space in the desktop app presents six sub-views in the top toolbar, **Overview**, **Progression**, **Contests**, **Submissions**, **Editorials**, and **To Do**, alongside quick **Sync** and **Log Problem** actions. All core metrics and logging workflows are also exposed via the `xcpc training` CLI and MCP tools.
 
 ![XCPC Workstation Training Dashboard Overview](../assets/images/training.png)
 
 ---
 
-## Five Sub-Views
+## Six Sub-Views
 
 ### 1. Overview
 
@@ -57,6 +57,12 @@ Displays a split-pane browser of every problem in the current workspace that has
 - **Right preview**: Renders a live Typst preview of the selected editorial (`book = "editorial"`), with an edit button to open `editorial.md` directly in Studio.
 
 ---
+
+### 6. To Do
+
+Use **Add Problem** to enter a title, paste a problem link, or pick a problem from the current workspace library. The list shows the title, problem ID, platform, available difficulty and tags, and the date added. Click a title to open its online statement or the local statement for a workspace-only problem.
+
+The list uses synced OJ submissions and local training records to show **AC**, **Failed** for confirmed unsuccessful submissions, **Attempted** when only an attempt is recorded, or **Not attempted**. Each workspace stores its list in `training/todo.toml`. The remove button deletes the entry from that list.
 
 ## Manual Logging & `training/logs.jsonl`
 

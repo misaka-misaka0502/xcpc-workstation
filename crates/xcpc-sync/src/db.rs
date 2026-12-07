@@ -628,6 +628,30 @@ impl SyncDb {
         Ok(status)
     }
 
+    /// Whether any source has a definite failed judge result.
+    pub fn has_failed_submission(&self, sources: &[ProblemSource]) -> Result<bool> {
+        let mut stmt = self.conn.prepare_cached(
+            "SELECT EXISTS(
+                SELECT 1 FROM oj_submissions
+                WHERE LOWER(platform) = ?1 AND LOWER(problem_key) = ?2
+                  AND UPPER(verdict) IN (
+                    'WA', 'TLE', 'MLE', 'RE', 'CE', 'PE', 'OLE', 'UKE',
+                    'WRONG_ANSWER', 'TIME_LIMIT_EXCEEDED', 'MEMORY_LIMIT_EXCEEDED',
+                    'RUNTIME_ERROR', 'COMPILATION_ERROR', 'PRESENTATION_ERROR',
+                    'OUTPUT_LIMIT_EXCEEDED'
+                  )
+            )",
+        )?;
+        for src in sources {
+            let platform = src.platform.trim().to_ascii_lowercase();
+            let key = src.id.trim().to_ascii_lowercase();
+            if stmt.query_row(params![platform, key], |row| row.get::<_, bool>(0))? {
+                return Ok(true);
+            }
+        }
+        Ok(false)
+    }
+
     /// Fast batch lookup of synced status for many problems (for the library view).
     pub fn get_problems_sync_statuses(
         &self,

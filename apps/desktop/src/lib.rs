@@ -2684,6 +2684,16 @@ impl Preview {
         self.app.training_achievements_mark_seen().into()
     }
 
+    /// Lists planned problems together with their current training status.
+    pub fn training_todo(&self) -> JsonReportResultJs {
+        self.app.training_todo().into()
+    }
+
+    /// Adds or removes a planned problem.
+    pub fn training_todo_update(&self, request: String) -> ActionResult {
+        self.app.training_todo_update(request).into()
+    }
+
     /// Toggles local AC status for a problem sheet item in `training/logs.jsonl` and returns updated progression JSON.
     pub fn training_sheet_toggle_ac(&self, req_json: String) -> JsonReportResultJs {
         self.app.toggle_sheet_item_ac(req_json).into()

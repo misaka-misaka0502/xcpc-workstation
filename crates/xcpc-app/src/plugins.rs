@@ -1498,6 +1498,42 @@ impl State {
         }
     }
 
+    pub fn training_todo(&self) -> JsonReportResultJs {
+        let Some(ws) = self.core.lock().unwrap().workspace.clone() else {
+            return JsonReportResultJs::err("no_workspace", "no workspace is open");
+        };
+        let dir = match self.effective_data_dir() {
+            Ok(dir) => dir,
+            Err(err) => return JsonReportResultJs::err("data_dir", err),
+        };
+        match xcpc_sync::todo::list_todo(&ws, &dir) {
+            Ok(items) => match serde_json::to_string(&items) {
+                Ok(json) => JsonReportResultJs::ok(Some(json), None),
+                Err(err) => JsonReportResultJs::err("serialize", err.to_string()),
+            },
+            Err(err) => JsonReportResultJs::from_sync_error(&err),
+        }
+    }
+
+    pub fn training_todo_update(&self, request: &str) -> ActionResult {
+        let change = match serde_json::from_str(request) {
+            Ok(change) => change,
+            Err(err) => return ActionResult::err("invalid", err.to_string()),
+        };
+        let Some(ws) = self.core.lock().unwrap().workspace.clone() else {
+            return ActionResult::err("no_workspace", "no workspace is open");
+        };
+        let dir = match self.effective_data_dir() {
+            Ok(dir) => dir,
+            Err(err) => return ActionResult::err("data_dir", err),
+        };
+        match xcpc_sync::todo::update_todo(&ws, &dir, change) {
+            Ok(()) => ActionResult::ok(),
+            Err(xcpc_sync::SyncError::Storage(err)) => ActionResult::err(err.code(), err.to_string()),
+            Err(err) => ActionResult::err("todo_update", err.to_string()),
+        }
+    }
+
     // ---- Phase 8C: Problem Sheets (3-tier read, workspace CRUD, quick AC toggle) -------
 
     pub fn list_problem_sheets(&self) -> JsonReportResultJs {
