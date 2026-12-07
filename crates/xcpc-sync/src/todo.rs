@@ -74,8 +74,9 @@ pub struct TodoItem {
 fn read_todo(ws: &Workspace) -> Result<(TodoFile, String)> {
     match ws.read_text_with_hash(TODO_PATH) {
         Ok((raw, hash)) => {
-            let file = toml::from_str(&raw)
-                .map_err(|err| SyncError::ConfigFile(ConfigFileIssue::from_toml(TODO_PATH, &raw, &err)))?;
+            let file = toml::from_str(&raw).map_err(|err| {
+                SyncError::ConfigFile(ConfigFileIssue::from_toml(TODO_PATH, &raw, &err))
+            })?;
             Ok((file, hash))
         }
         Err(StorageError::NotFound(_)) => Ok((TodoFile::default(), String::new())),
@@ -117,9 +118,8 @@ fn standard_oj_identity(url: &str) -> Option<(&'static str, String)> {
     let (host, path) = location.split(['?', '#']).next()?.split_once('/')?;
     let host = host.to_ascii_lowercase();
     let segments = path.trim_end_matches('/').split('/').collect::<Vec<_>>();
-    let is_key = |key: &str| {
-        !key.is_empty() && key.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_')
-    };
+    let is_key =
+        |key: &str| !key.is_empty() && key.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_');
 
     match (host.as_str(), segments.as_slice()) {
         ("luogu.com.cn" | "www.luogu.com.cn", ["problem", key]) if is_key(key) => {
@@ -130,13 +130,20 @@ fn standard_oj_identity(url: &str) -> Option<(&'static str, String)> {
         }
         (
             "codeforces.com" | "www.codeforces.com" | "m.codeforces.com",
-            ["problemset", "problem", contest, index] | ["contest" | "gym", contest, "problem", index],
+            ["problemset", "problem", contest, index]
+            | ["contest" | "gym", contest, "problem", index],
         ) if !contest.is_empty()
             && contest.bytes().all(|c| c.is_ascii_digit())
-            && index.as_bytes().first().is_some_and(u8::is_ascii_alphabetic)
+            && index
+                .as_bytes()
+                .first()
+                .is_some_and(u8::is_ascii_alphabetic)
             && index.bytes().all(|c| c.is_ascii_alphanumeric()) =>
         {
-            Some(("codeforces", format!("{contest}{}", index.to_ascii_uppercase())))
+            Some((
+                "codeforces",
+                format!("{contest}{}", index.to_ascii_uppercase()),
+            ))
         }
         _ => None,
     }
@@ -144,13 +151,17 @@ fn standard_oj_identity(url: &str) -> Option<(&'static str, String)> {
 
 fn same_target(a: &TodoEntry, b: &TodoEntry) -> bool {
     a.id == b.id
-        || a.problem_id.as_ref().is_some_and(|id| b.problem_id.as_ref() == Some(id))
-        || a.source.as_ref().zip(b.source.as_ref()).is_some_and(|(left, right)| {
-            left.matches(&right.platform, &right.id)
-        })
-        || a.url.as_deref().zip(b.url.as_deref()).is_some_and(|(left, right)| {
-            url_identity(left) == url_identity(right)
-        })
+        || a.problem_id
+            .as_ref()
+            .is_some_and(|id| b.problem_id.as_ref() == Some(id))
+        || a.source
+            .as_ref()
+            .zip(b.source.as_ref())
+            .is_some_and(|(left, right)| left.matches(&right.platform, &right.id))
+        || a.url
+            .as_deref()
+            .zip(b.url.as_deref())
+            .is_some_and(|(left, right)| url_identity(left) == url_identity(right))
 }
 
 /// Adds or removes a queue entry and leaves the library and training history alone.
@@ -169,10 +180,14 @@ pub fn update_todo(ws: &Workspace, dir: &Path, change: TodoChange) -> Result<()>
             let url = clean(url);
             let source = if let Some(url) = url.as_deref() {
                 if !is_valid_http_url(url)
-                    || url.split_once("://").is_none_or(|(_, value)| value.is_empty())
+                    || url
+                        .split_once("://")
+                        .is_none_or(|(_, value)| value.is_empty())
                     || url.chars().any(char::is_whitespace)
                 {
-                    return Err(SyncError::InvalidInput("expected an HTTP(S) problem URL".into()));
+                    return Err(SyncError::InvalidInput(
+                        "expected an HTTP(S) problem URL".into(),
+                    ));
                 }
                 source_from_url(url, dir)
             } else {
@@ -185,11 +200,17 @@ pub fn update_todo(ws: &Workspace, dir: &Path, change: TodoChange) -> Result<()>
                     if let Some(source) = &source {
                         problem_id = ws.find_problem_by_source(&source.platform, &source.id)?;
                     }
-                    problem_id.as_deref().map(|id| ws.load_problem_meta(id)).transpose()?
+                    problem_id
+                        .as_deref()
+                        .map(|id| ws.load_problem_meta(id))
+                        .transpose()?
                 }
             };
-            let source = source
-                .or_else(|| local.as_ref().and_then(|meta| meta.sources.first().cloned()));
+            let source = source.or_else(|| {
+                local
+                    .as_ref()
+                    .and_then(|meta| meta.sources.first().cloned())
+            });
             let id = if let Some(source) = &source {
                 format!(
                     "oj:{}:{}",
@@ -203,7 +224,9 @@ pub fn update_todo(ws: &Workspace, dir: &Path, change: TodoChange) -> Result<()>
             } else if let Some(title) = &title {
                 format!("title:{}", title.to_lowercase())
             } else {
-                return Err(SyncError::InvalidInput("expected a problem title, URL, or library problem".into()));
+                return Err(SyncError::InvalidInput(
+                    "expected a problem title, URL, or library problem".into(),
+                ));
             };
             let entry = TodoEntry {
                 id,
@@ -226,7 +249,8 @@ pub fn update_todo(ws: &Workspace, dir: &Path, change: TodoChange) -> Result<()>
             }
         }
     }
-    let raw = toml::to_string_pretty(&file).map_err(|err| SyncError::InvalidInput(err.to_string()))?;
+    let raw =
+        toml::to_string_pretty(&file).map_err(|err| SyncError::InvalidInput(err.to_string()))?;
     ws.write_checked(TODO_PATH, raw.as_bytes(), Some(&hash))?;
     Ok(())
 }
@@ -242,89 +266,131 @@ pub fn list_todo(ws: &Workspace, dir: &Path) -> Result<Vec<TodoItem>> {
     let config = SyncConfig::load(dir).unwrap_or_default();
     let resolver = DifficultyResolver::from_data_dir(dir, &config, &db).ok();
     let logs = ws.read_training_logs()?;
-    let problems: Vec<_> = file.problems.into_iter().map(|entry| {
-        let local = entry.problem_id.as_ref().and_then(|id| {
-            ws.load_problem_meta(id).ok().map(|meta| (id.clone(), meta))
-        });
-        let mut sources = local.as_ref().map_or_else(Vec::new, |(_, meta)| meta.sources.clone());
-        if let Some(source) = &entry.source
-            && !sources.iter().any(|existing| existing.matches(&source.platform, &source.id))
-        {
-            sources.insert(0, source.clone());
-        }
-        (entry, local, sources)
-    }).collect();
+    let problems: Vec<_> = file
+        .problems
+        .into_iter()
+        .map(|entry| {
+            let local = entry
+                .problem_id
+                .as_ref()
+                .and_then(|id| ws.load_problem_meta(id).ok().map(|meta| (id.clone(), meta)));
+            let mut sources = local
+                .as_ref()
+                .map_or_else(Vec::new, |(_, meta)| meta.sources.clone());
+            if let Some(source) = &entry.source
+                && !sources
+                    .iter()
+                    .any(|existing| existing.matches(&source.platform, &source.id))
+            {
+                sources.insert(0, source.clone());
+            }
+            (entry, local, sources)
+        })
+        .collect();
     let sync = db.get_problems_sync_statuses(
-        &problems.iter().map(|(entry, _, sources)| (entry.id.as_str(), sources.as_slice())).collect::<Vec<_>>(),
+        &problems
+            .iter()
+            .map(|(entry, _, sources)| (entry.id.as_str(), sources.as_slice()))
+            .collect::<Vec<_>>(),
     )?;
 
-    problems.into_iter().map(|(entry, local, sources)| {
-        let source = entry.source.as_ref().or_else(|| sources.first());
-        let cached = source
-            .map(|src| db.lookup_problem_meta(&src.platform, &src.id))
-            .transpose()?
-            .flatten();
-        let synced = sync.get(&entry.id).copied().unwrap_or_default();
-        let local_id = entry.problem_id.as_deref().unwrap_or("");
-        let url = entry.url.clone()
-            .or_else(|| source.and_then(|src| src.url.clone()))
-            .or_else(|| cached.as_ref().and_then(|meta| meta.url.clone()));
-        let manual = logs.iter().rev().find(|log| {
-            if log.matches_problem(local_id, &sources) {
-                return true;
-            }
-            if let Some(url) = url.as_deref() {
-                let log_url = log.url.as_deref()
-                    .or_else(|| log.source.as_ref().and_then(|src| src.url.as_deref()));
-                return log_url.is_some_and(|other| url_identity(other) == url_identity(url));
-            }
-            local_id.is_empty() && sources.is_empty()
-                && log.problem_id.is_none() && log.source.is_none() && log.url.is_none()
-                && entry.title.as_deref().zip(log.title.as_deref())
-                    .is_some_and(|(title, other)| title.to_lowercase() == other.trim().to_lowercase())
-        }).and_then(|log| log.status.to_training_status());
-        let status = match derive_training_status(synced, manual) {
-            TrainingStatus::Ac | TrainingStatus::Upsolved => TodoStatus::Ac,
-            TrainingStatus::Attempted
-                if synced.attempted && db.has_failed_submission(&sources)? =>
-            {
-                TodoStatus::Failed
-            }
-            TrainingStatus::Attempted => TodoStatus::Attempted,
-            _ => TodoStatus::Pending,
-        };
+    problems
+        .into_iter()
+        .map(|(entry, local, sources)| {
+            let source = entry.source.as_ref().or_else(|| sources.first());
+            let cached = source
+                .map(|src| db.lookup_problem_meta(&src.platform, &src.id))
+                .transpose()?
+                .flatten();
+            let synced = sync.get(&entry.id).copied().unwrap_or_default();
+            let local_id = entry.problem_id.as_deref().unwrap_or("");
+            let url = entry
+                .url
+                .clone()
+                .or_else(|| source.and_then(|src| src.url.clone()))
+                .or_else(|| cached.as_ref().and_then(|meta| meta.url.clone()));
+            let manual = logs
+                .iter()
+                .rev()
+                .find(|log| {
+                    if log.matches_problem(local_id, &sources) {
+                        return true;
+                    }
+                    if let Some(url) = url.as_deref() {
+                        let log_url = log
+                            .url
+                            .as_deref()
+                            .or_else(|| log.source.as_ref().and_then(|src| src.url.as_deref()));
+                        return log_url
+                            .is_some_and(|other| url_identity(other) == url_identity(url));
+                    }
+                    local_id.is_empty()
+                        && sources.is_empty()
+                        && log.problem_id.is_none()
+                        && log.source.is_none()
+                        && log.url.is_none()
+                        && entry
+                            .title
+                            .as_deref()
+                            .zip(log.title.as_deref())
+                            .is_some_and(|(title, other)| {
+                                title.to_lowercase() == other.trim().to_lowercase()
+                            })
+                })
+                .and_then(|log| log.status.to_training_status());
+            let status = match derive_training_status(synced, manual) {
+                TrainingStatus::Ac | TrainingStatus::Upsolved => TodoStatus::Ac,
+                TrainingStatus::Attempted
+                    if synced.attempted && db.has_failed_submission(&sources)? =>
+                {
+                    TodoStatus::Failed
+                }
+                TrainingStatus::Attempted => TodoStatus::Attempted,
+                _ => TodoStatus::Pending,
+            };
 
-        let meta = local.as_ref().map(|(_, meta)| meta);
-        let platform = source.map(|src| src.platform.clone());
-        let problem_key = source.map(|src| src.id.clone());
-        let rating = cached.as_ref().and_then(|meta| meta.raw_rating)
-            .or_else(|| source.and_then(|src| src.difficulty.as_ref()?.parse().ok()))
-            .or_else(|| meta.and_then(|meta| meta.rating.map(i64::from)));
-        let difficulty = resolver.as_ref().zip(platform.as_deref())
-            .and_then(|(resolver, platform)| resolver.resolve_display(platform, rating));
-        let title = entry.title
-            .or_else(|| meta.map(|meta| meta.title.clone()))
-            .or_else(|| cached.as_ref().and_then(|meta| meta.title.clone()))
-            .or_else(|| problem_key.clone())
-            .or_else(|| url.clone())
-            .unwrap_or_else(|| local_id.to_owned());
-        let tags = meta.filter(|meta| !meta.tags.is_empty()).map(|meta| meta.tags.clone())
-            .or_else(|| cached.map(|meta| meta.tags)).unwrap_or_default();
+            let meta = local.as_ref().map(|(_, meta)| meta);
+            let platform = source.map(|src| src.platform.clone());
+            let problem_key = source.map(|src| src.id.clone());
+            let rating = cached
+                .as_ref()
+                .and_then(|meta| meta.raw_rating)
+                .or_else(|| source.and_then(|src| src.difficulty.as_ref()?.parse().ok()))
+                .or_else(|| meta.and_then(|meta| meta.rating.map(i64::from)));
+            let difficulty = resolver
+                .as_ref()
+                .zip(platform.as_deref())
+                .and_then(|(resolver, platform)| resolver.resolve_display(platform, rating));
+            let title = entry
+                .title
+                .or_else(|| meta.map(|meta| meta.title.clone()))
+                .or_else(|| cached.as_ref().and_then(|meta| meta.title.clone()))
+                .or_else(|| problem_key.clone())
+                .or_else(|| url.clone())
+                .unwrap_or_else(|| local_id.to_owned());
+            let tags = meta
+                .filter(|meta| !meta.tags.is_empty())
+                .map(|meta| meta.tags.clone())
+                .or_else(|| cached.map(|meta| meta.tags))
+                .unwrap_or_default();
 
-        Ok(TodoItem {
-            id: entry.id,
-            title,
-            added_at: entry.added_at,
-            library_problem_id: local.map(|(id, _)| id),
-            platform,
-            problem_key,
-            url,
-            rating,
-            difficulty_label: difficulty.as_ref().map(|display| display.label.clone()),
-            difficulty_label_en: difficulty.as_ref().and_then(|display| display.label_en.clone()),
-            difficulty_color: difficulty.map(|display| display.color),
-            tags,
-            status,
+            Ok(TodoItem {
+                id: entry.id,
+                title,
+                added_at: entry.added_at,
+                library_problem_id: local.map(|(id, _)| id),
+                platform,
+                problem_key,
+                url,
+                rating,
+                difficulty_label: difficulty.as_ref().map(|display| display.label.clone()),
+                difficulty_label_en: difficulty
+                    .as_ref()
+                    .and_then(|display| display.label_en.clone()),
+                difficulty_color: difficulty.map(|display| display.color),
+                tags,
+                status,
+            })
         })
-    }).collect()
+        .collect()
 }

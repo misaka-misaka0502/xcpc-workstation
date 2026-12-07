@@ -1529,7 +1529,9 @@ impl State {
         };
         match xcpc_sync::todo::update_todo(&ws, &dir, change) {
             Ok(()) => ActionResult::ok(),
-            Err(xcpc_sync::SyncError::Storage(err)) => ActionResult::err(err.code(), err.to_string()),
+            Err(xcpc_sync::SyncError::Storage(err)) => {
+                ActionResult::err(err.code(), err.to_string())
+            }
             Err(err) => ActionResult::err("todo_update", err.to_string()),
         }
     }

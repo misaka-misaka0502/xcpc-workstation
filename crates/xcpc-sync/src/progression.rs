@@ -1629,13 +1629,18 @@ fn section_completed_at(sec: &ProblemSheetSectionState, include_optional: bool) 
 
 fn sheet_problem_url(platform: &str, key: &str) -> Option<String> {
     match platform {
-        "luogu" if !key.is_empty() && key.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_') => {
+        "luogu"
+            if !key.is_empty() && key.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_') =>
+        {
             Some(format!("https://www.luogu.com.cn/problem/{key}"))
         }
         "codeforces" => {
             let (contest, index) = key.split_at(key.bytes().take_while(u8::is_ascii_digit).count());
             let contest_id: u32 = contest.parse().ok()?;
-            if !index.as_bytes().first().is_some_and(u8::is_ascii_alphabetic)
+            if !index
+                .as_bytes()
+                .first()
+                .is_some_and(u8::is_ascii_alphabetic)
                 || !index.bytes().all(|b| b.is_ascii_alphanumeric())
             {
                 return None;
@@ -1841,10 +1846,9 @@ fn evaluate_problem_sheets(
                     solved_items += 1;
                 }
 
-                let cached = norm_platform
-                    .as_deref()
-                    .zip(clean_key.as_deref())
-                    .and_then(|(platform, key)| db.lookup_problem_meta(platform, key).ok().flatten());
+                let cached = norm_platform.as_deref().zip(clean_key.as_deref()).and_then(
+                    |(platform, key)| db.lookup_problem_meta(platform, key).ok().flatten(),
+                );
                 let url = item_def
                     .url
                     .clone()
@@ -2781,10 +2785,8 @@ fn compute_recommended_problems(
     });
 
     // Priority 2: the per-domain next-step node (untouched, prerequisites known).
-    let mut next_nodes: Vec<&SkillNodeState> = nodes
-        .iter()
-        .filter(|n| n.recommended_next)
-        .collect();
+    let mut next_nodes: Vec<&SkillNodeState> =
+        nodes.iter().filter(|n| n.recommended_next).collect();
     next_nodes.sort_by(|a, b| in_domain_order(a, b));
 
     let mut out = Vec::new();
